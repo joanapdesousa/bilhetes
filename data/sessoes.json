@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-10T11:25+00:00",
+ "gerado": "2026-12-10T11:53+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-10T11:24+00:00",
+   "atualizado": "2026-12-10T11:53+00:00",
    "sessoes": 16
   },
   "ide": {
@@ -12,23 +12,28 @@
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-10T11:24+00:00",
+   "atualizado": "2026-12-10T11:53+00:00",
    "sessoes": 67
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-10T11:24+00:00",
+   "atualizado": "2026-12-10T11:53+00:00",
    "sessoes": 8
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-10T11:24+00:00",
+   "atualizado": "2026-12-10T11:53+00:00",
    "sessoes": 15
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-10T11:25+00:00",
+   "atualizado": "2026-12-10T11:53+00:00",
    "sessoes": 61
+  },
+  "nos": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:53+00:00",
+   "sessoes": 0
   }
  },
  "sessoes": [
@@ -1202,6 +1207,25 @@
    "extra": ""
   }
  ],
+ "cartaz": {
+  "nos": [
+   "nos:04e23cbd-07c4-4252-a3b0-1c64b4eb13ca",
+   "nos:08c6d787-825a-494f-9ef9-296c6a339be0",
+   "nos:2a4d1db9-0f3b-41c6-b7bd-0304642a615c",
+   "nos:8de20c4c-d859-4ba8-be42-0a6fe70f6ff4",
+   "nos:e461c349-92b0-40f3-b28f-942de11925eb",
+   "nos:3729b0b1-1fa3-4d60-9245-849c5a91db0d",
+   "nos:c63a4520-6a9d-4980-80bd-ce50dbeb883a",
+   "nos:c9ddf6b9-33c3-4e77-a97c-6733b8d7df1d",
+   "nos:10d08f0c-f908-4796-8c0a-45ddef12c3c6",
+   "nos:1baf94bc-a781-43bd-8c99-0aaded237127",
+   "nos:8ffa427c-fda8-49aa-8548-ee64db29d460",
+   "nos:f708654f-1d7d-4c0f-8e38-99103fa9e698",
+   "nos:9cb06eff-ed5d-496d-879d-5b9fd12c130f",
+   "nos:64caa9dd-4485-410f-bdb1-aa1c88958c13",
+   "nos:a233776d-b492-4640-b3dd-4cb456d1f7a1"
+  ]
+ },
  "filmes": {
   "cinemateca:20596": {
    "titulo": "Song O'My Heart",
@@ -2214,6 +2238,186 @@
     "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/a-desconhecida"
+  },
+  "nos:04e23cbd-07c4-4252-a3b0-1c64b4eb13ca": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/04e23cbd-07c4-4252-a3b0-1c64b4eb13ca_Image.png",
+   "info": [
+    "Drama",
+    "155 min",
+    "M/16"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/a-bola-negra-10002041.html"
+  },
+  "nos:08c6d787-825a-494f-9ef9-296c6a339be0": {
+   "titulo": "Astérix - O Reino da Núbia",
+   "realizador": "Alexandre Heboyan",
+   "sinopse": "Os irredutíveis gauleses são transformados em crianças inofensivas quando um raro elixir da juventude cai acidentalmente na poção mágica. Para encontrarem o antídoto e salvarem a aldeia do ataque dos romanos, Astérix e Obélix embarcam numa louca aventura até ao reino distante da Núbia.",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/08c6d787-825a-494f-9ef9-296c6a339be0_Image.jpg",
+   "info": [
+    "Animação",
+    "86 min",
+    "M/6"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/asterix---o-reino-da-nubia--vp--1774590.html"
+  },
+  "nos:2a4d1db9-0f3b-41c6-b7bd-0304642a615c": {
+   "titulo": "Clayface",
+   "realizador": "James Watkins",
+   "sinopse": "A ascensão meteórica de Matt Hagen, de miúdo das ruas de Gotham a estrela de Hollywood, é tragicamente interrompida quando as ações de um chefe do crime local o deixam horrivelmente desfigurado. Abandonado pela sua equipa e sem nada a perder, Matt procura um tratamento de vanguarda que, milagrosamente, o devolve ao que era... mas que também afeta inesperadamente a sua percepção da realidade, arrastando-o por um…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/2a4d1db9-0f3b-41c6-b7bd-0304642a615c_Image.jpg",
+   "info": [
+    "Terror",
+    "108 min",
+    "M/16"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/clayface-502129765.html"
+  },
+  "nos:8de20c4c-d859-4ba8-be42-0a6fe70f6ff4": {
+   "titulo": "Ebenezer - Um Conto de Natal",
+   "realizador": "Ti West",
+   "sinopse": "Em novembro, Johnny Depp é Ebenezer Scrooge. Conhecemos o nome, mas pouco sabemos da verdadeira história. Realizado por Ti West, EBENEZER: UM CONTO DE NATAL conta ainda com Rupert Grint, Andrea Riseborough, Sam Claflin, Daisy Ridley, Arthur Conti, Ellie Bamber, Henry Lloyd-Hughes, Charlie Murphy, Tramell Tillman e Ian McKellen.",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/8de20c4c-d859-4ba8-be42-0a6fe70f6ff4_Image.jpg",
+   "info": [
+    "Fantasia",
+    "116 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/ebenezer---um-conto-de-natal-1787480.html"
+  },
+  "nos:e461c349-92b0-40f3-b28f-942de11925eb": {
+   "titulo": "Eu Sou Rocky",
+   "realizador": "Peter Farrelly",
+   "sinopse": "Nova Iorque, 1975. Sylvester Stallone é um ator em dificuldades, sem dinheiro e com poucos papéis, quando escreve o argumento de Rocky, a história de um pugilista desconhecido a quem é dada uma oportunidade única. Os estúdios adoram o argumento e oferecem-lhe uma pequena fortuna por ele, mas querem uma estrela consagrada no papel principal. Contra todos os conselhos, Stallone recusa-se a vender: o papel tem de ser…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/e461c349-92b0-40f3-b28f-942de11925eb_Image.jpg",
+   "info": [
+    "Drama",
+    "128 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/eu-sou-rocky-50010706.html"
+  },
+  "nos:3729b0b1-1fa3-4d60-9245-849c5a91db0d": {
+   "titulo": "Godzilla Minus Zero",
+   "realizador": "Takashi Yamazaki",
+   "sinopse": "A guerra reduziu o Japão a zero, e Godzilla levou-o abaixo de zero. Passaram-se dois anos desde então, durante os quais o país travou uma dolorosa batalha para se reconstruir e conseguir, finalmente, retomar uma vida normal. Quando a humanidade parecia finalmente ter conseguido preservar uma paz conquistada a duras penas, surge uma nova ameaça que destrói toda a esperança num instante. Não haverá uma terceira vez.…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/3729b0b1-1fa3-4d60-9245-849c5a91db0d_Image.jpg",
+   "info": [
+    "Ação",
+    "135 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/godzilla-minus-zero--10002043.html"
+  },
+  "nos:c63a4520-6a9d-4980-80bd-ce50dbeb883a": {
+   "titulo": "Heart of the Beast - Heróis Inseparáveis",
+   "realizador": "Cameron Alexander",
+   "sinopse": "Após um dramático acidente de avião, o oficial das Forças Especiais James Belmont (Brad Pitt) e o seu cão de combate, Odin, ficam isolados no coração da natureza selvagem do Alasca. Juntos, terão de enfrentar condições extremas e lutar pela sobrevivência. Do aclamado realizador David Ayer, Heart of the Beast – Heróis Inseparáveis é um thriller de aventura intenso e emocionante sobre que explora o vínculo…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/c63a4520-6a9d-4980-80bd-ce50dbeb883a_Image.jpg",
+   "info": [
+    "Drama",
+    "101 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/heart-of-the-beast--1789740.html"
+  },
+  "nos:c9ddf6b9-33c3-4e77-a97c-6733b8d7df1d": {
+   "titulo": "Hexe - O Reino da Magia",
+   "realizador": "Fawn Veerasunthorn",
+   "sinopse": "Na nova saga mágica dos Walt Disney Animation Studios, HEXE: O REINO DA MAGIA, Billie (voz de Hailee Steinfeld), uma adolescente impulsiva e pouco convencional, descobre possuir poderes mágicos que, uma vez libertados, a lançam numa viagem repleta de desafios, levando-a para lá dos limites da sua vida suburbana até Hexe, um vasto reino oculto de bruxas. Obrigada a unir forças com Alice (voz de Rashida Jones), a sua…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/c9ddf6b9-33c3-4e77-a97c-6733b8d7df1d_Image.jpg",
+   "info": [
+    "Animação",
+    "110 min",
+    "M/6"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/hexe---o-reino-da-magia--vp--1994990.html"
+  },
+  "nos:10d08f0c-f908-4796-8c0a-45ddef12c3c6": {
+   "titulo": "O Gato do Chapéu",
+   "realizador": "Alessandro Carloni",
+   "sinopse": "A fazer aquilo que sabe melhor, o Gato — com a voz de Bill Hader — espalha alegria junto das crianças de forma hilariante, única e descaradamente irreverente, levando-as, assim como o público, numa viagem fantástica por um mundo nunca visto. No filme, o nosso herói enfrenta a sua missão mais difícil até agora, ao serviço do I.I.I.I. (Instituto para a Instituição da Imaginação e Inspiração, Lda.): animar a Gabby e o…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/10d08f0c-f908-4796-8c0a-45ddef12c3c6_Image.jpg",
+   "info": [
+    "Animação",
+    "107 min",
+    "M/6"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/o-gato-do-chapeu--vp--502084654.html"
+  },
+  "nos:1baf94bc-a781-43bd-8c99-0aaded237127": {
+   "titulo": "Os Novos Sogros do Pior",
+   "realizador": "John Hamburg",
+   "sinopse": "Este novembro, o ícone da comédia e vencedor de um Emmy® Ben Stiller e o duas vezes vencedor de um Óscar® Robert De Niro voltam a reunir-se, desta vez ao lado da vencedora de um Grammy® e nomeada para um Óscar®, Ariana Grande, em OS NOVOS SOGROS DO PIOR, o novo capítulo da famosa saga de comédia Um Sogro do Pior.",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/1baf94bc-a781-43bd-8c99-0aaded237127_Image.jpg",
+   "info": [
+    "Comédia",
+    "105 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/os-novos-sogros-do-pior-1785390.html"
+  },
+  "nos:8ffa427c-fda8-49aa-8548-ee64db29d460": {
+   "titulo": "Soldado Fantasma",
+   "realizador": "William Eubank",
+   "sinopse": "No thriller de ação Soldado Fantasma, Jim Caviezel interpreta Henry “Fitz” Fitzgerald, um homem solitário com um passado misterioso que leva uma vida tranquila, longe de tudo e de todos, na sua cidade natal. Mas, quando uma poderosa corporação internacional chega à sua comunidade, determinada a tomar as suas terras e as dos seus vizinhos, para obter um lucro gigantesco, Fitz decide agir — ele é, na verdade, um…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/8ffa427c-fda8-49aa-8548-ee64db29d460_Image.jpg",
+   "info": [
+    "Ação",
+    "90 min",
+    "M/14"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/soldado-fantasma-200022701.html"
+  },
+  "nos:f708654f-1d7d-4c0f-8e38-99103fa9e698": {
+   "titulo": "The Hunger Games - Amanhecer na Ceifa",
+   "realizador": "Francis Lawrence",
+   "sinopse": "Ao amanhecer do quinquagésimo dia dos Jogos da Fome, o medo apodera-se dos distritos de Panem. Este ano, em homenagem ao Segundo Quarter Quell, o dobro dos tributos será retirado das suas casas. De regresso ao Distrito 12, Haymitch Abernathy tenta não pensar muito nas suas hipóteses. Tudo o que ele quer é passar o dia e estar com a rapariga que ama. Quando o nome de Haymitch é chamado, sente que todos os seus…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/f708654f-1d7d-4c0f-8e38-99103fa9e698_Image.jpg",
+   "info": [
+    "Ação",
+    "150 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/the-hunger-games---amanhecer-na-ceifa-10002034.html"
+  },
+  "nos:9cb06eff-ed5d-496d-879d-5b9fd12c130f": {
+   "titulo": "Verity",
+   "realizador": "Michael Showalter",
+   "sinopse": "Adaptado do romance bestseller de Colleen Hoover, este thriller psicológico sedutor acompanha a renomada autora Verity Crawford (Anne Hathaway) e Lowen Ashleigh (Dakota Johnson), uma escritora em dificuldades que se muda para a remota propriedade dos Crawford para escrever em nome de Verity. Após Lowen descobrir aquilo que parecem ser as perturbadoras notas autobiográficas da autora, vê-se confrontada com…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/9cb06eff-ed5d-496d-879d-5b9fd12c130f_Image.jpg",
+   "info": [
+    "Thriller",
+    "117 min",
+    "M/14"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/verity-200021101.html"
+  },
+  "nos:64caa9dd-4485-410f-bdb1-aa1c88958c13": {
+   "titulo": "Viana - A Lenda dos Corações de Ouro",
+   "realizador": "Rodrigo Carvalho",
+   "sinopse": "Ana, a bela princesa, filha de D. Florentin, adora passear junto do povo, adiando constantemente a sua obrigação de casar. Um dia, o destino cruza-a com Thomas, um humilde artesão, amado por toda a vila e criador de belas guitarras assinadas com um coração. Entre os dois acende-se um fulminante amor, imediatamente proibido pelo pai de Ana que passa a exigir dos pretendentes uma jóia como prova de nobreza,…",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/64caa9dd-4485-410f-bdb1-aa1c88958c13_Image.jpg",
+   "info": [
+    "Animação",
+    "117 min",
+    "M/6"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/viana---a-lenda-dos-coracoes-de-ouro--vp--1757130.html"
+  },
+  "nos:a233776d-b492-4640-b3dd-4cb456d1f7a1": {
+   "titulo": "You Can See Everything",
+   "realizador": "Nathan Fielder",
+   "sinopse": "Elizabeth Holmes, fundadora da Theranos condenada a mais de 11 anos de prisão por fraude, convidou uma equipa de filmagem a acompanhá-la nos 34 dias antes de se entregar às autoridades. O que começou como um retrato íntimo transformou-se numa odisseia de três anos sobre verdade, identidade, representação e controlo.",
+   "cartaz": "https://cdn.nos.pt/cinemas/movies/files/700x1000/a233776d-b492-4640-b3dd-4cb456d1f7a1_Image.jpg",
+   "info": [
+    "Documentário",
+    "175 min",
+    "M/12"
+   ],
+   "url": "https://www.cinemas.nos.pt/filmes/you-can-see-everything-50010713.html"
   }
  }
 }
