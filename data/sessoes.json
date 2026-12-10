@@ -1,1 +1,2219 @@
-{"gerado":"","estado":{},"sessoes":[],"filmes":{}}
+{
+ "gerado": "2026-12-10T11:21+00:00",
+ "estado": {
+  "cin": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:20+00:00",
+   "sessoes": 16
+  },
+  "ide": {
+   "ok": false,
+   "erro": "403 Client Error: Forbidden for url: https://filmspot.pt/cinema/cinema-ideal-91/"
+  },
+  "nim": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:20+00:00",
+   "sessoes": 67
+  },
+  "sjo": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:20+00:00",
+   "sessoes": 8
+  },
+  "bat": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:21+00:00",
+   "sessoes": 15
+  },
+  "tri": {
+   "ok": true,
+   "atualizado": "2026-12-10T11:21+00:00",
+   "sessoes": 61
+  }
+ },
+ "sessoes": [
+  {
+   "cinema": "bat",
+   "data": "2026-12-10",
+   "hora": "21:15",
+   "filme": "batalha:ganhar-a-vida-1784020834519",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-11",
+   "hora": "21:15",
+   "filme": "batalha:enter-the-void-1784372720437",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-12",
+   "hora": "17:15",
+   "filme": "batalha:aloise-1784127426665",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-12",
+   "hora": "21:15",
+   "filme": "batalha:one-flew-over-the-cuckooand39s-nest-1784120838632",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-13",
+   "hora": "17:15",
+   "filme": "batalha:coracao-coracao-tres-menos-eu",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-13",
+   "hora": "19:15",
+   "filme": "batalha:hair-1784021548486",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-16",
+   "hora": "15:15",
+   "filme": "batalha:ganhar-a-vida-1784020834519",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-16",
+   "hora": "19:15",
+   "filme": "batalha:telurismos-laboratoriais",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-17",
+   "hora": "19:15",
+   "filme": "batalha:os-verdes-anos-1784132848574",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-18",
+   "hora": "21:15",
+   "filme": "batalha:a-matter-of-life-and-death-1784374292678",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-19",
+   "hora": "15:15",
+   "filme": "batalha:ernest-e-celestine-contos-de-inverno-1784289013633",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-19",
+   "hora": "21:15",
+   "filme": "batalha:wasp-fish-tank",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-20",
+   "hora": "11:15",
+   "filme": "batalha:its-a-wonderful-life-1784133511349",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-20",
+   "hora": "17:15",
+   "filme": "batalha:a-raiz-do-coracao-1784134301563",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2026-12-23",
+   "hora": "19:15",
+   "filme": "batalha:noite-escura-versao-do-realizador-1784045632970",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-10",
+   "hora": "15:30",
+   "filme": "cinemateca:20596",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-10",
+   "hora": "18:00",
+   "filme": "cinemateca:20630",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-10",
+   "hora": "19:30",
+   "filme": "cinemateca:20599",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-10",
+   "hora": "21:30",
+   "filme": "cinemateca:20601",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-11",
+   "hora": "21:30",
+   "filme": "cinemateca:20636",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-12",
+   "hora": "15:00",
+   "filme": "cinemateca:20561",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-12",
+   "hora": "21:30",
+   "filme": "cinemateca:20643",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-16",
+   "hora": "10:00",
+   "filme": "cinemateca:20562",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-17",
+   "hora": "21:30",
+   "filme": "cinemateca:20652",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-19",
+   "hora": "11:00",
+   "filme": "cinemateca:20563",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-19",
+   "hora": "15:00",
+   "filme": "cinemateca:20564",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-21",
+   "hora": "21:30",
+   "filme": "cinemateca:20631",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-22",
+   "hora": "15:30",
+   "filme": "cinemateca:20646",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-23",
+   "hora": "19:00",
+   "filme": "cinemateca:20621",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-23",
+   "hora": "19:30",
+   "filme": "cinemateca:20645",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-23",
+   "hora": "21:30",
+   "filme": "cinemateca:20647",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-10",
+   "hora": "14:30",
+   "filme": "nimas:happy-end-2017",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-10",
+   "hora": "16:30",
+   "filme": "nimas:o-sacrificio-1986",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-10",
+   "hora": "19:00",
+   "filme": "nimas:visitas-de-uma-parente-afastada-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-10",
+   "hora": "21:30",
+   "filme": "nimas:few-of-us-1996",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-11",
+   "hora": "14:00",
+   "filme": "nimas:victor-como-toda-a-gente-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-11",
+   "hora": "16:00",
+   "filme": "nimas:o-canto-das-florestas-2025",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-11",
+   "hora": "18:00",
+   "filme": "nimas:fallen-angels-anjos-caidos-1995",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-11",
+   "hora": "19:45",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-11",
+   "hora": "22:00",
+   "filme": "nimas:dr-estranhoamor-1964",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-12",
+   "hora": "11:30",
+   "filme": "nimas:peco-a-palavra-1939",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-12",
+   "hora": "14:00",
+   "filme": "nimas:memorias-do-carcere-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-12",
+   "hora": "17:30",
+   "filme": "nimas:happy-together-felizes-juntos-1997",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-12",
+   "hora": "19:15",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-12",
+   "hora": "21:30",
+   "filme": "nimas:2001-odisseia-no-espaco-1968",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "10:00",
+   "filme": "nimas:a-bola-negra-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "13:00",
+   "filme": "nimas:the-loneliest-man-in-town-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "14:45",
+   "filme": "nimas:victor-como-toda-a-gente-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "16:45",
+   "filme": "nimas:fatherland-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "18:30",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-13",
+   "hora": "21:00",
+   "filme": "nimas:solaris-1972",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-14",
+   "hora": "13:30",
+   "filme": "nimas:a-via-lactea-1969",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-14",
+   "hora": "15:30",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-14",
+   "hora": "17:45",
+   "filme": "nimas:andrei-rublev-1966",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-14",
+   "hora": "21:30",
+   "filme": "nimas:mulholland-drive-2001",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "filme": "nimas:a-bola-negra-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-15",
+   "hora": "17:00",
+   "filme": "nimas:2046-2004",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-15",
+   "hora": "19:30",
+   "filme": "nimas:nostalgia-1983-1983",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-15",
+   "hora": "22:00",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-16",
+   "hora": "13:00",
+   "filme": "nimas:fatherland-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-16",
+   "hora": "15:00",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-16",
+   "hora": "17:30",
+   "filme": "nimas:the-loneliest-man-in-town-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-16",
+   "hora": "19:30",
+   "filme": "nimas:o-canto-das-florestas-2025",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-16",
+   "hora": "21:30",
+   "filme": "nimas:estrada-perdida-1997",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-17",
+   "hora": "13:30",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-17",
+   "hora": "15:45",
+   "filme": "nimas:gradiva-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-17",
+   "hora": "18:30",
+   "filme": "nimas:rocco-e-os-seus-irmaos-1960",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-17",
+   "hora": "22:00",
+   "filme": "nimas:fatherland-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-18",
+   "hora": "13:30",
+   "filme": "nimas:stromboli-1950",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-18",
+   "hora": "15:30",
+   "filme": "nimas:victor-como-toda-a-gente-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-18",
+   "hora": "17:15",
+   "filme": "nimas:a-casa-encantada-1945",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-18",
+   "hora": "19:30",
+   "filme": "nimas:m-butterfly-1993",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-18",
+   "hora": "21:30",
+   "filme": "nimas:gradiva-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-19",
+   "hora": "10:30",
+   "filme": "nimas:stalker-1979",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-19",
+   "hora": "13:30",
+   "filme": "nimas:casablanca-1942",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-19",
+   "hora": "15:30",
+   "filme": "nimas:the-grand-budapest-hotel-2014",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-19",
+   "hora": "17:30",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-19",
+   "hora": "20:00",
+   "filme": "nimas:lawrence-da-arabia-1962",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-20",
+   "hora": "10:30",
+   "filme": "nimas:guerra-e-paz-1956",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-20",
+   "hora": "14:30",
+   "filme": "nimas:veludo-azul-1986",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-20",
+   "hora": "17:00",
+   "filme": "nimas:fatherland-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-20",
+   "hora": "19:00",
+   "filme": "nimas:gradiva-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-20",
+   "hora": "21:45",
+   "filme": "nimas:club-kid-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-21",
+   "hora": "13:30",
+   "filme": "nimas:you-can-see-everything-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-21",
+   "hora": "17:00",
+   "filme": "nimas:a-dama-de-xangai-1947",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-21",
+   "hora": "19:00",
+   "filme": "nimas:a-savana-e-a-montanha-2024",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-21",
+   "hora": "21:30",
+   "filme": "nimas:gradiva-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-22",
+   "hora": "14:00",
+   "filme": "nimas:helena-e-os-homens-1956",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-22",
+   "hora": "16:00",
+   "filme": "nimas:a-vida-de-adele-capitulos-1-e-2-2013",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-22",
+   "hora": "19:15",
+   "filme": "nimas:cavalo-selvagem-nove-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-22",
+   "hora": "21:30",
+   "filme": "nimas:morte-em-veneza-1971",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-23",
+   "hora": "13:00",
+   "filme": "nimas:violencia-e-paixao-1974",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-23",
+   "hora": "15:15",
+   "filme": "nimas:uma-mulher-sob-influencia-1974",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-23",
+   "hora": "18:00",
+   "filme": "nimas:gradiva-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-23",
+   "hora": "21:00",
+   "filme": "nimas:a-bola-negra-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-24",
+   "hora": "13:00",
+   "filme": "nimas:viagem-em-italia-1954",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-24",
+   "hora": "15:00",
+   "filme": "nimas:casablanca-1942",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-24",
+   "hora": "17:00",
+   "filme": "nimas:tempo-suspenso-2024",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-10",
+   "hora": "18:00",
+   "filme": "saojorge:the-accompanist-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-10",
+   "hora": "18:30",
+   "filme": "saojorge:606-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-10",
+   "hora": "21:00",
+   "filme": "saojorge:queen-at-sea-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-11",
+   "hora": "18:00",
+   "filme": "saojorge:tambem-tu-clara-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-11",
+   "hora": "18:30",
+   "filme": "saojorge:bob-and-david-climb-machu-picchu-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-11",
+   "hora": "21:00",
+   "filme": "saojorge:here-im-alive-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-12",
+   "hora": "14:00",
+   "filme": "saojorge:in-memoriam-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-12",
+   "hora": "14:30",
+   "filme": "saojorge:shorts-selection-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "14:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "16:00",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "19:00",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "19:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-10",
+   "hora": "21:30",
+   "filme": "trindade:minotauro",
+   "extra": "Esgotado"
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "14:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "16:00",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "18:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "19:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "21:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-11",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "14:30",
+   "filme": "trindade:naza",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "16:00",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "16:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "17:30",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "19:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "21:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "14:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "16:00",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "17:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "18:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "21:15",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-13",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "14:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "16:00",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "18:00",
+   "filme": "trindade:you-can-see-everything",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "19:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-14",
+   "hora": "21:30",
+   "filme": "trindade:adeus-a-matiora",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "14:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "16:00",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "19:00",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "19:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-15",
+   "hora": "21:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "14:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "16:00",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "18:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "19:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-16",
+   "hora": "21:30",
+   "filme": "trindade:dune-parte-iii",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-17",
+   "hora": "19:00",
+   "filme": "trindade:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-17",
+   "hora": "21:30",
+   "filme": "trindade:fjord",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-21",
+   "hora": "21:30",
+   "filme": "trindade:blow-up",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-22",
+   "hora": "17:00",
+   "filme": "trindade:a-desconhecida",
+   "extra": ""
+  }
+ ],
+ "filmes": {
+  "cinemateca:20596": {
+   "titulo": "Song O'My Heart",
+   "realizador": "Frank Borzage",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1930 - 85 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20596"
+  },
+  "cinemateca:20630": {
+   "titulo": "Conversa com Alexander Kluge na Cinemateca Portuguesa, 15 de julho de 2021 [excerto] Der Zirkus Kommit In Die Stadt | Abschied Von Gestern | Hommage à Manoel de Oliveira Vasco da Gama - Die Afrikanerin | Die Artisten in Der Zirkuskuppel: Ratlos",
+   "realizador": "",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "In Memoriam Alexander Kluge",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20630"
+  },
+  "cinemateca:20599": {
+   "titulo": "Stranded",
+   "realizador": "Frank Borzage",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1935 - 78 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala Luís de Pina"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20599"
+  },
+  "cinemateca:20601": {
+   "titulo": "The Valley of Silent Men",
+   "realizador": "Frank Borzage",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1922 - 70 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20601"
+  },
+  "cinemateca:20561": {
+   "titulo": "Winnie The Pooh",
+   "realizador": "Stephen J. Anderson, Don Hall",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, Canadá, 2011 - 63 min",
+    "Cinemateca Júnior | Sábados em Família",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20561"
+  },
+  "cinemateca:20562": {
+   "titulo": "The Gold Rush",
+   "realizador": "Charles Chaplin",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos,, 1925 - 72 min",
+    "Cinemateca Júnior | Sábados em Família",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20562"
+  },
+  "cinemateca:20563": {
+   "titulo": "Cinema Fora da Câmara",
+   "realizador": "",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Cinemateca Júnior | Sábados em Família",
+    "Biblioteca da Cinemateca"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20563"
+  },
+  "cinemateca:20564": {
+   "titulo": "Singin' in The Rain",
+   "realizador": "Gene Kelly, Stanley Donen",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1952 - 103 min",
+    "Cinemateca Júnior | Sábados em Família",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20564"
+  },
+  "cinemateca:20631": {
+   "titulo": "A Vira Páginas | The Dark Knot at The Center | Rio Infinito | Algumas Coisas que Acontecem ao Lado de um Rio",
+   "realizador": "",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "O Dia Mais Curto",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631"
+  },
+  "cinemateca:20636": {
+   "titulo": "Palavra e Utopia",
+   "realizador": "Manoel de Oliveira",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Portugal, França, Brasil, Espanha, 2000 - 132 min",
+    "Paulo Branco Ou A Vã Glória De Produzir",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20636"
+  },
+  "cinemateca:20643": {
+   "titulo": "Chelovek S Kinoapparatom",
+   "realizador": "Dziga Vertov",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "URSS, 1929 - 66 min",
+    "Viagem Ao Fim Do Mudo",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20643"
+  },
+  "cinemateca:20621": {
+   "titulo": "Lucky Star",
+   "realizador": "Frank Borzage",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1929 - 90 min",
+    "Viagem Ao Fim Do Mudo / Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20621"
+  },
+  "cinemateca:20645": {
+   "titulo": "Sen Noci Svatojanske",
+   "realizador": "Jiří Trnka",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Checoslováquia, 1960 - 75 min",
+    "Com A Linha De Sombra",
+    "Sala Luís de Pina"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20645"
+  },
+  "cinemateca:20646": {
+   "titulo": "Adam's Rib",
+   "realizador": "George Cukor",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1949 - 101 min",
+    "O Que Quero Ver",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20646"
+  },
+  "cinemateca:20647": {
+   "titulo": "Bullets Over Broadway",
+   "realizador": "Woody Allen",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1994 - 98 min",
+    "O Que Quero Ver",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20647"
+  },
+  "cinemateca:20652": {
+   "titulo": "Curtas metragens Universidade Lusófona",
+   "realizador": "",
+   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+   "cartaz": "",
+   "info": [
+    "Ante-estreias",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20652"
+  },
+  "nimas:happy-end-2017": {
+   "titulo": "Happy End",
+   "realizador": "Michael Haneke",
+   "sinopse": "“À nossa volta, o mundo, e nós, na sua névoa, cegos.” Um retrato da vida de uma família burguesa europeia.",
+   "cartaz": "",
+   "info": [
+    "Retrospectiva integral Michael Haneke",
+    "Drama | 1h42 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/happy-end-2017"
+  },
+  "nimas:o-sacrificio-1986": {
+   "titulo": "O Sacrifício",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Alexander, jornalista e intelectual, confessa ao seu filho pequeno a preocupação que sente em relação à falta de espiritualidade no mundo moderno. Na noite do seu aniversário, irrompe a Terceira Guerra Mundial. Num momento de desespero, Alexander vira-se para Deus, argumentando e oferecendo-Lhe tudo para evitar o holocausto nuclear.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 142 min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/o-sacrificio-1986"
+  },
+  "nimas:visitas-de-uma-parente-afastada-2026": {
+   "titulo": "Visitas de Uma Parente Afastada",
+   "realizador": "Inês Oliveira",
+   "sinopse": "Ao longo de 7 anos, Mariana Viegas fotografou cenários de rodagens que viriam a ser os últimos de uma era em que os filmes eram rodados em 35mm. Hoje, revisita esses anos em que trabalhava com realizadores como Sharunas Bartas, Pedro Costa, João César Monteiro e Manoel de Oliveira. Acompanhada por alguns convidados, entre eles Paulo Branco, produtor destes filmes, leva-nos numa viagem por um arquivo surpreendente,…",
+   "cartaz": "",
+   "info": [
+    "sessão especial",
+    "Conversa com Inês Oliveira e Mariana Viegas",
+    "Documentário | 1h02 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/visitas-de-uma-parente-afastada-2026"
+  },
+  "nimas:few-of-us-1996": {
+   "titulo": "Few of Us",
+   "realizador": "Sharunas Bartas",
+   "sinopse": "Uma jovem chega de helicóptero a uma parte esquecida da Sibéria onde vivem os Tofalar, um antigo povo nómada que fora forçado a estabelecer-se ali. Neste filme quase documental, Sharunas Bartas retrata a vida deste povo numa série de imagens intuitivas – rostos, actividades quotidianas, a beleza arrebatadora da paisagem. Na ausência de diálogos, a atmosfera do filme é também criada pela encantadora banda sonora…",
+   "cartaz": "",
+   "info": [
+    "sessão especial",
+    "In memoriam Mariana Branco",
+    "Drama | 1h 45min | M/12 | Cópia 35mm"
+   ],
+   "url": "https://medeiafilmes.com/filmes/few-of-us-1996"
+  },
+  "nimas:victor-como-toda-a-gente-2026": {
+   "titulo": "Victor como Toda a Gente",
+   "realizador": "Pascal Bonitzer",
+   "sinopse": "Mergulhado na obra de Victor Hugo, o actor Robert Zucchini tenta definir o seu lugar entre o palco e a vida, entre a matéria das palavras e o mundo contemporâneo. Todas as noites, ele enche uma sala parisiense que só o quer ouvir recitar o clássico francês. O reaparecimento da filha, com quem perdera contacto, cria uma brecha emocional na sua melancolia quotidiana. Entre o palco e a vida, o novo filme de Pascal…",
+   "cartaz": "",
+   "info": [
+    "1h29 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/victor-como-toda-a-gente-2026"
+  },
+  "nimas:o-canto-das-florestas-2025": {
+   "titulo": "O Canto das Florestas",
+   "realizador": "Vincent Munier",
+   "sinopse": "Três gerações de naturalistas percorrem as florestas dos Vosges para transmitir um conhecimento construído na observação paciente da vida selvagem, numa celebração da natureza, da memória e do legado entre gerações.",
+   "cartaz": "",
+   "info": [
+    "Documentário | 1h35 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/o-canto-das-florestas-2025"
+  },
+  "nimas:fallen-angels-anjos-caidos-1995": {
+   "titulo": "Fallen Angels — Anjos Caídos",
+   "realizador": "Wong Kar Wai",
+   "sinopse": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Comédia | 1h 39min | Cópia Restaurada 4K | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/fallen-angels-anjos-caidos-1995"
+  },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
+  },
+  "nimas:dr-estranhoamor-1964": {
+   "titulo": "Dr. Estranhoamor",
+   "realizador": "Stanley Kubrick",
+   "sinopse": "Esta comédia negra sobre o nuclear em plena Guerra Fria é uma das obras-primas de Kubrick, com fabulosas actuações, destacando-se Peter Sellers, que interpreta de forma sublime várias personagens.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h35 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/dr-estranhoamor-1964"
+  },
+  "nimas:peco-a-palavra-1939": {
+   "titulo": "Peço a Palavra",
+   "realizador": "Frank Capra",
+   "sinopse": "O idealista Jefferson Smith é inesperadamente nomeado para um cargo político em Washington. Ingénuo em relação ao sistema, depressa descobre que a corrupção e os interesses instalados imperam no congresso… Entre a defesa dos ideais e a crítica política, o clássico de Frank Capra é um retrato intemporal da integridade face ao poder.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"LEFFEST – Continuação\"",
+    "Drama | 2h09 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/peco-a-palavra-1939"
+  },
+  "nimas:memorias-do-carcere-2026": {
+   "titulo": "Memórias do Cárcere",
+   "realizador": "Sérgio Graciano",
+   "sinopse": "Acusados de adultério, Ana Augusta Plácido e Camilo Castelo Branco foram encarcerados durante mais de um ano na Cadeia da Relação do Porto, ela em Junho de 1860, ele em Outubro do mesmo ano, após uma aventurosa fuga à justiça por terras do Norte.",
+   "cartaz": "",
+   "info": [
+    "sessão especial",
+    "Com conversa",
+    "Drama | 2h47 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026"
+  },
+  "nimas:happy-together-felizes-juntos-1997": {
+   "titulo": "Happy Together — Felizes Juntos",
+   "realizador": "Wong Kar Wai",
+   "sinopse": "Lai Yiu Fai e Ho Po Wing viajam para a Argentina em busca de aventuras. Pouco depois de chegar, o casal incompatibiliza-se e Ho abandona o seu parceiro. Na sua ausência, Lai arranja um emprego num bar de tango em Buenos Aires, até que Ho regressa à sua vida após ser vítima de um espancamento. Mas à medida que a vida de Lai toma uma nova direcção quando este conhece um rapaz Taiwanês, Ho continua o seu caminho de…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Romance | 1h 36min | Cópia Restaurada 4K | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/happy-together-felizes-juntos-1997"
+  },
+  "nimas:2001-odisseia-no-espaco-1968": {
+   "titulo": "2001 – Odisseia no Espaço",
+   "realizador": "Stanley Kubrick",
+   "sinopse": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968"
+  },
+  "nimas:a-bola-negra-2026": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo, Javier Ambrossi",
+   "sinopse": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "",
+   "info": [
+    "Drama, Musical | 2h35 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-bola-negra-2026"
+  },
+  "nimas:the-loneliest-man-in-town-2026": {
+   "titulo": "The Loneliest Man in Town",
+   "realizador": "Tizza Covi e Rainer Frimmel",
+   "sinopse": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical.",
+   "cartaz": "",
+   "info": [
+    "1h26 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/the-loneliest-man-in-town-2026"
+  },
+  "nimas:fatherland-2026": {
+   "titulo": "Fatherland",
+   "realizador": "Pawel Pawlikowski",
+   "sinopse": "Verão de 1949. De regresso a casa no auge da Guerra Fria, após 16 anos de exílio nos Estados Unidos, o escritor Thomas Mann e a sua filha Erika, actriz, escritora e piloto de rali, iniciam uma viagem de carro pela Alemanha em ruínas, dividida entre o domínio americano (Frankfurt) e a ocupação soviética (Weimar).",
+   "cartaz": "",
+   "info": [
+    "Drama | 1h22 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/fatherland-2026"
+  },
+  "nimas:solaris-1972": {
+   "titulo": "Solaris",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Os três últimos residentes da estação espacial Solaris têm enviado misteriosas comunicações ao controlo terrestre. Quando o astronauta e psicólogo Kris Kelvin é enviado para investigar o fenómeno, começa a sentir os mesmos sintomas estranhos que afligem os tripulantes da estação, atirando-o para uma viagem até aos mais sombrios recantos do seu consciente.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 167 min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/solaris-1972"
+  },
+  "nimas:a-via-lactea-1969": {
+   "titulo": "A Via Láctea",
+   "realizador": "Luis Buñuel",
+   "sinopse": "Pierre e Paul são dois peregrinos que estão a caminho de Santiago de Compostela. É uma viagem no espaço que se desdobra pelo tempo, e que lhes permite percorrer os grandes dogmas que pontuaram a história do catolicismo. Encontram um padre fugido de um asilo psiquiátrico, um chefe de mesa que estuda teologia e testemunham um duelo de esgrima entre um jesuíta e um jansenista. E assistem às Bodas de Canã, à cura…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Luis Buñuel – Período Francês\"",
+    "Comédia, Drama | 1h 42min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-via-lactea-1969"
+  },
+  "nimas:andrei-rublev-1966": {
+   "titulo": "Andrei Rublev",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Um conto medieval arrebatador sobre a vida do maior pintor iconográfico russo. O fresco de um período turbulento do século XV na Rússia, marcado por lutas intermináveis entre príncipes rivais e invasões. Um filme sobre o poder das imagens e das sensações.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 205 min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/andrei-rublev-1966"
+  },
+  "nimas:mulholland-drive-2001": {
+   "titulo": "Mulholland Drive",
+   "realizador": "David Lynch",
+   "sinopse": "Uma história de amor na cidade dos sonhos… De cabelos loiros, Betty Elms acaba de chegar a Hollywood para se tornar uma estrela de cinema, quando conhece uma enigmática mulher morena com amnésia. Entretanto, enquanto as duas tentam desvendar a identidade da segunda mulher, o cineasta Adam Kesher depara-se com problemas sinistros durante o casting do seu último projeto. A visão sedutora e assustadora de David Lynch…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Thriller | M/12 | Cópia Digital Restaurada | 2h27"
+   ],
+   "url": "https://medeiafilmes.com/filmes/mulholland-drive-2001"
+  },
+  "nimas:2046-2004": {
+   "titulo": "2046",
+   "realizador": "Wong Kar Wai",
+   "sinopse": "Chow Mo Wan está a escrever um livro de ficção científica sobre um comboio que viaja para um sítio chamado 2046, onde os passageiros poderão recuperar as suas memórias perdidas e de onde nunca ninguém regressou. Inspirado nas suas próprias aventuras com várias mulheres no Hotel Oriental em Hong Kong, a fronteira entre ficção e realidade em breve começa a esbater-se. Seguindo um rastro de ligações misteriosas, 2046…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Romance | 2h 9min | Cópia Restaurada 4K | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/2046-2004"
+  },
+  "nimas:nostalgia-1983-1983": {
+   "titulo": "Nostalgia (1983)",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Um poeta russo, sentindo-se aprisionado pela fama e por um casamento infeliz, parte à procura do seu passado cultural em Itália. Viaja pela Toscana com Eugenia, a sua intérprete italiana. Um encontro com Domenico, um velho aparentemente lunático, acaba por permitir ao escritor compreender o segredo da sua própria nostalgia.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h05 | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/nostalgia-1983-1983"
+  },
+  "nimas:estrada-perdida-1997": {
+   "titulo": "Estrada Perdida",
+   "realizador": "David Lynch",
+   "sinopse": "Fred Madison, um saxofonista de jazz, é acusado de assassinar a sua mulher Renee. No corredor da morte, transforma-se inexplicavelmente num jovem chamado Pete Dayton. Quando Pete é libertado, os caminhos dele e de Fred começam a cruzar-se numa teia de intrigas surrealista e cheia de suspense, orquestrada por um misterioso gangster chamado Dick Laurent.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Thriller | 2h14 | M/18 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/estrada-perdida-1997"
+  },
+  "nimas:gradiva-2026": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "",
+   "info": [
+    "2h25 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
+  },
+  "nimas:rocco-e-os-seus-irmaos-1960": {
+   "titulo": "Rocco e os seus Irmãos",
+   "realizador": "Luchino Visconti",
+   "sinopse": "\"Nunca se viu tanto de Milão num só filme.” – Luchino Visconti",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h59 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/rocco-e-os-seus-irmaos-1960"
+  },
+  "nimas:stromboli-1950": {
+   "titulo": "Stromboli",
+   "realizador": "Roberto Rossellini",
+   "sinopse": "Karen é uma refugiada. De modo a poder ficar em Itália, ela casa-se com um marinheiro da ilha de Stromboli, na Sicília. Rapidamente, o facto de ambos terem mentalidades diferentes cria conflitos entre o casal. Odiada pelos habitantes da ilha e praticamente ignorada pelo marido, Karen procura forças para sobreviver nesse contexto. Este é o filme que marca a primeira colaboração entre Rossellini e Ingrid Bergman.",
+   "cartaz": "",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "Drama | 1h21 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/stromboli-1950"
+  },
+  "nimas:a-casa-encantada-1945": {
+   "titulo": "A Casa Encantada",
+   "realizador": "Alfred Hitchcock",
+   "sinopse": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
+   "cartaz": "",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "1h58 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-casa-encantada-1945"
+  },
+  "nimas:m-butterfly-1993": {
+   "titulo": "M. Butterfly",
+   "realizador": "David Cronenberg",
+   "sinopse": "Rodado em parte na China, com Jeremy Irons, este é um filme sobre a origem ‘mental’ do desejo da sensualidade, escreveu Gianni Canova, um filme feito de cores luxuriantes, máscaras e subtis enganos. Transforma-se o amador na cousa amada.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h 41min | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/m-butterfly-1993"
+  },
+  "nimas:stalker-1979": {
+   "titulo": "Stalker",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Na chamada \"Zona Proibida\" há rumores de que existe um quarto onde os mais íntimos desejos são realizados. Um badalado escritor e um professor autoritário partem em busca deste quarto, cada um com as suas razões, que preferem não revelar. São guiados por Stalker – o guia da Zona, que é tanto um santo tolo como o apóstolo de uma nova fé.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 163 min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/stalker-1979"
+  },
+  "nimas:casablanca-1942": {
+   "titulo": "Casablanca",
+   "realizador": "Michael Curtiz",
+   "sinopse": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
+   "cartaz": "",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "Drama | 1h40 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/casablanca-1942"
+  },
+  "nimas:the-grand-budapest-hotel-2014": {
+   "titulo": "The Grand Budapest Hotel",
+   "realizador": "Wes Anderson",
+   "sinopse": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
+   "cartaz": "",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "Drama, Comédia | 1h40 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014"
+  },
+  "nimas:lawrence-da-arabia-1962": {
+   "titulo": "Lawrence da Arábia",
+   "realizador": "David Lean",
+   "sinopse": "Adaptado da autobiografia de T.E. Lawrence, intitulada The Seven Pillars of Wisdom, Lawrence da Arábia foi um dos maiores sucessos, tanto de público como de crítica (que o apelidou de “obra-prima”, filme “grandioso”, “impressionante”), do cineasta britânico David Lean. É um dos mais célebres épicos da história do cinema, e voltou a consagrar Lean com vários Óscares, sete ao todo, entre os quais os de Melhor Filme e…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Coups de Coeur\"",
+    "Drama | 3h 47min | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/lawrence-da-arabia-1962"
+  },
+  "nimas:guerra-e-paz-1956": {
+   "titulo": "Guerra e Paz",
+   "realizador": "King Vidor",
+   "sinopse": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Coups de Coeur\"",
+    "3h28 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
+  },
+  "nimas:veludo-azul-1986": {
+   "titulo": "Veludo Azul",
+   "realizador": "David Lynch",
+   "sinopse": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h 01min | M/16 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/veludo-azul-1986"
+  },
+  "nimas:you-can-see-everything-2026": {
+   "titulo": "You Can See Everything",
+   "realizador": "Nathan Fielder, Lance Oppenheim",
+   "sinopse": "YOU CAN SEE EVERYTHING acompanha Elizabeth Holmes, a fundadora da Theranos, nos 34 dias antes de se entregar às autoridades. O que começou como um retrato íntimo transformou-se numa odisseia de três anos sobre verdade, identidade, representação e controlo.",
+   "cartaz": "",
+   "info": [
+    "2h54 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/you-can-see-everything-2026"
+  },
+  "nimas:a-dama-de-xangai-1947": {
+   "titulo": "A Dama de Xangai",
+   "realizador": "Orson Welles",
+   "sinopse": "“O filme que mais me influenciou foi A Dama de Xangai.” – J-LG",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h 27min | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-dama-de-xangai-1947"
+  },
+  "nimas:a-savana-e-a-montanha-2024": {
+   "titulo": "A Savana e a Montanha",
+   "realizador": "Paulo Carneiro",
+   "sinopse": "A comunidade de Covas do Barroso descobre que uma empresa britânica planeia construir a maior mina de lítio a céu aberto da Europa a poucos metros das suas casas. O povo organiza-se para os expulsar das suas terras.",
+   "cartaz": "",
+   "info": [
+    "sessão especial",
+    "Conversa com o realizador e Fabian Figueiredo",
+    "1h17 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-savana-e-a-montanha-2024"
+  },
+  "nimas:helena-e-os-homens-1956": {
+   "titulo": "Helena e os Homens",
+   "realizador": "Jean Renoir",
+   "sinopse": "Helena, a jovem viúva de um príncipe polaco, vem viver para Paris julgando poder obter o maior sucesso junto dos homens. Uma vez este objectivo alcançado, abandona-os. Decide assim vir a ser a \"musa\" do general Rollan, o ministro de guerra, que será empurrado para um golpe de estado pelos seus oficiais. Mas um deles, o Conde de Chevincourt, igualmente apaixonado por Helena, faz abortar a conspiração ganhando o seu…",
+   "cartaz": "",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "Drama | 1h38 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/helena-e-os-homens-1956"
+  },
+  "nimas:a-vida-de-adele-capitulos-1-e-2-2013": {
+   "titulo": "A Vida de Adèle: Capítulos 1 e 2",
+   "realizador": "Abdellatif Kechiche",
+   "sinopse": "Aos 15 anos, Adèle nem sequer questiona este facto: uma rapariga namora com rapazes. A vida dela vai dar uma volta quando conhece Emma, uma rapariga jovem e de cabelo azul, que lhe vai permitir descobrir o desejo e afirmar-se como mulher, e como adulta. Adèle cresce, procura-se a si mesma, perde-se e eventualmente reencontra-se...",
+   "cartaz": "",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "Drama, Romance | 3h | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-vida-de-adele-capitulos-1-e-2-2013"
+  },
+  "nimas:cavalo-selvagem-nove-2026": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "",
+   "info": [
+    "Acção, Comédia, Crime | 1h58 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/cavalo-selvagem-nove-2026"
+  },
+  "nimas:morte-em-veneza-1971": {
+   "titulo": "Morte em Veneza",
+   "realizador": "Luchino Visconti",
+   "sinopse": "A partir da escrita de Thomas Mann, esta é uma das mais belas obras filmadas nesta cidade que fascinou os grandes escritores, pintores e cineastas, e uma “obra-prima absoluta” segundo Freddy Buache.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h 10min | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/morte-em-veneza-1971"
+  },
+  "nimas:violencia-e-paixao-1974": {
+   "titulo": "Violência e Paixão",
+   "realizador": "Luchino Visconti",
+   "sinopse": "Um reformado professor de história de arte vive sozinho num luxuoso palacete em Roma, isolado do mundo, acompanhado apenas pelas suas obras de arte. A sua solene solidão é perturbada quando a vulgar marquesa Bianca Brumonti, esposa de um industrial de direita, o convence, por via da decepção e da força, a arrendar um dos apartamentos do palacete. Forçado a interagir com o turbulento grupo composto pela marquesa, o…",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h02 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/violencia-e-paixao-1974"
+  },
+  "nimas:uma-mulher-sob-influencia-1974": {
+   "titulo": "Uma Mulher Sob Influência",
+   "realizador": "John Cassavetes",
+   "sinopse": "Devido à indiferença do seu marido e não aguentando a pressão do meio social em que vive, uma mulher cai a pouco e pouco numa espécie de suave loucura. É um dos grandes papéis de Gena Rowlands e um dos mais célebres filmes de Cassavetes.",
+   "cartaz": "",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h 26min | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/uma-mulher-sob-influencia-1974"
+  },
+  "nimas:viagem-em-italia-1954": {
+   "titulo": "Viagem em Itália",
+   "realizador": "Roberto Rossellini",
+   "sinopse": "Os Joyce são um casal inglês interpretado por Ingrid Bergman e George Sanders que viaja para Itália com o objectivo de ver uma propriedade perto de Nápoles, recentemente herdada. Rossellini transforma a história de um casal aborrecido a viajar por Itália numa história sobre crueldade e cinismo, à medida que o casamento destas duas personagens se desintegra.",
+   "cartaz": "",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "Drama | 1h37 | M/14 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/viagem-em-italia-1954"
+  },
+  "nimas:tempo-suspenso-2024": {
+   "titulo": "Tempo Suspenso",
+   "realizador": "Olivier Assayas",
+   "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
+   "cartaz": "",
+   "info": [
+    "Drama | 1h45 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
+  },
+  "saojorge:the-accompanist-tribeca-cinema-sessions": {
+   "titulo": "The Accompanist",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/The-Accompanist-Still-1-1024x576.webp",
+   "info": [
+    "126 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/the-accompanist-tribeca-cinema-sessions/"
+  },
+  "saojorge:606-tribeca-cinema-sessions": {
+   "titulo": "6:06",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/606-Still-1024x576.webp",
+   "info": [
+    "110 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/606-tribeca-cinema-sessions/"
+  },
+  "saojorge:queen-at-sea-tribeca-cinema-sessions": {
+   "titulo": "Queen At Sea",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Queen-At-Sea-Still-300x192.webp",
+   "info": [
+    "120 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/queen-at-sea-tribeca-cinema-sessions/"
+  },
+  "saojorge:tambem-tu-clara-tribeca-cinema-sessions": {
+   "titulo": "Também Tu Clara",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Tambem-Tu-Clara-Still-300x169.webp",
+   "info": [
+    "137 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/tambem-tu-clara-tribeca-cinema-sessions/"
+  },
+  "saojorge:bob-and-david-climb-machu-picchu-tribeca-cinema-sessions": {
+   "titulo": "Bob And David Climb Machu Picchu",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Bob-and-David-Climb-Machu-Picchu-Still-300x225.webp",
+   "info": [
+    "100 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/bob-and-david-climb-machu-picchu-tribeca-cinema-sessions/"
+  },
+  "saojorge:here-im-alive-tribeca-cinema-sessions": {
+   "titulo": "Here I’M Alive",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Here-Im-Alive-Still-300x200.webp",
+   "info": [
+    "100 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/here-im-alive-tribeca-cinema-sessions/"
+  },
+  "saojorge:in-memoriam-tribeca-cinema-sessions": {
+   "titulo": "In Memoriam",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/In-Memoriam-Still-300x169.webp",
+   "info": [
+    "138 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/in-memoriam-tribeca-cinema-sessions/"
+  },
+  "saojorge:shorts-selection-tribeca-cinema-sessions": {
+   "titulo": "Shorts Selection",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/cartaz_festival_digital_1920x1080_img-300x169.webp",
+   "info": [
+    "130 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/shorts-selection-tribeca-cinema-sessions/"
+  },
+  "batalha:ganhar-a-vida-1784020834519": {
+   "titulo": "Ganhar a Vida",
+   "realizador": "JoÃ£o Canijo",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ganharavida3.jpeg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/ganhar-a-vida-1784020834519/"
+  },
+  "batalha:enter-the-void-1784372720437": {
+   "titulo": "Enter the Void",
+   "realizador": "Gaspar NoÃ©",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/enter-the-void-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/enter-the-void-1784372720437/"
+  },
+  "batalha:aloise-1784127426665": {
+   "titulo": "AloÃ¯se",
+   "realizador": "Liliane de Kermadec",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/aloise-batalha-tesouros-do-arquivo.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/aloise-1784127426665/"
+  },
+  "batalha:one-flew-over-the-cuckooand39s-nest-1784120838632": {
+   "titulo": "One Flew Over the Cuckoo's Nest",
+   "realizador": "MiloÅ¡ Forman",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/one-flew-over-the-cuckoos-nest-milos-forman-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/one-flew-over-the-cuckooand39s-nest-1784120838632/"
+  },
+  "batalha:coracao-coracao-tres-menos-eu": {
+   "titulo": "CoraÃ§Ã£o, CoraÃ§Ã£o + TrÃªs Menos Eu",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/tres-menos-eu-canijo-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/coracao-coracao-tres-menos-eu/"
+  },
+  "batalha:hair-1784021548486": {
+   "titulo": "Hair",
+   "realizador": "MiloÅ¡ Forman",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/hair-milos-forman-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/hair-1784021548486/"
+  },
+  "batalha:telurismos-laboratoriais": {
+   "titulo": "Telurismos Laboratoriais",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ulia-laura-moreno-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/telurismos-laboratoriais/"
+  },
+  "batalha:os-verdes-anos-1784132848574": {
+   "titulo": "Os Verdes Anos",
+   "realizador": "Paulo Rocha",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/os-verdes-anos-paulo-rocha-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/os-verdes-anos-1784132848574/"
+  },
+  "batalha:a-matter-of-life-and-death-1784374292678": {
+   "titulo": "A Matter of Life and Death",
+   "realizador": "Michael Powell e Emeric Pressburger",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-matter-of-life-and-death-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/a-matter-of-life-and-death-1784374292678/"
+  },
+  "batalha:ernest-e-celestine-contos-de-inverno-1784289013633": {
+   "titulo": "Especial Natal em FamÃ­lia: Ernest e CÃ©lestine: Contos de Inverno",
+   "realizador": "Julien Chheng e Jean-Christophe Roger",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ernest-et-celestine-en-hiver-batalha-cinema.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/ernest-e-celestine-contos-de-inverno-1784289013633/"
+  },
+  "batalha:wasp-fish-tank": {
+   "titulo": "Wasp + Fish Tank",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/fish-tank-andrea-arnold-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/wasp-fish-tank/"
+  },
+  "batalha:its-a-wonderful-life-1784133511349": {
+   "titulo": "Itâs a Wonderful Life",
+   "realizador": "Frank Capra",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/wonderful-life-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/its-a-wonderful-life-1784133511349/"
+  },
+  "batalha:a-raiz-do-coracao-1784134301563": {
+   "titulo": "A Raiz do CoraÃ§Ã£o",
+   "realizador": "Paulo Rocha",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-raiz-do-coracao-paulo-rocha-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/a-raiz-do-coracao-1784134301563/"
+  },
+  "batalha:noite-escura-versao-do-realizador-1784045632970": {
+   "titulo": "Noite Escura [VersÃ£o do Realizador]",
+   "realizador": "JoÃ£o Canijo",
+   "sinopse": "",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/noite-escura-joao-canijo-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/calendario/program/noite-escura-versao-do-realizador-1784045632970/"
+  },
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+   "info": [
+    "155 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+  },
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+   "info": [
+    "82 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+   "info": [
+    "135 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+  },
+  "trindade:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
+   "info": [
+    "132 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+  },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
+  "trindade:naza": {
+   "titulo": "Naza",
+   "realizador": "Yuval Abraham & Rachel Szor",
+   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
+   "info": [
+    "80 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/naza"
+  },
+  "trindade:you-can-see-everything": {
+   "titulo": "You Can See Everything",
+   "realizador": "Nathan Fielder & Lance Oppenheim",
+   "sinopse": "Elizabeth Holmes, fundadora da Theranos condenada a mais de 11 anos de prisão por fraude, convidou uma equipa de filmagem a acompanhá-la nos 34 dias antes de se entregar às autoridades. O que começou como um retrato íntimo transformou-se numa odisseia de três anos sobre verdade, identidade, representação e controlo.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/YCSE_Trailer_YTThubmnail_16x9TXTLS-4a9ad.jpg",
+   "info": [
+    "174 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/you-can-see-everything"
+  },
+  "trindade:adeus-a-matiora": {
+   "titulo": "Adeus a Matiora",
+   "realizador": "Elem Klimov",
+   "sinopse": "Matiora é uma pequena aldeia, numa ilha com o mesmo nome. A existência da aldeia é ameaçada pela construção de uma barragem. Esta é a história dos habitantes de Matiora, que assistem ao fim da aldeia e se despedem da sua terra.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/adeus-a-matiora-0da93.jpg",
+   "info": [
+    "112 min",
+    "M/12"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/adeus-a-matiora"
+  },
+  "trindade:dune-parte-iii": {
+   "titulo": "Dune: Parte III",
+   "realizador": "Denis Villeneuve",
+   "sinopse": "Dune Duna Parte Três decorre quase duas décadas após Paul Atreides ter tomado o controlo do Império. Agora um Imperador impiedoso, Paul tem de enfrentar as consequências do seu reinado à medida que velhos aliados regressam, ameaças aterrorizantes emergem e a traição espreita em cada sombra. Assombrado por visões do colapso imperial e pelo reaparecimento do seu grande amor perdido, Paul é arrastado para uma vasta…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/tt31378509_STL_I-1920x1200-1-ffab9.jpg",
+   "info": [
+    "145 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/dune-parte-iii"
+  },
+  "trindade:gradiva": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1794547903259-34c00753c348ea246bccdc8bfdb2e7d1935ae965-83fae.jpg",
+   "info": [
+    "145 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/gradiva"
+  },
+  "trindade:fjord": {
+   "titulo": "Fjord",
+   "realizador": "Christian Mungiu",
+   "sinopse": "Os Gheorghiu, um casal romeno-norueguês profundamente religioso, mudam-se para um vilarejo situado num fiorde remoto, onde estreitam laços com os vizinhos. Apesar das diferenças de educação, os filhos criam vínculos de amizade. Mas quando a adolescente Elia Gheorghiu chega à escola com hematomas no corpo, a comunidade põe a família sob investigação, em mais uma peça de realismo robusto de Cristian Mungiu.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/JOYFS-934a3.png",
+   "info": [
+    "146 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/fjord"
+  },
+  "trindade:blow-up": {
+   "titulo": "Blow Up",
+   "realizador": "Michelangelo Antonioni",
+   "sinopse": "Um fotógrafo de moda capta, sem se aperceber, a morte de alguém em película, depois de seguir dois amantes num parque.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/blow-up-4fa9b.webp",
+   "info": [
+    "120 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/blow-up"
+  },
+  "trindade:a-desconhecida": {
+   "titulo": "A Desconhecida",
+   "realizador": "Arthur Harari",
+   "sinopse": "Com quase 40 anos, David Zimmerman é fotógrafo, mas ninguém sabe disso. Quando os amigos o arrastam para uma festa, ele avista uma mulher no meio da multidão e não consegue tirar os olhos dela; segue-a… Algumas horas depois, David acorda: está no corpo daquela mulher desconhecida.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/desconhecida_website-fd0f9.jpg",
+   "info": [
+    "139 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/a-desconhecida"
+  }
+ }
+}
