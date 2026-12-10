@@ -1,9 +1,9 @@
 {
- "gerado": "2026-12-10T11:21+00:00",
+ "gerado": "2026-12-10T11:23+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-10T11:20+00:00",
+   "atualizado": "2026-12-10T11:23+00:00",
    "sessoes": 16
   },
   "ide": {
@@ -12,22 +12,22 @@
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-10T11:20+00:00",
+   "atualizado": "2026-12-10T11:23+00:00",
    "sessoes": 67
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-10T11:20+00:00",
+   "atualizado": "2026-12-10T11:23+00:00",
    "sessoes": 8
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-10T11:21+00:00",
+   "atualizado": "2026-12-10T11:23+00:00",
    "sessoes": 15
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-10T11:21+00:00",
+   "atualizado": "2026-12-10T11:23+00:00",
    "sessoes": 61
   }
  },
@@ -1216,7 +1216,7 @@
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20596"
   },
   "cinemateca:20630": {
-   "titulo": "Conversa com Alexander Kluge na Cinemateca Portuguesa, 15 de julho de 2021 [excerto] Der Zirkus Kommit In Die Stadt | Abschied Von Gestern | Hommage à Manoel de Oliveira Vasco da Gama - Die Afrikanerin | Die Artisten in Der Zirkuskuppel: Ratlos",
+   "titulo": "Conversa com Alexander Kluge na Cinemateca Portuguesa, 15 de julho de 2021 [excerto]…",
    "realizador": "",
    "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
    "cartaz": "",
@@ -1260,7 +1260,7 @@
     "Cinemateca Júnior | Sábados em Família",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20561"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20561&ciclo=2136"
   },
   "cinemateca:20562": {
    "titulo": "The Gold Rush",
@@ -1272,7 +1272,7 @@
     "Cinemateca Júnior | Sábados em Família",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20562"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20562&ciclo=2136"
   },
   "cinemateca:20563": {
    "titulo": "Cinema Fora da Câmara",
@@ -1283,7 +1283,7 @@
     "Cinemateca Júnior | Sábados em Família",
     "Biblioteca da Cinemateca"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20563"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20563&ciclo=2136"
   },
   "cinemateca:20564": {
    "titulo": "Singin' in The Rain",
@@ -1295,10 +1295,10 @@
     "Cinemateca Júnior | Sábados em Família",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20564"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20564&ciclo=2136"
   },
   "cinemateca:20631": {
-   "titulo": "A Vira Páginas | The Dark Knot at The Center | Rio Infinito | Algumas Coisas que Acontecem ao Lado de um Rio",
+   "titulo": "A Vira Páginas | The Dark Knot at The Center | Rio Infinito | Algumas Coisas que…",
    "realizador": "",
    "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
    "cartaz": "",
@@ -1306,7 +1306,7 @@
     "O Dia Mais Curto",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631&ciclo=2144"
   },
   "cinemateca:20636": {
    "titulo": "Palavra e Utopia",
@@ -1318,7 +1318,7 @@
     "Paulo Branco Ou A Vã Glória De Produzir",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20636"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20636&ciclo=2145"
   },
   "cinemateca:20643": {
    "titulo": "Chelovek S Kinoapparatom",
@@ -1330,7 +1330,7 @@
     "Viagem Ao Fim Do Mudo",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20643"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20643&ciclo=2146"
   },
   "cinemateca:20621": {
    "titulo": "Lucky Star",
@@ -1342,7 +1342,7 @@
     "Viagem Ao Fim Do Mudo / Frank Borzage – O Lugar Mais Sagrado",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20621"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20621&ciclo=2147"
   },
   "cinemateca:20645": {
    "titulo": "Sen Noci Svatojanske",
@@ -1354,7 +1354,7 @@
     "Com A Linha De Sombra",
     "Sala Luís de Pina"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20645"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20645&ciclo=2149"
   },
   "cinemateca:20646": {
    "titulo": "Adam's Rib",
@@ -1366,7 +1366,7 @@
     "O Que Quero Ver",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20646"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20646&ciclo=2150"
   },
   "cinemateca:20647": {
    "titulo": "Bullets Over Broadway",
@@ -1378,7 +1378,7 @@
     "O Que Quero Ver",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20647"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20647&ciclo=2150"
   },
   "cinemateca:20652": {
    "titulo": "Curtas metragens Universidade Lusófona",
@@ -1389,13 +1389,13 @@
     "Ante-estreias",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20652"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20652&ciclo=2151"
   },
   "nimas:happy-end-2017": {
    "titulo": "Happy End",
    "realizador": "Michael Haneke",
    "sinopse": "“À nossa volta, o mundo, e nós, na sua névoa, cegos.” Um retrato da vida de uma família burguesa europeia.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/happy_end_poster.jpg",
    "info": [
     "Retrospectiva integral Michael Haneke",
     "Drama | 1h42 | M/12"
@@ -1406,7 +1406,7 @@
    "titulo": "O Sacrifício",
    "realizador": "Andrei Tarkovsky",
    "sinopse": "Alexander, jornalista e intelectual, confessa ao seu filho pequeno a preocupação que sente em relação à falta de espiritualidade no mundo moderno. Na noite do seu aniversário, irrompe a Terceira Guerra Mundial. Num momento de desespero, Alexander vira-se para Deus, argumentando e oferecendo-Lhe tudo para evitar o holocausto nuclear.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/o-sacrificio.jpeg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 142 min | M/12 | Cópia Restaurada"
@@ -1417,7 +1417,7 @@
    "titulo": "Visitas de Uma Parente Afastada",
    "realizador": "Inês Oliveira",
    "sinopse": "Ao longo de 7 anos, Mariana Viegas fotografou cenários de rodagens que viriam a ser os últimos de uma era em que os filmes eram rodados em 35mm. Hoje, revisita esses anos em que trabalhava com realizadores como Sharunas Bartas, Pedro Costa, João César Monteiro e Manoel de Oliveira. Acompanhada por alguns convidados, entre eles Paulo Branco, produtor destes filmes, leva-nos numa viagem por um arquivo surpreendente,…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/847587259_18114794840586247_487504127403459230_n1.jpg",
    "info": [
     "sessão especial",
     "Conversa com Inês Oliveira e Mariana Viegas",
@@ -1429,7 +1429,7 @@
    "titulo": "Few of Us",
    "realizador": "Sharunas Bartas",
    "sinopse": "Uma jovem chega de helicóptero a uma parte esquecida da Sibéria onde vivem os Tofalar, um antigo povo nómada que fora forçado a estabelecer-se ali. Neste filme quase documental, Sharunas Bartas retrata a vida deste povo numa série de imagens intuitivas – rostos, actividades quotidianas, a beleza arrebatadora da paisagem. Na ausência de diálogos, a atmosfera do filme é também criada pela encantadora banda sonora…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/re0wyvn0z26pqesgjfoybwyojrl.jpg",
    "info": [
     "sessão especial",
     "In memoriam Mariana Branco",
@@ -1441,7 +1441,7 @@
    "titulo": "Victor como Toda a Gente",
    "realizador": "Pascal Bonitzer",
    "sinopse": "Mergulhado na obra de Victor Hugo, o actor Robert Zucchini tenta definir o seu lugar entre o palco e a vida, entre a matéria das palavras e o mundo contemporâneo. Todas as noites, ele enche uma sala parisiense que só o quer ouvir recitar o clássico francês. O reaparecimento da filha, com quem perdera contacto, cria uma brecha emocional na sua melancolia quotidiana. Entre o palco e a vida, o novo filme de Pascal…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/victor_como_toda_a_gente_poster_digital.jpg",
    "info": [
     "1h29 | M/12"
    ],
@@ -1451,7 +1451,7 @@
    "titulo": "O Canto das Florestas",
    "realizador": "Vincent Munier",
    "sinopse": "Três gerações de naturalistas percorrem as florestas dos Vosges para transmitir um conhecimento construído na observação paciente da vida selvagem, numa celebração da natureza, da memória e do legado entre gerações.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/o-canto-das-florestas_poster_web.jpg",
    "info": [
     "Documentário | 1h35 | M/12"
    ],
@@ -1461,7 +1461,7 @@
    "titulo": "Fallen Angels — Anjos Caídos",
    "realizador": "Wong Kar Wai",
    "sinopse": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/fallen-angels-poster.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama, Comédia | 1h 39min | Cópia Restaurada 4K | M/16"
@@ -1472,7 +1472,7 @@
    "titulo": "Club Kid",
    "realizador": "Jordan Firstman",
    "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
    "info": [
     "Comédia, Drama | 2h02 | M/16"
    ],
@@ -1482,7 +1482,7 @@
    "titulo": "Dr. Estranhoamor",
    "realizador": "Stanley Kubrick",
    "sinopse": "Esta comédia negra sobre o nuclear em plena Guerra Fria é uma das obras-primas de Kubrick, com fabulosas actuações, destacando-se Peter Sellers, que interpreta de forma sublime várias personagens.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bzwi3ztmxnjctmjdlns00nmuwlwfim2ytzduyy2i3n2mxyte0xkeyxkfqcgdeqxvynzkwmjq5nzm_v1.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "1h35 | M/12 | Cópia Restaurada 4K"
@@ -1493,7 +1493,7 @@
    "titulo": "Peço a Palavra",
    "realizador": "Frank Capra",
    "sinopse": "O idealista Jefferson Smith é inesperadamente nomeado para um cargo político em Washington. Ingénuo em relação ao sistema, depressa descobre que a corrupção e os interesses instalados imperam no congresso… Entre a defesa dos ideais e a crítica política, o clássico de Frank Capra é um retrato intemporal da integridade face ao poder.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mr_smith_goes_to_washington_1939_poster.jpg",
    "info": [
     "Ciclo \"LEFFEST – Continuação\"",
     "Drama | 2h09 | M/12 | Cópia Restaurada"
@@ -1504,7 +1504,7 @@
    "titulo": "Memórias do Cárcere",
    "realizador": "Sérgio Graciano",
    "sinopse": "Acusados de adultério, Ana Augusta Plácido e Camilo Castelo Branco foram encarcerados durante mais de um ano na Cadeia da Relação do Porto, ela em Junho de 1860, ele em Outubro do mesmo ano, após uma aventurosa fuga à justiça por terras do Norte.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/memorias-do-carcere.jpg",
    "info": [
     "sessão especial",
     "Com conversa",
@@ -1516,7 +1516,7 @@
    "titulo": "Happy Together — Felizes Juntos",
    "realizador": "Wong Kar Wai",
    "sinopse": "Lai Yiu Fai e Ho Po Wing viajam para a Argentina em busca de aventuras. Pouco depois de chegar, o casal incompatibiliza-se e Ho abandona o seu parceiro. Na sua ausência, Lai arranja um emprego num bar de tango em Buenos Aires, até que Ho regressa à sua vida após ser vítima de um espancamento. Mas à medida que a vida de Lai toma uma nova direcção quando este conhece um rapaz Taiwanês, Ho continua o seu caminho de…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/happy-together-poster-digital-lq.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama, Romance | 1h 36min | Cópia Restaurada 4K | M/16"
@@ -1527,7 +1527,7 @@
    "titulo": "2001 – Odisseia no Espaço",
    "realizador": "Stanley Kubrick",
    "sinopse": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/bd37d22003b45820ca37089ec1192e01.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
@@ -1538,7 +1538,7 @@
    "titulo": "A Bola Negra",
    "realizador": "Javier Calvo, Javier Ambrossi",
    "sinopse": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bogu5odg4mdmtnjlios00ywyzlwflogutoguwmjnmzguyowq0xkeyxkfqcgc_v1_fmjpg_ux1000.jpg",
    "info": [
     "Drama, Musical | 2h35 | M/16"
    ],
@@ -1548,7 +1548,7 @@
    "titulo": "The Loneliest Man in Town",
    "realizador": "Tizza Covi e Rainer Frimmel",
    "sinopse": "O músico de blues Al Cook vive rodeado de memórias. O seu apartamento e estúdio na cave estão repletos de livros, cassetes VHS e discos de vinil. Neste espaço, o tempo parece ter parado, mas o mundo lá fora seguiu em frente. Quando uma imobiliária decide demolir a sua casa, Al Cook vê-se obrigado a libertar-se dos seus tesouros, um a um. Perante a perda total, escolhe um recomeço radical.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_pt_loneliest_low_res_sem_data.jpg",
    "info": [
     "1h26 | M/12"
    ],
@@ -1558,7 +1558,7 @@
    "titulo": "Fatherland",
    "realizador": "Pawel Pawlikowski",
    "sinopse": "Verão de 1949. De regresso a casa no auge da Guerra Fria, após 16 anos de exílio nos Estados Unidos, o escritor Thomas Mann e a sua filha Erika, actriz, escritora e piloto de rali, iniciam uma viagem de carro pela Alemanha em ruínas, dividida entre o domínio americano (Frankfurt) e a ocupação soviética (Weimar).",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/fatherland---cartaz-70x100cm.jpg",
    "info": [
     "Drama | 1h22 | M/12"
    ],
@@ -1568,7 +1568,7 @@
    "titulo": "Solaris",
    "realizador": "Andrei Tarkovsky",
    "sinopse": "Os três últimos residentes da estação espacial Solaris têm enviado misteriosas comunicações ao controlo terrestre. Quando o astronauta e psicólogo Kris Kelvin é enviado para investigar o fenómeno, começa a sentir os mesmos sintomas estranhos que afligem os tripulantes da estação, atirando-o para uma viagem até aos mais sombrios recantos do seu consciente.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/solaris.jpeg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 167 min | M/12 | Cópia Restaurada"
@@ -1579,7 +1579,7 @@
    "titulo": "A Via Láctea",
    "realizador": "Luis Buñuel",
    "sinopse": "Pierre e Paul são dois peregrinos que estão a caminho de Santiago de Compostela. É uma viagem no espaço que se desdobra pelo tempo, e que lhes permite percorrer os grandes dogmas que pontuaram a história do catolicismo. Encontram um padre fugido de um asilo psiquiátrico, um chefe de mesa que estuda teologia e testemunham um duelo de esgrima entre um jesuíta e um jansenista. E assistem às Bodas de Canã, à cura…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/voie-lactee-la_07d0a0e3.jpg",
    "info": [
     "Ciclo \"Luis Buñuel – Período Francês\"",
     "Comédia, Drama | 1h 42min | M/12 | Cópia Restaurada"
@@ -1590,7 +1590,7 @@
    "titulo": "Andrei Rublev",
    "realizador": "Andrei Tarkovsky",
    "sinopse": "Um conto medieval arrebatador sobre a vida do maior pintor iconográfico russo. O fresco de um período turbulento do século XV na Rússia, marcado por lutas intermináveis entre príncipes rivais e invasões. Um filme sobre o poder das imagens e das sensações.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/andrei-rublev-1.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 205 min | M/12 | Cópia Restaurada"
@@ -1601,7 +1601,7 @@
    "titulo": "Mulholland Drive",
    "realizador": "David Lynch",
    "sinopse": "Uma história de amor na cidade dos sonhos… De cabelos loiros, Betty Elms acaba de chegar a Hollywood para se tornar uma estrela de cinema, quando conhece uma enigmática mulher morena com amnésia. Entretanto, enquanto as duas tentam desvendar a identidade da segunda mulher, o cineasta Adam Kesher depara-se com problemas sinistros durante o casting do seu último projeto. A visão sedutora e assustadora de David Lynch…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/7f124d28-mulholland-drive-cartaz-web-716x1024.png",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama, Thriller | M/12 | Cópia Digital Restaurada | 2h27"
@@ -1612,7 +1612,7 @@
    "titulo": "2046",
    "realizador": "Wong Kar Wai",
    "sinopse": "Chow Mo Wan está a escrever um livro de ficção científica sobre um comboio que viaja para um sítio chamado 2046, onde os passageiros poderão recuperar as suas memórias perdidas e de onde nunca ninguém regressou. Inspirado nas suas próprias aventuras com várias mulheres no Hotel Oriental em Hong Kong, a fronteira entre ficção e realidade em breve começa a esbater-se. Seguindo um rastro de ligações misteriosas, 2046…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/2046-poster-lq2.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama, Romance | 2h 9min | Cópia Restaurada 4K | M/12"
@@ -1623,7 +1623,7 @@
    "titulo": "Nostalgia (1983)",
    "realizador": "Andrei Tarkovsky",
    "sinopse": "Um poeta russo, sentindo-se aprisionado pela fama e por um casamento infeliz, parte à procura do seu passado cultural em Itália. Viaja pela Toscana com Eugenia, a sua intérprete italiana. Um encontro com Domenico, um velho aparentemente lunático, acaba por permitir ao escritor compreender o segredo da sua própria nostalgia.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/nostalgia1.jpeg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h05 | M/16 | Cópia Restaurada"
@@ -1634,7 +1634,7 @@
    "titulo": "Estrada Perdida",
    "realizador": "David Lynch",
    "sinopse": "Fred Madison, um saxofonista de jazz, é acusado de assassinar a sua mulher Renee. No corredor da morte, transforma-se inexplicavelmente num jovem chamado Pete Dayton. Quando Pete é libertado, os caminhos dele e de Fred começam a cruzar-se numa teia de intrigas surrealista e cheia de suspense, orquestrada por um misterioso gangster chamado Dick Laurent.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/4d588e1e-lost-highway-cartaz-web-717x1024.png",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Thriller | 2h14 | M/18 | Cópia Restaurada"
@@ -1645,7 +1645,7 @@
    "titulo": "Gradiva",
    "realizador": "Marine Atlan",
    "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
    "info": [
     "2h25 | M/14"
    ],
@@ -1655,7 +1655,7 @@
    "titulo": "Rocco e os seus Irmãos",
    "realizador": "Luchino Visconti",
    "sinopse": "\"Nunca se viu tanto de Milão num só filme.” – Luchino Visconti",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/crac_rocco_28x40_web.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h59 | M/12 | Cópia Restaurada"
@@ -1666,7 +1666,7 @@
    "titulo": "Stromboli",
    "realizador": "Roberto Rossellini",
    "sinopse": "Karen é uma refugiada. De modo a poder ficar em Itália, ela casa-se com um marinheiro da ilha de Stromboli, na Sicília. Rapidamente, o facto de ambos terem mentalidades diferentes cria conflitos entre o casal. Odiada pelos habitantes da ilha e praticamente ignorada pelo marido, Karen procura forças para sobreviver nesse contexto. Este é o filme que marca a primeira colaboração entre Rossellini e Ingrid Bergman.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/stromboli.jpg",
    "info": [
     "Ciclo Ingrid Bergman",
     "Drama | 1h21 | M/12 | Cópia Restaurada"
@@ -1677,7 +1677,7 @@
    "titulo": "A Casa Encantada",
    "realizador": "Alfred Hitchcock",
    "sinopse": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/211.jpg",
    "info": [
     "Ciclo Ingrid Bergman",
     "1h58 | M/12 | Cópia Restaurada 4K"
@@ -1688,7 +1688,7 @@
    "titulo": "M. Butterfly",
    "realizador": "David Cronenberg",
    "sinopse": "Rodado em parte na China, com Jeremy Irons, este é um filme sobre a origem ‘mental’ do desejo da sensualidade, escreveu Gianni Canova, um filme feito de cores luxuriantes, máscaras e subtis enganos. Transforma-se o amador na cousa amada.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bodhhmgewogetndjjmi00owq1lthlzjitntk3y2izzthlnjdkxkeyxkfqcgdeqxvymta0mju0ng_v1_fmjpg_ux838.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "1h 41min | M/16 | Cópia Restaurada"
@@ -1699,7 +1699,7 @@
    "titulo": "Stalker",
    "realizador": "Andrei Tarkovsky",
    "sinopse": "Na chamada \"Zona Proibida\" há rumores de que existe um quarto onde os mais íntimos desejos são realizados. Um badalado escritor e um professor autoritário partem em busca deste quarto, cada um com as suas razões, que preferem não revelar. São guiados por Stalker – o guia da Zona, que é tanto um santo tolo como o apóstolo de uma nova fé.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/stalker-3.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 163 min | M/12 | Cópia Restaurada"
@@ -1710,7 +1710,7 @@
    "titulo": "Casablanca",
    "realizador": "Michael Curtiz",
    "sinopse": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/1-3266251536.jpg",
    "info": [
     "Ciclo Ingrid Bergman",
     "Drama | 1h40 | M/12 | Cópia Restaurada"
@@ -1721,7 +1721,7 @@
    "titulo": "The Grand Budapest Hotel",
    "realizador": "Wes Anderson",
    "sinopse": "Inspirado na escrita de Stefan Zweig, e com uma estética vizinha das paisagens românticas de Caspar David Friedrich, esta é a história de um concierge de hotel e do seu ajudante num mundo crepuscular ameaçado pela barbárie.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/the-grand-budapest-hotel-poster.jpg",
    "info": [
     "Ciclo Léa Seydoux",
     "Drama, Comédia | 1h40 | M/12 | Cópia Restaurada"
@@ -1732,7 +1732,7 @@
    "titulo": "Lawrence da Arábia",
    "realizador": "David Lean",
    "sinopse": "Adaptado da autobiografia de T.E. Lawrence, intitulada The Seven Pillars of Wisdom, Lawrence da Arábia foi um dos maiores sucessos, tanto de público como de crítica (que o apelidou de “obra-prima”, filme “grandioso”, “impressionante”), do cineasta britânico David Lean. É um dos mais célebres épicos da história do cinema, e voltou a consagrar Lean com vários Óscares, sete ao todo, entre os quais os de Melhor Filme e…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/lawrence_of_arabia_ver3_xxlg.jpeg",
    "info": [
     "Ciclo \"Coups de Coeur\"",
     "Drama | 3h 47min | M/12 | Cópia Restaurada 4K"
@@ -1743,7 +1743,7 @@
    "titulo": "Guerra e Paz",
    "realizador": "King Vidor",
    "sinopse": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnmjjothlytytyzflzc00nji1lwfhnzitymiznzk5ndzkzmrml2ltywdll2ltywdlxkeyxkfqcgdeqxvynjc1ntyymjg_v1_fmjpg_uy3306.jpg",
    "info": [
     "Ciclo \"Coups de Coeur\"",
     "3h28 | M/12 | Cópia Restaurada"
@@ -1754,7 +1754,7 @@
    "titulo": "Veludo Azul",
    "realizador": "David Lynch",
    "sinopse": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/7hlgzjxlgyecs1mk3lsn3e72l5n.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h 01min | M/16 | Cópia Restaurada 4K"
@@ -1765,7 +1765,7 @@
    "titulo": "You Can See Everything",
    "realizador": "Nathan Fielder, Lance Oppenheim",
    "sinopse": "YOU CAN SEE EVERYTHING acompanha Elizabeth Holmes, a fundadora da Theranos, nos 34 dias antes de se entregar às autoridades. O que começou como um retrato íntimo transformou-se numa odisseia de três anos sobre verdade, identidade, representação e controlo.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/ycse_poster_720x1024px.jpg",
    "info": [
     "2h54 | M/12"
    ],
@@ -1775,7 +1775,7 @@
    "titulo": "A Dama de Xangai",
    "realizador": "Orson Welles",
    "sinopse": "“O filme que mais me influenciou foi A Dama de Xangai.” – J-LG",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/the_lady_from_shanghai_1947_poster.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "1h 27min | M/12 | Cópia Restaurada 4K"
@@ -1786,7 +1786,7 @@
    "titulo": "A Savana e a Montanha",
    "realizador": "Paulo Carneiro",
    "sinopse": "A comunidade de Covas do Barroso descobre que uma empresa britânica planeia construir a maior mina de lítio a céu aberto da Europa a poucos metros das suas casas. O povo organiza-se para os expulsar das suas terras.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/asavanaeamontanha_1-min.jpg",
    "info": [
     "sessão especial",
     "Conversa com o realizador e Fabian Figueiredo",
@@ -1798,7 +1798,7 @@
    "titulo": "Helena e os Homens",
    "realizador": "Jean Renoir",
    "sinopse": "Helena, a jovem viúva de um príncipe polaco, vem viver para Paris julgando poder obter o maior sucesso junto dos homens. Uma vez este objectivo alcançado, abandona-os. Decide assim vir a ser a \"musa\" do general Rollan, o ministro de guerra, que será empurrado para um golpe de estado pelos seus oficiais. Mas um deles, o Conde de Chevincourt, igualmente apaixonado por Helena, faz abortar a conspiração ganhando o seu…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/f2464bb45d37f0b7f64d3c518112fe90.jpg",
    "info": [
     "Ciclo Ingrid Bergman",
     "Drama | 1h38 | M/12 | Cópia Restaurada"
@@ -1809,7 +1809,7 @@
    "titulo": "A Vida de Adèle: Capítulos 1 e 2",
    "realizador": "Abdellatif Kechiche",
    "sinopse": "Aos 15 anos, Adèle nem sequer questiona este facto: uma rapariga namora com rapazes. A vida dela vai dar uma volta quando conhece Emma, uma rapariga jovem e de cabelo azul, que lhe vai permitir descobrir o desejo e afirmar-se como mulher, e como adulta. Adèle cresce, procura-se a si mesma, perde-se e eventualmente reencontra-se...",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/a-vida-de-adele-poster.jpg",
    "info": [
     "Ciclo Léa Seydoux",
     "Drama, Romance | 3h | M/16"
@@ -1820,7 +1820,7 @@
    "titulo": "Cavalo Selvagem Nove",
    "realizador": "Martin McDonagh",
    "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/wh9_68x98.jpg",
    "info": [
     "Acção, Comédia, Crime | 1h58 | M/16"
    ],
@@ -1830,7 +1830,7 @@
    "titulo": "Morte em Veneza",
    "realizador": "Luchino Visconti",
    "sinopse": "A partir da escrita de Thomas Mann, esta é uma das mais belas obras filmadas nesta cidade que fascinou os grandes escritores, pintores e cineastas, e uma “obra-prima absoluta” segundo Freddy Buache.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/ylcpjepslyy2bv5dypicfaov0ic.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h 10min | M/12 | Cópia Restaurada 4K"
@@ -1841,7 +1841,7 @@
    "titulo": "Violência e Paixão",
    "realizador": "Luchino Visconti",
    "sinopse": "Um reformado professor de história de arte vive sozinho num luxuoso palacete em Roma, isolado do mundo, acompanhado apenas pelas suas obras de arte. A sua solene solidão é perturbada quando a vulgar marquesa Bianca Brumonti, esposa de um industrial de direita, o convence, por via da decepção e da força, a arrendar um dos apartamentos do palacete. Forçado a interagir com o turbulento grupo composto pela marquesa, o…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/707698_poster.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h02 | M/12 | Cópia Restaurada 4K"
@@ -1852,7 +1852,7 @@
    "titulo": "Uma Mulher Sob Influência",
    "realizador": "John Cassavetes",
    "sinopse": "Devido à indiferença do seu marido e não aguentando a pressão do meio social em que vive, uma mulher cai a pouco e pouco numa espécie de suave loucura. É um dos grandes papéis de Gena Rowlands e um dos mais célebres filmes de Cassavetes.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/cassavetes_cartaz_uma_mulher_sob_influencia.jpg",
    "info": [
     "Ciclo \"Os favoritos dos espectadores do Nimas\"",
     "Drama | 2h 26min | M/12 | Cópia Restaurada"
@@ -1863,7 +1863,7 @@
    "titulo": "Viagem em Itália",
    "realizador": "Roberto Rossellini",
    "sinopse": "Os Joyce são um casal inglês interpretado por Ingrid Bergman e George Sanders que viaja para Itália com o objectivo de ver uma propriedade perto de Nápoles, recentemente herdada. Rossellini transforma a história de um casal aborrecido a viajar por Itália numa história sobre crueldade e cinismo, à medida que o casamento destas duas personagens se desintegra.",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/viagem-em-italia.jpeg",
    "info": [
     "Ciclo Ingrid Bergman",
     "Drama | 1h37 | M/14 | Cópia Restaurada"
@@ -1874,7 +1874,7 @@
    "titulo": "Tempo Suspenso",
    "realizador": "Olivier Assayas",
    "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
-   "cartaz": "",
+   "cartaz": "https://medeiafilmes.com/uploads/library/tempo_suspenso_poster_digital.jpg",
    "info": [
     "Drama | 1h45 | M/14"
    ],
@@ -1883,7 +1883,7 @@
   "saojorge:the-accompanist-tribeca-cinema-sessions": {
    "titulo": "The Accompanist",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "A hilariante e irreverente Sylvia torna-se uma mãe de acolhimento improvável para a pequena Emily, de 8 anos, retirada aos cuidados do avô afetado por demência após um incidente quase fatal. Quando a pequena Emily, de 9 anos, diz acidentalmente a um adulto que o avô, afetado por demência, quase os matou, é retirada da sua guarda por uma assistente social inexperiente e colocada com Sylvia, uma mãe de acolhimento de…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/The-Accompanist-Still-1-1024x576.webp",
    "info": [
     "126 min",
@@ -1894,7 +1894,7 @@
   "saojorge:606-tribeca-cinema-sessions": {
    "titulo": "6:06",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "6:06 é um filme pensado para um público jovem-adulto, que aqui vai encontrar uma ressonância imediata: uma estética forte, uma banda sonora urbana e um tema muito atual – O Leo é um jovem de 26 anos e vive preso num ciclo: cada dia começa precisamente às 6h06. O Leo tem vinte e seis anos e vive uma vida a preto e branco. Os seus dias começam sempre às 6:06, preenchidos por empregos miseráveis e por uma corrida…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/606-Still-1024x576.webp",
    "info": [
     "110 min",
@@ -1905,7 +1905,7 @@
   "saojorge:queen-at-sea-tribeca-cinema-sessions": {
    "titulo": "Queen At Sea",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "À medida que a demência vai comprometendo a capacidade de uma mulher comunicar o seu mundo interior, o marido e a filha enfrentam a dificuldade de agir no seu melhor interesse, navegando entre o amor e as frágeis fronteiras que separam o cuidado, a proteção e a autonomia. Amanda e o seu padrasto, Martin, lutam com um dilema moral em torno da mãe de Amanda, Leslie, que sofre de demência avançada. À medida que…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Queen-At-Sea-Still-300x192.webp",
    "info": [
     "120 min",
@@ -1916,7 +1916,7 @@
   "saojorge:tambem-tu-clara-tribeca-cinema-sessions": {
    "titulo": "Também Tu Clara",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Um filme de António Borges Correia, integrado na secção portuguesa do festival. Recentemente desempregada, a Clara vive num bairro clandestino e acaba de receber a notícia de que a sua casa foi vendida em leilão. Em vez de enfrentar a realidade, entra em transe, numa jornada de evasão entre visões bizarras e mensagens incompletas. Clara, atriz, 50 anos. Recentemente desempregada, habita num bairro clandestino e…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Tambem-Tu-Clara-Still-300x169.webp",
    "info": [
     "137 min",
@@ -1927,7 +1927,7 @@
   "saojorge:bob-and-david-climb-machu-picchu-tribeca-cinema-sessions": {
    "titulo": "Bob And David Climb Machu Picchu",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Uma viagem motivada pela lista de desejos de um e pelo ataque cardíaco do outro, o filme acompanha Bob Odenkirk e David Cross na sua subida a Machu Picchu, enquanto se fazem rir mutuamente e refletem sobre a sua amizade, as suas carreiras e a própria fragilidade da vida. Bob Odenkirk e David Cross são amigos e colegas há décadas, tendo criado e protagonizado comédias e dramas icónicos como Mr. Show, Arrested…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Bob-and-David-Climb-Machu-Picchu-Still-300x225.webp",
    "info": [
     "100 min",
@@ -1938,7 +1938,7 @@
   "saojorge:here-im-alive-tribeca-cinema-sessions": {
    "titulo": "Here I’M Alive",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Uma noite. Uma cidade. Migrantes, profissionais do sexo e sonhadores agitam-se na face oculta digital de Nova Iorque, nesta epopeia urbana neo-realista impulsionada pelo rap underground e pelo jazz espiritual. Cru, inesquecível e inconfundivelmente nova-iorquino. Ao longo de uma única noite na cidade de Nova Iorque, um grupo de sonhadores e sobreviventes percorrem a face oculta digital da cidade, todos à procura de…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Here-Im-Alive-Still-300x200.webp",
    "info": [
     "100 min",
@@ -1949,7 +1949,7 @@
   "saojorge:in-memoriam-tribeca-cinema-sessions": {
    "titulo": "In Memoriam",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Qual é a única coisa que um homem prestes a morrer sente que provará que a sua vida valeu a pena? Um lugar no segmento “In Memoriam” dos Academy Awards®, claro. Uma comédia dramática singular e comovente sobre acordar para a vida antes que seja tarde demais. Langston (Marc Maron), um ator outrora respeitado e agora relegado a papéis de uma única cena, ficou preso ao passado. Com uma filha adolescente que mal…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/In-Memoriam-Still-300x169.webp",
    "info": [
     "138 min",
@@ -1960,7 +1960,7 @@
   "saojorge:shorts-selection-tribeca-cinema-sessions": {
    "titulo": "Shorts Selection",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Sessão de 4 shorts seguida de conversa com os realizadores. A seleção oficial de curtas-metragens do Tribeca Lisboa 2026 reúne quatro visões singulares do cinema contemporâneo numa única sessão. De um olhar aberto ao humanismo em Born Blind de Ângelo Rodrigues, ao olhar afetivo de Bom dia (Uma Espécie de Oração) de Diogo Brito; da busca de uma fatia da nossa contemporaneidade em Prova de Cor de Joana Botelho, às…",
    "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/cartaz_festival_digital_1920x1080_img-300x169.webp",
    "info": [
     "130 min",
@@ -1970,115 +1970,115 @@
   },
   "batalha:ganhar-a-vida-1784020834519": {
    "titulo": "Ganhar a Vida",
-   "realizador": "JoÃ£o Canijo",
-   "sinopse": "",
+   "realizador": "João Canijo",
+   "sinopse": "A começar esta retrospetiva, apresentamos um filme singular, no qual se começam a acentuar as características noturnas e claustrofóbicas das narrativas de João Canijo, aqui no território da emigração portuguesa em França. Cidália vive com a família nos arredores de Paris e dedica a sua vida ao trabalho para juntar dinheiro. Quando o filho mais velho é morto pela polícia, vê-se forçada a abandonar a discrição que…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ganharavida3.jpeg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/ganhar-a-vida-1784020834519/"
+   "url": "https://www.batalhacentrodecinema.pt/program/ganhar-a-vida-1784020834519/"
   },
   "batalha:enter-the-void-1784372720437": {
    "titulo": "Enter the Void",
-   "realizador": "Gaspar NoÃ©",
-   "sinopse": "",
+   "realizador": "Gaspar Noé",
+   "sinopse": "Em Tóquio, os órfãos Oscar e Linda sobrevivem à margem da sociedade: ele trafica drogas, ela trabalha num clube de striptease. Após ser morto numa operação policial, Oscar recusa abandonar o mundo dos vivos, preso à promessa de proteger a irmã. Através de movimentos fluidos de câmara e da alternância entre o ponto de vista do protagonista morto e uma perspetiva omnisciente, o filme dissolve as fronteiras entre…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/enter-the-void-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/enter-the-void-1784372720437/"
+   "url": "https://www.batalhacentrodecinema.pt/program/enter-the-void-1784372720437/"
   },
   "batalha:aloise-1784127426665": {
-   "titulo": "AloÃ¯se",
+   "titulo": "Aloïse",
    "realizador": "Liliane de Kermadec",
-   "sinopse": "",
+   "sinopse": "Aloïse Corbaz, uma das figuras mais reconhecidas da art brut, vê a sua vida mudar quando é diagnosticada com esquizofrenia e internada numa instituição psiquiátrica, onde permanecerá durante mais de quatro décadas. Liliane de Kermadec aborda os anos de confinamento da artista suíça e a forma como a escrita e a pintura se tornaram linguagens para expressar o seu imaginário. Com Isabelle Huppert num dos seus…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/aloise-batalha-tesouros-do-arquivo.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/aloise-1784127426665/"
+   "url": "https://www.batalhacentrodecinema.pt/program/aloise-1784127426665/"
   },
   "batalha:one-flew-over-the-cuckooand39s-nest-1784120838632": {
    "titulo": "One Flew Over the Cuckoo's Nest",
-   "realizador": "MiloÅ¡ Forman",
-   "sinopse": "",
+   "realizador": "Miloš Forman",
+   "sinopse": "Em 1963, um pequeno criminoso finge sofrer de insanidade para cumprir pena numa instituição psiquiátrica no estado de Oregon, nos EUA, em vez de ir para a prisão. Aí, desafia a autoridade opressiva da enfermeira-chefe e incentiva os restantes pacientes a recuperarem a autonomia e a dignidade. Protagonizado por Jack Nicholson, One Flew Over the Cuckoo’s Nest funde comédia e drama psicológico para retratar o…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/one-flew-over-the-cuckoos-nest-milos-forman-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/one-flew-over-the-cuckooand39s-nest-1784120838632/"
+   "url": "https://www.batalhacentrodecinema.pt/program/one-flew-over-the-cuckooand39s-nest-1784120838632/"
   },
   "batalha:coracao-coracao-tres-menos-eu": {
-   "titulo": "CoraÃ§Ã£o, CoraÃ§Ã£o + TrÃªs Menos Eu",
+   "titulo": "Coração, Coração + Três Menos Eu",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "©2025 Batalha Centro de Cinema. Design de website por Macedo Cannatà e programação por Bondhabits by LOBA",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/tres-menos-eu-canijo-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/coracao-coracao-tres-menos-eu/"
+   "url": "https://www.batalhacentrodecinema.pt/program/coracao-coracao-tres-menos-eu/"
   },
   "batalha:hair-1784021548486": {
    "titulo": "Hair",
-   "realizador": "MiloÅ¡ Forman",
-   "sinopse": "",
+   "realizador": "Miloš Forman",
+   "sinopse": "Inspirado no musical homónimo da Broadway, Hair é uma comédia dramática antiguerra ambientada na contracultura hippie da década de 60. O filme acompanha Claude, um jovem do Oklahoma que viaja até Nova Iorque para se alistar na Guerra do Vietname, mas que, ao conhecer um grupo de hippies no Central Park, começa a questionar tudo aquilo em que acredita. Entre música, experiências psicadélicas, relações pouco…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/hair-milos-forman-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/hair-1784021548486/"
+   "url": "https://www.batalhacentrodecinema.pt/program/hair-1784021548486/"
   },
   "batalha:telurismos-laboratoriais": {
    "titulo": "Telurismos Laboratoriais",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "Um momento de encontro entre laboratórios de Espanha e de Portugal — Casa do Xisto e Cinema F.C. — dedicado às práticas de produção inscritas na paisagem rural e em contacto com elementos naturais. Partindo das ideias de organização coletiva de projetos e vocação para os formatos analógicos, a sessão inclui um debate e a exibição de filmes produzidos pelos laboratórios convidados.Ulía, Laura Moreno Bueno",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ulia-laura-moreno-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/telurismos-laboratoriais/"
+   "url": "https://www.batalhacentrodecinema.pt/program/telurismos-laboratoriais/"
   },
   "batalha:os-verdes-anos-1784132848574": {
    "titulo": "Os Verdes Anos",
    "realizador": "Paulo Rocha",
-   "sinopse": "",
+   "sinopse": "Aos 19 anos, Júlio (Rui Gomes) deixa a província e muda-se para Lisboa, onde começa a trabalhar como sapateiro na loja do tio Raúl. A chegada à cidade traz-lhe novas descobertas, entre elas oamor por Ilda (Isabel Ruth), uma jovem empregada doméstica que frequenta a loja. Primeiro filme de Paulo Rocha e, simultaneamente, uma das obras inaugurais do Cinema Novo Português, Os Verdes Anos oferece um retrato terno e…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/os-verdes-anos-paulo-rocha-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/os-verdes-anos-1784132848574/"
+   "url": "https://www.batalhacentrodecinema.pt/program/os-verdes-anos-1784132848574/"
   },
   "batalha:a-matter-of-life-and-death-1784374292678": {
    "titulo": "A Matter of Life and Death",
    "realizador": "Michael Powell e Emeric Pressburger",
-   "sinopse": "",
+   "sinopse": "Ambientado na Segunda Guerra Mundial, este drama romântico com elementos de fantasia acompanha um piloto britânico (David Niven) que, após saltar de um avião sem paraquedas, sobrevive devido a um erro administrativo no Além. Enquanto se apaixona por June (Kim Hunter), a operadora de rádio estadunidense a quem dirigiu as suas últimas palavras antes da queda, vê-se obrigado a defender o direito à vida e ao amor…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-matter-of-life-and-death-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/a-matter-of-life-and-death-1784374292678/"
+   "url": "https://www.batalhacentrodecinema.pt/program/a-matter-of-life-and-death-1784374292678/"
   },
   "batalha:ernest-e-celestine-contos-de-inverno-1784289013633": {
-   "titulo": "Especial Natal em FamÃ­lia: Ernest e CÃ©lestine: Contos de Inverno",
+   "titulo": "Especial Natal em Família: Ernest e Célestine: Contos de Inverno",
    "realizador": "Julien Chheng e Jean-Christophe Roger",
-   "sinopse": "",
+   "sinopse": "Baseada nos livros de Gabrielle Vincent, esta coleção de histórias de animação acompanha a improvável amizade entre Ernest, um grande e desajeitado urso, e Célestine, uma pequena e curiosa ratinha. Num mundo onde estas espécies vivem divididas pelo preconceito — os ursos acham que os ratos são excêntricos, os ratos acham que os ursos são conflituosos —, os dois amigos desafiam as regras estabelecidas. Esta…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ernest-et-celestine-en-hiver-batalha-cinema.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/ernest-e-celestine-contos-de-inverno-1784289013633/"
+   "url": "https://www.batalhacentrodecinema.pt/program/ernest-e-celestine-contos-de-inverno-1784289013633/"
   },
   "batalha:wasp-fish-tank": {
    "titulo": "Wasp + Fish Tank",
    "realizador": "",
-   "sinopse": "",
+   "sinopse": "©2025 Batalha Centro de Cinema. Design de website por Macedo Cannatà e programação por Bondhabits by LOBA",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/fish-tank-andrea-arnold-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/wasp-fish-tank/"
+   "url": "https://www.batalhacentrodecinema.pt/program/wasp-fish-tank/"
   },
   "batalha:its-a-wonderful-life-1784133511349": {
-   "titulo": "Itâs a Wonderful Life",
+   "titulo": "It’s a Wonderful Life",
    "realizador": "Frank Capra",
-   "sinopse": "",
+   "sinopse": "Um dos clássicos de Natal mais adorados de sempre, It’s a Wonderful Life acompanha George Bailey (James Stewart), que dedicou a vida a ajudar a comunidade de Bedford Falls, sacrificando os seus próprios sonhos para manter o negócio familiar de empréstimos e travar o controlo do ganancioso Mr. Potter sobre a cidade. Na véspera de Natal, perante uma crise financeira e o desespero pessoal, George pondera o suicídio. É…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/wonderful-life-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/its-a-wonderful-life-1784133511349/"
+   "url": "https://www.batalhacentrodecinema.pt/program/its-a-wonderful-life-1784133511349/"
   },
   "batalha:a-raiz-do-coracao-1784134301563": {
-   "titulo": "A Raiz do CoraÃ§Ã£o",
+   "titulo": "A Raiz do Coração",
    "realizador": "Paulo Rocha",
-   "sinopse": "",
+   "sinopse": "Em tom de fábula urbana, esta comédia musical imagina uma Lisboa no então futuro próximo de2010. Catão, político nacionalista, carismático e sem escrúpulos, desenvolve uma obsessão por Sílvia, uma jovem trans protegida por Ju, figura enigmática que sobrevive através de pequenas chantagens. Quando fotografias comprometedoras de Catão começam a circular entre os partidos da oposição, o seu interesse por Sílvia ameaça…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-raiz-do-coracao-paulo-rocha-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/a-raiz-do-coracao-1784134301563/"
+   "url": "https://www.batalhacentrodecinema.pt/program/a-raiz-do-coracao-1784134301563/"
   },
   "batalha:noite-escura-versao-do-realizador-1784045632970": {
-   "titulo": "Noite Escura [VersÃ£o do Realizador]",
-   "realizador": "JoÃ£o Canijo",
-   "sinopse": "",
+   "titulo": "Noite Escura [Versão do Realizador]",
+   "realizador": "João Canijo",
+   "sinopse": "Numa casa de alterne gerida por uma família, algures no interior de Portugal, a tensão cresce. Uma máfia russa exige o sacrifício de uma das filhas do gerente como recompensa pela quebra de confiança. Baseado numa tragédia grega, Noite Escura é um dos mais virtuosos filmes de João Canijo, onde a câmara deambula entre as alternadeiras e os seus clientes, num movimento de entrelaçamento de narrativas, processo que…",
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/noite-escura-joao-canijo-batalha.jpg?fit=fill&w=800",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/calendario/program/noite-escura-versao-do-realizador-1784045632970/"
+   "url": "https://www.batalhacentrodecinema.pt/program/noite-escura-versao-do-realizador-1784045632970/"
   },
   "trindade:a-bola-negra": {
    "titulo": "A Bola Negra",
