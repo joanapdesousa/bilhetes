@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Seis bilhetes</title>
+<meta name="referrer" content="no-referrer">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f4eee6,#1c0a0d);--ink:light-dark(#2a1215,#f3e6df);--mute:light-dark(#6d5557,#bfa7a3);
+--curtain:light-dark(#6e1423,#4a0c17);--card:light-dark(#fffaf4,#2a1418);--line:light-dark(#e2d4c8,#43262b);--accent:#c8102e}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(22px,4vw,48px) max(5vw,16px)}
+.top{background:var(--curtain);color:#f8e9e2;background-image:repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0 2px,transparent 2px 38px,rgba(255,255,255,.04) 38px 40px)}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font:400 clamp(34px,5vw,50px)/1.05 "Abril Fatface",serif;margin:0 0 6px}
+.sub{margin:0;opacity:.85;max-width:60ch}
+.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:900px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.tk{--p:#f4b6c2;position:relative;border:0;cursor:pointer;text-align:left;color:#2a1215;background:var(--p);
+ padding:14px 14px 12px 22px;min-height:132px;border-radius:6px;font:inherit;transition:transform .25s,box-shadow .25s;
+ -webkit-mask:radial-gradient(circle 7px at 0 50%,#0000 98%,#000);mask:radial-gradient(circle 7px at 0 50%,#0000 98%,#000);box-shadow:0 6px 0 rgba(0,0,0,.18)}
+.tk::before{content:"";position:absolute;left:10px;top:10px;bottom:10px;border-left:2px dashed rgba(42,18,21,.35)}
+.tk .no{font:700 12px/1 "Courier Prime",monospace;opacity:.75}
+.tk .city{font:400 22px/1.05 "Abril Fatface",serif;margin:6px 0 4px}
+.tk .nm{font-size:14px;font-weight:600;line-height:1.25}
+.tk .adm{position:absolute;right:10px;bottom:8px;font:700 11px "Courier Prime",monospace;opacity:.6}
+.tk[aria-pressed=true]{transform:translateY(-8px) rotate(-1.5deg);box-shadow:0 14px 0 rgba(0,0,0,.25),0 0 0 3px #fff}
+.tk:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.stamp{position:absolute;right:8px;top:30px;transform:rotate(-14deg);border:3px solid var(--accent);color:var(--accent);font:700 15px "Courier Prime",monospace;padding:2px 8px;border-radius:4px;background:rgba(255,255,255,.55)}
+.days{display:flex;gap:8px;margin:0 0 18px;overflow-x:auto;padding-bottom:6px}
+.days button{flex:none;font:600 15px "Libre Franklin",sans-serif;padding:10px 16px;min-height:44px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.days button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 20px;margin-bottom:10px}
+.head h2{font:400 clamp(26px,3.4vw,36px)/1.1 "Abril Fatface",serif;margin:0}
+.head a{color:var(--mute);font-size:14px}
+.list{display:grid;gap:14px}
+.s{display:grid;grid-template-columns:5.2em 104px minmax(0,1fr);gap:16px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.time{font:700 26px/1 "Courier Prime",monospace;white-space:nowrap;padding-top:4px}
+.po{width:104px;aspect-ratio:2/3;border-radius:4px;object-fit:cover;background:var(--curtain);display:grid;place-items:center;color:#f8e9e2;font:400 15px/1.1 "Abril Fatface",serif;text-align:center;padding:8px;overflow:hidden;box-shadow:0 2px 6px rgba(0,0,0,.2)}
+img.po{padding:0}
+.t{font:700 19px/1.25 "Libre Franklin",sans-serif;margin:0}
+.by{color:var(--mute);margin:2px 0 6px}
+.tag{display:inline-block;font:700 12px "Courier Prime",monospace;border:1px solid var(--line);border-radius:4px;padding:1px 6px;margin:0 6px 6px 0}
+.tag.x{border-color:var(--accent);color:var(--accent)}
+.syn{margin:4px 0 10px;max-width:68ch}
+.pick{font:700 15px "Libre Franklin",sans-serif;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer}
+.pick:focus-visible,.days button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:22px;color:var(--mute)}
+@media(max-width:600px){.s{grid-template-columns:80px minmax(0,1fr)}.time{grid-column:1/-1}.po{width:80px}}
+.note{font-size:13px;color:var(--mute);margin-top:22px}
+dialog{border:0;padding:0;background:transparent;max-width:min(440px,92vw)}
+dialog::backdrop{background:rgba(20,4,8,.7)}
+.big{background:#f4b6c2;color:#2a1215;border-radius:10px;padding:26px 24px 22px 34px;position:relative}
+.big::before{content:"";position:absolute;left:16px;top:14px;bottom:14px;border-left:2px dashed rgba(42,18,21,.35)}
+.big .no{font:700 13px "Courier Prime",monospace}
+.big h3{font:400 30px/1.05 "Abril Fatface",serif;margin:6px 0}
+.big p{margin:4px 0}
+.big .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.big .btn{font:700 15px "Libre Franklin",sans-serif;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer;border:2px solid #2a1215;background:#2a1215;color:#fff;text-decoration:none;display:inline-flex;align-items:center}
+.big .ghost{background:transparent;color:#2a1215}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px;display:none;gap:14px;align-items:center;max-width:92vw}
+.toast button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}
+@media(prefers-reduced-motion:reduce){.tk{transition:none}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+  <h1>Seis bilhetes</h1>
+  <p class="sub" id="sub">Um para cada cinema. Escolhe o filme e a sessão que te apetecer, carrega em “Quero este” e a Joana trata do resto.</p>
+  <div class="strip" id="strip"></div>
+</div></header>
+<main class="band"><div class="wrap">
+  <div class="head"><h2 id="cname">A carregar…</h2><a id="clink" href="#" target="_blank" rel="noopener">site do cinema</a></div>
+  <div class="days" id="days"></div>
+  <div class="list" id="list"><div class="empty">A carregar a programação…</div></div>
+  <p class="note" id="note"></p>
+</div></main>
+<dialog id="dlg"><div class="big">
+  <div class="no" id="dno"></div>
+  <h3 id="dt"></h3>
+  <p id="dw"></p>
+  <p id="dc"></p>
+  <div class="row"><a class="btn" id="send" target="_blank" rel="noopener">Avisar no WhatsApp</a><button class="btn ghost" id="cancel">Ainda não</button></div>
+</div></dialog>
+<div class="toast" id="toast"><span>Bilhete carimbado.</span><button id="undo">Desfazer</button></div>
+<script src="config.js"></script>
+<script>
+{
+const C=[
+ {id:"cin",no:"Lisboa I",nm:"Cinemateca",fr:"Uma sessão na Cinemateca",p:"#f4b6c2",url:"https://www.cinemateca.pt/Programacao.aspx"},
+ {id:"ide",no:"Lisboa II",nm:"Cinema Ideal",fr:"Uma ida ao Cinema Ideal",p:"#a9dcc9",url:"https://www.cinemaideal.pt/"},
+ {id:"nim",no:"Lisboa III",nm:"Nimas",fr:"Uma sessão no Nimas",p:"#f1d27a",url:"https://medeiafilmes.com/cinemas/cinema-medeia-nimas"},
+ {id:"sjo",no:"Lisboa IV",nm:"São Jorge",fr:"Uma ida ao São Jorge",p:"#b9c9ef",url:"https://cinemasaojorge.pt/programacao/"},
+ {id:"bat",no:"Porto I",nm:"Batalha",fr:"Descobrir o Batalha",p:"#f6c59b",url:"https://www.batalhacentrodecinema.pt/calendario/"},
+ {id:"tri",no:"Porto II",nm:"Trindade",fr:"Uma sessão no Trindade",p:"#d8c3ec",url:"https://cinematrindade.pt/pt/programacao"}];
+const CFG=window.CONFIG||{};
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,"0");
+const now=new Date(), hoje=`${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())}`, agora=`${pad(now.getHours())}:${pad(now.getMinutes())}`;
+const DS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"], MS=["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const dia=k=>{const [y,m,d]=k.split("-").map(Number);const t=new Date(y,m-1,d);return {curto:(k===hoje?"Hoje":DS[t.getDay()])+" "+d+" "+MS[m-1],longo:DS[t.getDay()]+", "+d+" de "+MS[m-1]}};
+let used={};try{used=JSON.parse(localStorage.getItem("usados")||"{}")}catch(e){}
+const save=()=>{try{localStorage.setItem("usados",JSON.stringify(used))}catch(e){}};
+let DATA={sessoes:[],filmes:{},estado:{}},cur="nim",day=null,last=null;
+const sess=()=>DATA.sessoes.filter(s=>s.cinema===cur&&(s.data>hoje||(s.data===hoje&&s.hora>=agora)));
+function strip(){$("strip").innerHTML=C.map((c,i)=>`<button class="tk" style="--p:${c.p}" data-c="${c.id}" aria-pressed="${c.id===cur}">
+<div class="no">ADMIT ONE · ${esc(c.no)}</div><div class="city">${esc(c.nm)}</div><div class="nm">${esc(c.fr)}</div>
+<div class="adm">Nº 00${i+1}</div>${used[c.id]?'<div class="stamp">USADO</div>':""}</button>`).join("")}
+function days(){const ds=[...new Set(sess().map(s=>s.data))];if(!ds.includes(day))day=ds[0]||null;
+ $("days").innerHTML=ds.map(d=>`<button data-d="${d}" aria-pressed="${d===day}">${dia(d).curto}</button>`).join("")}
+function list(){const c=C.find(x=>x.id===cur),st=DATA.estado[cur]||{};$("cname").textContent=c.nm;$("clink").href=c.url;
+ const r=sess().filter(s=>s.data===day);
+ if(!r.length){$("list").innerHTML=`<div class="empty">Não encontrei sessões para os próximos dias. Vê o <a href="${esc(c.url)}" target="_blank" rel="noopener">site do cinema</a>.</div>`}
+ else $("list").innerHTML=r.map(s=>{const f=DATA.filmes[s.filme]||{titulo:"?"};const i=DATA.sessoes.indexOf(s);
+  const po=f.cartaz?`<img class="po" loading="lazy" referrerpolicy="no-referrer" alt="Cartaz de ${esc(f.titulo)}" src="${esc(f.cartaz)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'po',textContent:this.alt.slice(10)}))">`:`<div class="po">${esc(f.titulo)}</div>`;
+  return `<article class="s"><div class="time">${esc(s.hora)}</div>${po}<div><h3 class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(f.titulo)}</a></h3>${f.realizador?`<p class="by">de ${esc(f.realizador)}</p>`:""}
+  <div>${s.extra?`<span class="tag x">${esc(s.extra)}</span>`:""}${(f.info||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${f.sinopse?`<p class="syn">${esc(f.sinopse)}</p>`:""}
+  <button class="pick" data-i="${i}">Quero este</button></div></article>`}).join("");
+ $("note").textContent=st.ok===false?`Não consegui atualizar o ${c.nm} da última vez; estas são as últimas sessões que li.`:(DATA.gerado?`Programação atualizada ${new Date(DATA.gerado).toLocaleString("pt-PT",{dateStyle:"long",timeStyle:"short"})}.`:"")}
+function render(){strip();days();list()}
+$("strip").addEventListener("click",e=>{const b=e.target.closest(".tk");if(b){cur=b.dataset.c;day=null;render()}});
+$("days").addEventListener("click",e=>{const b=e.target.closest("button");if(b){day=b.dataset.d;render()}});
+$("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;const s=DATA.sessoes[+b.dataset.i],c=C.find(x=>x.id===s.cinema),f=DATA.filmes[s.filme]||{};
+ $("dno").textContent="ADMIT ONE · "+c.no;$("dt").textContent=f.titulo;$("dw").textContent=dia(s.data).longo+", às "+s.hora;$("dc").textContent=c.nm;
+ const msg=`🎟️ Quero usar o bilhete ${c.no} (${c.nm})!\n${f.titulo}\n${dia(s.data).longo}, às ${s.hora}\n${f.url||c.url}`;
+ $("send").href=`https://wa.me/${(CFG.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
+ $("send").textContent="Avisar "+(CFG.nome||"a Joana")+" no WhatsApp";last=c.id;
+ try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}});
+$("cancel").addEventListener("click",()=>$("dlg").close());
+$("send").addEventListener("click",()=>{used[last]=1;save();$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
+$("undo").addEventListener("click",()=>{delete used[last];save();strip();$("toast").style.display="none"});
+fetch("data/sessoes.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$("cname").textContent="Ups";$("list").innerHTML='<div class="empty">Não consegui carregar a programação. Tenta outra vez daqui a pouco.</div>';strip()});
+strip();
+}
+</script>
+</body>
+</html>
