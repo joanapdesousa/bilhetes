@@ -33,7 +33,8 @@ MESES_LONGOS = {m: i + 1 for i, m in enumerate(
 def get(url, **kw):
     r = S.get(url, timeout=30, **kw)
     r.raise_for_status()
-    r.encoding = r.encoding or "utf-8"
+    if "charset" not in r.headers.get("content-type", "").lower():
+        r.encoding = "utf-8"
     return r
 
 
@@ -106,8 +107,8 @@ def nimas(c):
                 continue
             vistos.add(k)
             img = n.select_one(".object-image")
-            cartaz = ""
-            if img and "url(" in img.get("style", ""):
+            cartaz = img.get("data-src", "") if img else ""
+            if not cartaz and img and "url(" in img.get("style", ""):
                 cartaz = re.search(r"url\(['\"]?([^'\")]+)", img["style"]).group(1)
             textos = [limpo(t.get_text()) for t in n.select(".t-text")]
             textos = [t for t in textos if t]
@@ -155,15 +156,20 @@ def cinemateca(c):
             real = next((b[3:] for b in biblio if b.startswith("de ")), "")
             ficha = next((b for b in biblio if re.search(r"\d{4}\s*-\s*\d+\s*min", b)), "")
             chave = "cinemateca:" + sid
-            url = urljoin(base, "?id=" + sid)
-            c.filme(chave, titulo=limpo(titulo.get_text()).title() if titulo.get_text().isupper() else limpo(titulo.get_text()),
+            url = urljoin(base, a["href"])
+            tt = limpo(titulo.get_text())
+            tt = tt.title() if tt.isupper() else tt
+            if len(tt) > 90:
+                tt = tt[: tt.rfind(" ", 0, 88)] + "…"
+            c.filme(chave, titulo=tt,
                     realizador=real, info=[x for x in [ficha, ciclo, m[6]] if x], url=url)
             c.sessao("cin", d, hora, chave)
             if not c.filmes[chave]["sinopse"]:
                 sin = c.sinopse_em_cache(chave)
                 if not sin:
                     try:
-                        det = sopa(url).select(".infoDetail .infoText")
+                        bl = [b for b in sopa(url).select(".infoDetail") if "hide" not in b.get("class", [])]
+                        det = bl[0].select(".infoText") if bl else []
                         sin = curto(det[-1].get_text()) if len(det) > 1 else ""
                     except Exception:
                         sin = ""
@@ -242,8 +248,8 @@ def sao_jorge(c):
             if not sin:
                 try:
                     p = sopa(a["href"])
-                    mm = p.select_one('meta[property="og:description"]')
-                    sin = curto(mm["content"]) if mm else ""
+                    ps = [limpo(x.get_text()) for x in p.select(".page_content p")]
+                    sin = curto(" ".join(x for x in ps if x)) if ps else ""
                 except Exception:
                     sin = ""
             c.filmes[chave]["sinopse"] = sin
@@ -269,7 +275,7 @@ def batalha(c):
         real = folhas[1] if i_dia > 1 else ""
         a = card.select_one("a[href]")
         img = card.select_one("img")
-        url = urljoin(base, a["href"]) if a else base
+        url = urljoin("https://www.batalhacentrodecinema.pt/", a["href"]) if a else base
         chave = "batalha:" + (a["href"].strip("/").split("/")[-1] if a else titulo)
         cartaz = (img.get("data-src") or "") if img else ""
         c.filme(chave, titulo=titulo, realizador=real, url=url, cartaz=cartaz)
