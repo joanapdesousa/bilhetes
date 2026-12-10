@@ -26,8 +26,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Frankl
 .wrap{max-width:1180px;margin:0 auto}
 h1{font:400 clamp(34px,5vw,50px)/1.05 "Abril Fatface",serif;margin:0 0 6px}
 .sub{margin:0;opacity:.85;max-width:60ch}
-.strip{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;margin-top:28px}
-@media(max-width:900px){.strip{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.strip{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin-top:28px}
+@media(max-width:1000px){.strip{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:520px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .tk{--p:#f4b6c2;position:relative;border:0;cursor:pointer;text-align:left;color:#2a1215;background:var(--p);
  padding:14px 14px 12px 22px;min-height:132px;border-radius:6px;font:inherit;transition:transform .25s,box-shadow .25s;
@@ -141,7 +141,8 @@ const C=[
  {id:"nim",no:"Lisboa III",nm:"Nimas",fr:"Uma sessão no Nimas",p:"#f1d27a",url:"https://medeiafilmes.com/cinemas/cinema-medeia-nimas"},
  {id:"sjo",no:"Lisboa IV",nm:"São Jorge",fr:"Uma ida ao São Jorge",p:"#b9c9ef",url:"https://cinemasaojorge.pt/programacao/"},
  {id:"bat",no:"Porto I",nm:"Batalha",fr:"Descobrir o Batalha",p:"#f6c59b",url:"https://www.batalhacentrodecinema.pt/calendario/"},
- {id:"tri",no:"Porto II",nm:"Trindade",fr:"Uma sessão no Trindade",p:"#d8c3ec",url:"https://cinematrindade.pt/pt/programacao"}];
+ {id:"tri",no:"Porto II",nm:"Trindade",fr:"Uma sessão no Trindade",p:"#d8c3ec",url:"https://cinematrindade.pt/pt/programacao"},
+ {id:"nos",no:"Extra",nm:"NOS",fr:"Qualquer sala, qualquer hora",p:"#cfe3a1",url:"https://www.cinemas.nos.pt/filmes"}];
 const CFG=window.CONFIG||{};
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
@@ -156,23 +157,23 @@ const sess=()=>DATA.sessoes.filter(s=>s.cinema===cur&&(s.data>hoje||(s.data===ho
 function strip(){$("strip").innerHTML=C.map((c,i)=>`<button class="tk" style="--p:${c.p}" data-c="${c.id}" aria-pressed="${c.id===cur}">
 <div class="no">ADMIT ONE · ${esc(c.no)}</div><div class="city">${esc(c.nm)}</div><div class="nm">${esc(c.fr)}</div>
 <div class="adm">Nº 00${i+1}</div>${used[c.id]?'<div class="stamp">USADO</div>':""}</button>`).join("")}
-function days(){const ds=[...new Set(sess().map(s=>s.data))];if(!ds.includes(day))day=ds[0]||null;
+function days(){if(cur==="nos"){$("days").innerHTML="";return}const ds=[...new Set(sess().map(s=>s.data))];if(!ds.includes(day))day=ds[0]||null;
  $("days").innerHTML=ds.map(d=>`<button data-d="${d}" aria-pressed="${d===day}">${dia(d).curto}</button>`).join("")}
 function list(){const c=C.find(x=>x.id===cur),st=DATA.estado[cur]||{};$("cname").textContent=c.nm;$("clink").href=c.url;
- const r=sess().filter(s=>s.data===day);
+ const r=cur==="nos"?((DATA.cartaz||{}).nos||[]).map(k=>({cinema:"nos",filme:k,hora:"",nos:1})):sess().filter(s=>s.data===day);
  if(!r.length){$("list").innerHTML=cur==="ide"?`<div class="empty">Ainda não consigo ler a programação do Cinema Ideal sozinho, porque o site deles está em baixo. Entretanto, os horários estão no <a href="https://filmspot.pt/cinema/cinema-ideal-91/" target="_blank" rel="noopener">filmSPOT</a>. Quando encontrares uma sessão, escreve à ${esc(CFG.nome||"Joana")}.</div>`:`<div class="empty">Não encontrei sessões para os próximos dias. Vê o <a href="${esc(c.url)}" target="_blank" rel="noopener">site do cinema</a>.</div>`}
- else $("list").innerHTML=r.map(s=>{const f=DATA.filmes[s.filme]||{titulo:"?"};const i=DATA.sessoes.indexOf(s);
+ else $("list").innerHTML=r.map(s=>{const f=DATA.filmes[s.filme]||{titulo:"?"};const i=s.nos?"n:"+s.filme:DATA.sessoes.indexOf(s);
   const po=f.cartaz?`<img class="po" loading="lazy" referrerpolicy="no-referrer" alt="Cartaz de ${esc(f.titulo)}" src="${esc(f.cartaz)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'po',textContent:this.alt.slice(10)}))">`:`<div class="po">${esc(f.titulo)}</div>`;
-  return `<article class="s"><div class="time">${esc(s.hora)}</div>${po}<div><h3 class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(f.titulo)}</a></h3>${f.realizador?`<p class="by">de ${esc(f.realizador)}</p>`:""}
+  return `<article class="s"><div class="time">${s.nos?'<span style="font-size:15px">Em cartaz</span>':esc(s.hora)}</div>${po}<div><h3 class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(f.titulo)}</a></h3>${f.realizador?`<p class="by">de ${esc(f.realizador)}</p>`:""}
   <div>${s.extra?`<span class="tag x">${esc(s.extra)}</span>`:""}${(f.info||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${f.sinopse?`<p class="syn">${esc(f.sinopse)}</p>`:""}
   <button class="pick" data-i="${i}">Quero este</button></div></article>`}).join("");
  $("note").textContent=st.ok===false?`Não consegui atualizar o ${c.nm} da última vez; estas são as últimas sessões que li.`:(DATA.gerado?`Programação atualizada ${new Date(DATA.gerado).toLocaleString("pt-PT",{dateStyle:"long",timeStyle:"short"})}.`:"")}
 function render(){strip();days();list()}
 $("strip").addEventListener("click",e=>{const b=e.target.closest(".tk");if(b){cur=b.dataset.c;day=null;render()}});
 $("days").addEventListener("click",e=>{const b=e.target.closest("button");if(b){day=b.dataset.d;render()}});
-$("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;const s=DATA.sessoes[+b.dataset.i],c=C.find(x=>x.id===s.cinema),f=DATA.filmes[s.filme]||{};
- $("dno").textContent="ADMIT ONE · "+c.no;$("dt").textContent=f.titulo;$("dw").textContent=dia(s.data).longo+", às "+s.hora;$("dc").textContent=c.nm;
- const msg=`🎟️ Quero usar o bilhete ${c.no} (${c.nm})!\n${f.titulo}\n${dia(s.data).longo}, às ${s.hora}\n${f.url||c.url}`;
+$("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;const di=b.dataset.i;const s=di.startsWith("n:")?{cinema:"nos",filme:di.slice(2),nos:1}:DATA.sessoes[+di],c=C.find(x=>x.id===s.cinema),f=DATA.filmes[s.filme]||{};
+ $("dno").textContent="ADMIT ONE · "+c.no;$("dt").textContent=f.titulo;$("dw").textContent=s.nos?"Sala e hora à tua escolha":dia(s.data).longo+", às "+s.hora;$("dc").textContent=s.nos?"Cinemas NOS":c.nm;
+ const msg=s.nos?`🎟️ Quero usar o bilhete NOS!\n${f.titulo}\nVou escolher a sala e a hora aqui: ${f.url||c.url}`:`🎟️ Quero usar o bilhete ${c.no} (${c.nm})!\n${f.titulo}\n${dia(s.data).longo}, às ${s.hora}\n${f.url||c.url}`;
  $("send").href=`https://wa.me/${(CFG.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
  $("send").textContent="Avisar "+(CFG.nome||"a Joana")+" no WhatsApp";last=c.id;
  try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}});

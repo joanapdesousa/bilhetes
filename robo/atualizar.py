@@ -67,6 +67,7 @@ class Coletor:
     def __init__(self, antigo):
         self.filmes = {}
         self.sessoes = []
+        self.cartaz = []
         self.antigo_filmes = antigo.get("filmes", {})
 
     def filme(self, chave, **dados):
@@ -337,26 +338,62 @@ def trindade(c):
             c.sessao("tri", d, s["time"]["start"], chave, extra)
 
 
+# ---------- NOS (qualquer sala): só os filmes em cartaz, sem sessões ----------
+def nos(c):
+    base = "https://www.cinemas.nos.pt"
+    j = get(base + "/graphql/execute.json/cinemas/getMoviesInTheatersBigBanner").json()
+    vistos = set()
+    for f in j["data"]["movieList"]["items"]:
+        if not f.get("intheaters"):
+            continue
+        titulo = limpo(re.sub(r"\s*\((VP|VO|IMAX|4DX|3D)[^)]*\)\s*$", "", f.get("aggregatetitle") or f["title"], flags=re.I))
+        if titulo.lower() in vistos:
+            continue
+        vistos.add(titulo.lower())
+        chave = "nos:" + f["uuid"]
+        url = urljoin(base, f.get("detailurl") or "/filmes")
+        img = (f.get("portraitimages") or {}).get("path") or ""
+        info = [x for x in [f.get("genre"), f"{f['duration']} min" if f.get("duration") else "",
+                            (f.get("classification") or "").replace("M", "M/", 1)] if x]
+        c.filme(chave, titulo=titulo, realizador=limpo((f.get("director") or "").replace(", ", " & ")),
+                cartaz=("https:" + img) if img.startswith("//") else img, info=info, url=url)
+        sin = c.sinopse_em_cache(chave)
+        if not sin:
+            try:
+                b = sopa(url).select_one(".movie-detail__content__synopsis")
+                if b:
+                    for lab in b.select(".label"):
+                        lab.decompose()
+                    sin = curto(b.get_text(" "))
+            except Exception:
+                sin = ""
+        c.filmes[chave]["sinopse"] = sin
+        c.cartaz.append(chave)
+
+
 CINEMAS = {"cin": cinemateca, "ide": ideal, "nim": nimas, "sjo": sao_jorge,
-           "bat": batalha, "tri": trindade}
+           "bat": batalha, "tri": trindade, "nos": nos}
 
 
 def main():
     antigo = json.loads(SAIDA.read_text("utf-8")) if SAIDA.exists() else {}
     estado = antigo.get("estado", {})
     filmes, sessoes = {}, []
+    cartaz = {}
     falhas = 0
     for cid, fn in CINEMAS.items():
         c = Coletor(antigo)
         try:
             fn(c)
-            if not c.sessoes:
+            if not c.sessoes and not c.cartaz:
                 raise RuntimeError("nenhuma sessão encontrada")
+            if c.cartaz:
+                cartaz[cid] = c.cartaz
             filmes.update(c.filmes)
             sessoes += c.sessoes
             estado[cid] = {"ok": True, "atualizado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
                            "sessoes": len(c.sessoes)}
-            print(f"{cid}: {len(c.sessoes)} sessões, {len(c.filmes)} filmes")
+            print(f"{cid}: {len(c.sessoes)} sessões, {len(c.filmes)} filmes, {len(c.cartaz)} em cartaz")
         except Exception as e:
             falhas += 1
             traceback.print_exc()
@@ -364,15 +401,20 @@ def main():
             velhas = [s for s in antigo.get("sessoes", []) if s["cinema"] == cid
                       and s["data"] >= HOJE.isoformat()]
             sessoes += velhas
+            if antigo.get("cartaz", {}).get(cid):
+                cartaz[cid] = antigo["cartaz"][cid]
+                for k in cartaz[cid]:
+                    if k in antigo.get("filmes", {}):
+                        filmes[k] = antigo["filmes"][k]
             for s in velhas:
                 if s["filme"] in antigo.get("filmes", {}):
                     filmes[s["filme"]] = antigo["filmes"][s["filme"]]
             estado.setdefault(cid, {})
             estado[cid].update({"ok": False, "erro": str(e)[:200]})
     sessoes.sort(key=lambda s: (s["cinema"], s["data"], s["hora"]))
-    usados = {s["filme"] for s in sessoes}
+    usados = {s["filme"] for s in sessoes} | {k for ks in cartaz.values() for k in ks}
     saida = {"gerado": dt.datetime.now(dt.timezone.utc).isoformat(timespec="minutes"),
-             "estado": estado, "sessoes": sessoes,
+             "estado": estado, "sessoes": sessoes, "cartaz": cartaz,
              "filmes": {k: v for k, v in filmes.items() if k in usados}}
     SAIDA.parent.mkdir(exist_ok=True)
     SAIDA.write_text(json.dumps(saida, ensure_ascii=False, indent=1), "utf-8")
