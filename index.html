@@ -2,7 +2,15 @@
 <html lang="pt">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#6e1423">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bilhetes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icones/favicon-32.png">
 <title>Seis bilhetes</title>
 <meta name="referrer" content="no-referrer">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -51,7 +59,7 @@ img.po{padding:0}
 .pick{font:700 15px "Libre Franklin",sans-serif;background:var(--accent);color:#fff;border:0;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer}
 .pick:focus-visible,.days button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .empty{background:var(--card);border:1px dashed var(--line);border-radius:10px;padding:22px;color:var(--mute)}
-@media(max-width:600px){.s{grid-template-columns:80px minmax(0,1fr)}.time{grid-column:1/-1}.po{width:80px}}
+
 .note{font-size:13px;color:var(--mute);margin-top:22px}
 dialog{border:0;padding:0;background:transparent;max-width:min(440px,92vw)}
 dialog::backdrop{background:rgba(20,4,8,.7)}
@@ -66,6 +74,42 @@ dialog::backdrop{background:rgba(20,4,8,.7)}
 .toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px;display:none;gap:14px;align-items:center;max-width:92vw}
 .toast button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}
 @media(prefers-reduced-motion:reduce){.tk{transition:none}}
+/* --- ar de app no telemóvel --- */
+html{-webkit-tap-highlight-color:transparent}
+body{overscroll-behavior-y:none}
+button,.tk,.pick{-webkit-user-select:none;user-select:none;touch-action:manipulation}
+.top{padding-top:max(clamp(22px,4vw,48px),calc(env(safe-area-inset-top) + 14px))}
+main.band{padding-bottom:calc(clamp(22px,4vw,48px) + env(safe-area-inset-bottom))}
+.pick:active,.tk:active,.days button:active{transform:scale(.97)}
+@media(max-width:600px){
+ .top{position:sticky;top:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 0 12px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+ .top .wrap{padding:0}
+ h1{font-size:26px;margin:0 16px 2px}
+ .sub{display:none}
+ .strip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;margin-top:10px;padding:10px 16px 6px;scrollbar-width:none}
+ .strip::-webkit-scrollbar{display:none}
+ .tk{flex:0 0 42%;min-height:96px;padding:10px 10px 10px 20px;scroll-snap-align:start}
+ .tk .city{font-size:19px;margin:4px 0 2px}.tk .nm{font-size:12.5px}.tk .adm{display:none}
+ .tk[aria-pressed=true]{transform:translateY(-4px) rotate(-1deg)}
+ .stamp{top:auto;bottom:6px;font-size:12px}
+ main.band{padding-left:12px;padding-right:12px;padding-top:16px}
+ .head h2{font-size:24px}
+ .days{margin:0 -12px 14px;padding:0 12px 6px;scrollbar-width:none}.days::-webkit-scrollbar{display:none}
+ .s{border-radius:14px;padding:12px;gap:10px 12px;grid-template-columns:84px minmax(0,1fr)}
+ .s{grid-template-areas:"po time" "po info"}
+ .s .po{grid-area:po;width:84px}
+ .time{grid-area:time;font-size:20px;padding:0}
+ .s>div:last-child{grid-area:info}
+ .syn{font-size:15px}
+ .pick{width:100%;border-radius:10px;min-height:48px}
+ dialog{max-width:100vw;width:100vw;margin:auto 0 0;}
+ dialog[open]{animation:sobe .25s ease-out}
+ .big{border-radius:18px 18px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
+ .big .row{flex-direction:column}.big .btn{justify-content:center;min-height:50px}
+ .toast{bottom:calc(16px + env(safe-area-inset-bottom))}
+}
+@keyframes sobe{from{transform:translateY(40%);opacity:.4}to{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){dialog[open]{animation:none}.pick:active,.tk:active{transform:none}}
 </style>
 </head>
 <body>
