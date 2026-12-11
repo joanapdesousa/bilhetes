@@ -1,10 +1,10 @@
 {
- "gerado": "2026-12-10T11:53+00:00",
+ "gerado": "2026-12-11T22:31+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
-   "sessoes": 16
+   "atualizado": "2026-12-11T22:31+00:00",
+   "sessoes": 17
   },
   "ide": {
    "ok": false,
@@ -12,38 +12,31 @@
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
-   "sessoes": 67
+   "atualizado": "2026-12-11T22:31+00:00",
+   "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
+   "atualizado": "2026-12-11T22:31+00:00",
    "sessoes": 8
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
-   "sessoes": 15
+   "atualizado": "2026-12-11T22:31+00:00",
+   "sessoes": 14
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
-   "sessoes": 61
+   "atualizado": "2026-12-11T22:31+00:00",
+   "sessoes": 52
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-10T11:53+00:00",
+   "atualizado": "2026-12-11T22:31+00:00",
    "sessoes": 0
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-10",
-   "hora": "21:15",
-   "filme": "batalha:ganhar-a-vida-1784020834519",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-11",
@@ -144,30 +137,23 @@
   },
   {
    "cinema": "cin",
-   "data": "2026-12-10",
-   "hora": "15:30",
-   "filme": "cinemateca:20596",
+   "data": "2026-12-11",
+   "hora": "16:30",
+   "filme": "cinemateca:20602",
    "extra": ""
   },
   {
    "cinema": "cin",
-   "data": "2026-12-10",
-   "hora": "18:00",
-   "filme": "cinemateca:20630",
+   "data": "2026-12-11",
+   "hora": "19:00",
+   "filme": "cinemateca:20576",
    "extra": ""
   },
   {
    "cinema": "cin",
-   "data": "2026-12-10",
+   "data": "2026-12-11",
    "hora": "19:30",
-   "filme": "cinemateca:20599",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-10",
-   "hora": "21:30",
-   "filme": "cinemateca:20601",
+   "filme": "cinemateca:20604",
    "extra": ""
   },
   {
@@ -229,8 +215,22 @@
   {
    "cinema": "cin",
    "data": "2026-12-22",
+   "hora": "10:00",
+   "filme": "cinemateca:20567",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-22",
    "hora": "15:30",
    "filme": "cinemateca:20646",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-23",
+   "hora": "10:00",
+   "filme": "cinemateca:20565",
    "extra": ""
   },
   {
@@ -252,34 +252,6 @@
    "data": "2026-12-23",
    "hora": "21:30",
    "filme": "cinemateca:20647",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-10",
-   "hora": "14:30",
-   "filme": "nimas:happy-end-2017",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-10",
-   "hora": "16:30",
-   "filme": "nimas:o-sacrificio-1986",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-10",
-   "hora": "19:00",
-   "filme": "nimas:visitas-de-uma-parente-afastada-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-10",
-   "hora": "21:30",
-   "filme": "nimas:few-of-us-1996",
    "extra": ""
   },
   {
@@ -724,24 +696,24 @@
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-10",
-   "hora": "18:00",
-   "filme": "saojorge:the-accompanist-tribeca-cinema-sessions",
+   "cinema": "nim",
+   "data": "2026-12-25",
+   "hora": "14:00",
+   "filme": "nimas:club-kid-2026",
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-10",
-   "hora": "18:30",
-   "filme": "saojorge:606-tribeca-cinema-sessions",
+   "cinema": "nim",
+   "data": "2026-12-25",
+   "hora": "16:30",
+   "filme": "nimas:lawrence-da-arabia-1962",
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-10",
+   "cinema": "nim",
+   "data": "2026-12-25",
    "hora": "21:00",
-   "filme": "saojorge:queen-at-sea-tribeca-cinema-sessions",
+   "filme": "nimas:mulholland-drive-2001",
    "extra": ""
   },
   {
@@ -780,122 +752,24 @@
    "extra": ""
   },
   {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "16:00",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "19:00",
-   "filme": "trindade:cavalo-selvagem-nove",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "19:15",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-10",
-   "hora": "21:30",
-   "filme": "trindade:minotauro",
-   "extra": "Esgotado"
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "16:00",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "18:30",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "19:15",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "21:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-11",
-   "hora": "21:30",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
+   "cinema": "sjo",
    "data": "2026-12-12",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "hora": "17:00",
+   "filme": "saojorge:josephine-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-12",
+   "hora": "17:30",
+   "filme": "saojorge:finnegans-foursome-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-12",
+   "hora": "20:00",
+   "filme": "saojorge:solos-tribeca-cinema-sessions",
    "extra": ""
   },
   {
@@ -908,8 +782,8 @@
   {
    "cinema": "tri",
    "data": "2026-12-12",
-   "hora": "16:00",
-   "filme": "trindade:a-bola-negra",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
@@ -917,6 +791,13 @@
    "data": "2026-12-12",
    "hora": "16:00",
    "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-12",
+   "hora": "16:00",
+   "filme": "trindade:a-bola-negra",
    "extra": ""
   },
   {
@@ -1070,14 +951,14 @@
    "cinema": "tri",
    "data": "2026-12-15",
    "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-15",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:a-bola-negra",
    "extra": ""
   },
   {
@@ -1194,6 +1075,27 @@
   },
   {
    "cinema": "tri",
+   "data": "2026-12-18",
+   "hora": "19:30",
+   "filme": "trindade:chungking-express",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-20",
+   "hora": "19:30",
+   "filme": "trindade:o-dia-mais-curto-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-21",
+   "hora": "19:30",
+   "filme": "trindade:anjos-caidos",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
    "data": "2026-12-21",
    "hora": "21:30",
    "filme": "trindade:blow-up",
@@ -1204,6 +1106,34 @@
    "data": "2026-12-22",
    "hora": "17:00",
    "filme": "trindade:a-desconhecida",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-22",
+   "hora": "19:30",
+   "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-22",
+   "hora": "21:00",
+   "filme": "trindade:you-can-see-everything",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-23",
+   "hora": "21:30",
+   "filme": "trindade:annete",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "17:30",
+   "filme": "trindade:crianca-de-ferro",
    "extra": ""
   }
  ],
@@ -1227,52 +1157,53 @@
   ]
  },
  "filmes": {
-  "cinemateca:20596": {
-   "titulo": "Song O'My Heart",
+  "cinemateca:20602": {
+   "titulo": "Living On Velvet",
    "realizador": "Frank Borzage",
-   "sinopse": "Feito logo a seguir a THEY HAD TO SEE PARIS, SONG O’MY HEART foi uma grande aposta da Fox. À novidade do som, explorada através da música (é uma “comédia musical”, protagonizada por um cantor de ópera, John McCormack, à época muito popular), ensaiava-se outra novidade, um formato de écran largo, precursor do Cinemascope - o muito mais conhecido THE BIG TRAIL, de Raoul Walsh, foi a segunda e última utilização do…",
+   "sinopse": "Esta história do encontro entre um aviador traumatizado pela “culpa de sobrevivente” (foi o único a sair vivo de um acidente em que morreu toda a sua família) e uma socialite é, considera Dumont, “o filme mais original e pessoal” do período de Borzage na Warner. Com um embalo narrativo romanesco, cheio de complexidades psicológicas (o death wish do aviador), está também repleto de simbologia tipicamente borzageana…",
    "cartaz": "",
    "info": [
-    "Estados Unidos, 1930 - 85 min",
+    "Estados Unidos, 1935 - 75 min",
     "Frank Borzage – O Lugar Mais Sagrado",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20596"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20602"
   },
-  "cinemateca:20630": {
-   "titulo": "Conversa com Alexander Kluge na Cinemateca Portuguesa, 15 de julho de 2021 [excerto]…",
-   "realizador": "",
-   "sinopse": "Conversa com Alexander Kluge na Cinemateca Portuguesa, 15 de julho de 2021 [excerto] DER ZIRKUS KOMMT IN DIE STADT “O Circo Chega à Cidade” ABSCHIED VON GESTERN Despedida de Ontem [excerto] HOMMAGE À MANOEL DE OLIVEIRA VASCO DA GAMA – DIE AFRIKANERIN “Vasco da Gama – A Africana” DIE ARTISTEN IN DER ZIRKUSKUPPEL: RATLOS “Os Artistas sob a Cúpula de Circo: Perplexos” com Hannelore Hoger, Günter Hörmann, Thomas…",
+  "cinemateca:20576": {
+   "titulo": "Kinkanshoku",
+   "realizador": "Hiroshi Shimizu",
+   "sinopse": "Tecido nos meandros dramáticos de uma história de amor e num momento de transição social e económica a partir do romance homónimo de Masao Kume, KINKANSHOKU centra-se nas personagens de dois primos, um rapaz e uma rapariga, que em plena efervescência dos anos 1930 trocam a terra natal por Tóquio. Vista como desastrosa, a decisão desencadeia uma série de voltas e reviravoltas narrativas, filmadas com a originalidade…",
    "cartaz": "",
    "info": [
-    "In Memoriam Alexander Kluge",
+    "Japão, 1934 - 97 min",
+    "Hiroshi Shimizu, a Luz do Movimento",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20630"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20576"
   },
-  "cinemateca:20599": {
-   "titulo": "Stranded",
+  "cinemateca:20604": {
+   "titulo": "Desire",
    "realizador": "Frank Borzage",
-   "sinopse": "STRANDED vem do período que Borzage passou na Warner, sem ser sempre capaz de fugir dos temas de “realismo social” que eram uma imagem de marca de estúdio. Com argumento de Delmer Daves, STRANDED tem Kay Francis como funcionária de uma organização que zela por desfavorecidos de vários tipos (sem-abrigo, órfãos, imigrantes explorados na construção civil) e vai-se ver envolvida numa história que mete a infiltração do…",
+   "sinopse": "Dois grandes cineastas a unirem esforços em torno de um mesmo projeto, eis algo que não era assim muito comum na Hollywood da época, mas foi o caso neste extraordinário DESIRE. Frank Borzage e Ernst Lubitsch (que fora nomeado supervisor de produção da Paramount), dois cineastas bastante diferentes um do outro, envolvidos num projeto essencialmente colaborativo (tanto que, embora o seu papel fosse essencialmente o…",
    "cartaz": "",
    "info": [
-    "Estados Unidos, 1935 - 78 min",
+    "Estados Unidos, 1936 - 96 min",
     "Frank Borzage – O Lugar Mais Sagrado",
     "Sala Luís de Pina"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20599"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20604"
   },
-  "cinemateca:20601": {
-   "titulo": "The Valley of Silent Men",
-   "realizador": "Frank Borzage",
-   "sinopse": "Embora exista apenas em versão incompleta (estima-se que se tenham perdido duas bobinas), THE VALLEY OF SILENT MEN é um dos mais surpreendentes e maduros filmes deste período de Borzage. Rodado nas Montanhas Rochosas, é uma deriva do western (mais pelas paisagens do que propriamente pelos temas), onde o realizador usa a natureza com a força expressiva que aprendeu com os grandes pioneiros, Ince (de quem foi…",
+  "cinemateca:20636": {
+   "titulo": "Palavra e Utopia",
+   "realizador": "Manoel de Oliveira",
+   "sinopse": "Em PALAVRA E UTOPIA, Manoel de Oliveira regressa, de forma definitiva e magnífica, à figura do Padre António Vieira, que já surgira em LISBOA CULTURAL e que paira sobre NON OU VÃ GLÓRIA DE MANDAR, e voltará a dominar a construção de O QUINTO IMPÉRIO – ONTEM COMO HOJE. Mas, em PALAVRA E UTOPIA, é a figura, a vida e a palavra de Vieira que dominam o filme do princípio ao fim.",
    "cartaz": "",
    "info": [
-    "Estados Unidos, 1922 - 70 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
+    "Portugal, França, Brasil, Espanha, 2000 - 132 min",
+    "Paulo Branco Ou A Vã Glória De Produzir",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20601"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20636"
   },
   "cinemateca:20561": {
    "titulo": "Winnie The Pooh",
@@ -1285,18 +1216,6 @@
     "Sala M. Félix Ribeiro"
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20561&ciclo=2136"
-  },
-  "cinemateca:20562": {
-   "titulo": "The Gold Rush",
-   "realizador": "Charles Chaplin",
-   "sinopse": "O clássico de todos os burlescos e, para muitos, a obra maior de Charles Chaplin, incluído em quase todas as listas dos “melhores filmes de sempre”. O pequeno vagabundo parte à conquista do ouro e da felicidade no Alasca, e encontra os dois após uma série de cenas memoráveis que ficaram na história do cinema: a cabana perdida no gelo e à beira do abismo em equilíbrio instável, as alucinações provocadas pela fome, e…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos,, 1925 - 72 min",
-    "Cinemateca Júnior | Sábados em Família",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20562&ciclo=2136"
   },
   "cinemateca:20563": {
    "titulo": "Cinema Fora da Câmara",
@@ -1331,18 +1250,6 @@
     "Sala M. Félix Ribeiro"
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631&ciclo=2144"
-  },
-  "cinemateca:20636": {
-   "titulo": "Palavra e Utopia",
-   "realizador": "Manoel de Oliveira",
-   "sinopse": "Em PALAVRA E UTOPIA, Manoel de Oliveira regressa, de forma definitiva e magnífica, à figura do Padre António Vieira, que já surgira em LISBOA CULTURAL e que paira sobre NON OU VÃ GLÓRIA DE MANDAR, e voltará a dominar a construção de O QUINTO IMPÉRIO – ONTEM COMO HOJE. Mas, em PALAVRA E UTOPIA, é a figura, a vida e a palavra de Vieira que dominam o filme do princípio ao fim.",
-   "cartaz": "",
-   "info": [
-    "Portugal, França, Brasil, Espanha, 2000 - 132 min",
-    "Paulo Branco Ou A Vã Glória De Produzir",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20636&ciclo=2145"
   },
   "cinemateca:20643": {
    "titulo": "Chelovek S Kinoapparatom",
@@ -1415,51 +1322,40 @@
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20652&ciclo=2151"
   },
-  "nimas:happy-end-2017": {
-   "titulo": "Happy End",
-   "realizador": "Michael Haneke",
-   "sinopse": "“À nossa volta, o mundo, e nós, na sua névoa, cegos.” Um retrato da vida de uma família burguesa europeia.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/happy_end_poster.jpg",
+  "cinemateca:20562": {
+   "titulo": "The Gold Rush",
+   "realizador": "Charles Chaplin",
+   "sinopse": "O clássico de todos os burlescos e, para muitos, a obra maior de Charles Chaplin, incluído em quase todas as listas dos “melhores filmes de sempre”. O pequeno vagabundo parte à conquista do ouro e da felicidade no Alasca, e encontra os dois após uma série de cenas memoráveis que ficaram na história do cinema: a cabana perdida no gelo e à beira do abismo em equilíbrio instável, as alucinações provocadas pela fome, e…",
+   "cartaz": "",
    "info": [
-    "Retrospectiva integral Michael Haneke",
-    "Drama | 1h42 | M/12"
+    "Estados Unidos,, 1925 - 72 min",
+    "Cinemateca Júnior | Especial Férias",
+    "Sala M. Félix Ribeiro"
    ],
-   "url": "https://medeiafilmes.com/filmes/happy-end-2017"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20562&ciclo=2152"
   },
-  "nimas:o-sacrificio-1986": {
-   "titulo": "O Sacrifício",
-   "realizador": "Andrei Tarkovsky",
-   "sinopse": "Alexander, jornalista e intelectual, confessa ao seu filho pequeno a preocupação que sente em relação à falta de espiritualidade no mundo moderno. Na noite do seu aniversário, irrompe a Terceira Guerra Mundial. Num momento de desespero, Alexander vira-se para Deus, argumentando e oferecendo-Lhe tudo para evitar o holocausto nuclear.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/o-sacrificio.jpeg",
+  "cinemateca:20567": {
+   "titulo": "O Natal numa Caixa de Sapatos",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "",
    "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 142 min | M/12 | Cópia Restaurada"
+    "Cinemateca Júnior | Especial Férias",
+    "Biblioteca da Cinemateca"
    ],
-   "url": "https://medeiafilmes.com/filmes/o-sacrificio-1986"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20567&ciclo=2152"
   },
-  "nimas:visitas-de-uma-parente-afastada-2026": {
-   "titulo": "Visitas de Uma Parente Afastada",
-   "realizador": "Inês Oliveira",
-   "sinopse": "Ao longo de 7 anos, Mariana Viegas fotografou cenários de rodagens que viriam a ser os últimos de uma era em que os filmes eram rodados em 35mm. Hoje, revisita esses anos em que trabalhava com realizadores como Sharunas Bartas, Pedro Costa, João César Monteiro e Manoel de Oliveira. Acompanhada por alguns convidados, entre eles Paulo Branco, produtor destes filmes, leva-nos numa viagem por um arquivo surpreendente,…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/847587259_18114794840586247_487504127403459230_n1.jpg",
+  "cinemateca:20565": {
+   "titulo": "Dumbo",
+   "realizador": "Ben Sharpsteen",
+   "sinopse": "Uma pequena maravilha saída dos estúdios de Walt Disney. DUMBO é a adaptação de uma série de histórias populares da autoria de Helen Aberson e Harold Pearl, que contam as aventuras de um elefante marcado pela diferença: Dumbo é de tamanho reduzido e tem orelhas enormes. Mas descobrirá que estas lhe permitem voar. Um filme que mostra que a “diferença” não é necessariamente uma coisa má.",
+   "cartaz": "",
    "info": [
-    "sessão especial",
-    "Conversa com Inês Oliveira e Mariana Viegas",
-    "Documentário | 1h02 | M/12"
+    "Estados Unidos, 1941 - 64 min",
+    "Cinemateca Júnior | Especial Férias",
+    "Sala M. Félix Ribeiro"
    ],
-   "url": "https://medeiafilmes.com/filmes/visitas-de-uma-parente-afastada-2026"
-  },
-  "nimas:few-of-us-1996": {
-   "titulo": "Few of Us",
-   "realizador": "Sharunas Bartas",
-   "sinopse": "Uma jovem chega de helicóptero a uma parte esquecida da Sibéria onde vivem os Tofalar, um antigo povo nómada que fora forçado a estabelecer-se ali. Neste filme quase documental, Sharunas Bartas retrata a vida deste povo numa série de imagens intuitivas – rostos, actividades quotidianas, a beleza arrebatadora da paisagem. Na ausência de diálogos, a atmosfera do filme é também criada pela encantadora banda sonora…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/re0wyvn0z26pqesgjfoybwyojrl.jpg",
-   "info": [
-    "sessão especial",
-    "In memoriam Mariana Branco",
-    "Drama | 1h 45min | M/12 | Cópia 35mm"
-   ],
-   "url": "https://medeiafilmes.com/filmes/few-of-us-1996"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20565&ciclo=2152"
   },
   "nimas:victor-como-toda-a-gente-2026": {
    "titulo": "Victor como Toda a Gente",
@@ -1904,44 +1800,11 @@
    ],
    "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
   },
-  "saojorge:the-accompanist-tribeca-cinema-sessions": {
-   "titulo": "The Accompanist",
-   "realizador": "",
-   "sinopse": "A hilariante e irreverente Sylvia torna-se uma mãe de acolhimento improvável para a pequena Emily, de 8 anos, retirada aos cuidados do avô afetado por demência após um incidente quase fatal. Quando a pequena Emily, de 9 anos, diz acidentalmente a um adulto que o avô, afetado por demência, quase os matou, é retirada da sua guarda por uma assistente social inexperiente e colocada com Sylvia, uma mãe de acolhimento de…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/The-Accompanist-Still-1-1024x576.webp",
-   "info": [
-    "126 min",
-    "Tribeca Cinema Sessions"
-   ],
-   "url": "https://cinemasaojorge.pt/evento/the-accompanist-tribeca-cinema-sessions/"
-  },
-  "saojorge:606-tribeca-cinema-sessions": {
-   "titulo": "6:06",
-   "realizador": "",
-   "sinopse": "6:06 é um filme pensado para um público jovem-adulto, que aqui vai encontrar uma ressonância imediata: uma estética forte, uma banda sonora urbana e um tema muito atual – O Leo é um jovem de 26 anos e vive preso num ciclo: cada dia começa precisamente às 6h06. O Leo tem vinte e seis anos e vive uma vida a preto e branco. Os seus dias começam sempre às 6:06, preenchidos por empregos miseráveis e por uma corrida…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/606-Still-1024x576.webp",
-   "info": [
-    "110 min",
-    "Tribeca Cinema Sessions"
-   ],
-   "url": "https://cinemasaojorge.pt/evento/606-tribeca-cinema-sessions/"
-  },
-  "saojorge:queen-at-sea-tribeca-cinema-sessions": {
-   "titulo": "Queen At Sea",
-   "realizador": "",
-   "sinopse": "À medida que a demência vai comprometendo a capacidade de uma mulher comunicar o seu mundo interior, o marido e a filha enfrentam a dificuldade de agir no seu melhor interesse, navegando entre o amor e as frágeis fronteiras que separam o cuidado, a proteção e a autonomia. Amanda e o seu padrasto, Martin, lutam com um dilema moral em torno da mãe de Amanda, Leslie, que sofre de demência avançada. À medida que…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Queen-At-Sea-Still-300x192.webp",
-   "info": [
-    "120 min",
-    "Tribeca Cinema Sessions"
-   ],
-   "url": "https://cinemasaojorge.pt/evento/queen-at-sea-tribeca-cinema-sessions/"
-  },
   "saojorge:tambem-tu-clara-tribeca-cinema-sessions": {
    "titulo": "Também Tu Clara",
    "realizador": "",
    "sinopse": "Um filme de António Borges Correia, integrado na secção portuguesa do festival. Recentemente desempregada, a Clara vive num bairro clandestino e acaba de receber a notícia de que a sua casa foi vendida em leilão. Em vez de enfrentar a realidade, entra em transe, numa jornada de evasão entre visões bizarras e mensagens incompletas. Clara, atriz, 50 anos. Recentemente desempregada, habita num bairro clandestino e…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Tambem-Tu-Clara-Still-300x169.webp",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Tambem-Tu-Clara-Still-1024x576.webp",
    "info": [
     "137 min",
     "Tribeca Cinema Sessions"
@@ -1952,7 +1815,7 @@
    "titulo": "Bob And David Climb Machu Picchu",
    "realizador": "",
    "sinopse": "Uma viagem motivada pela lista de desejos de um e pelo ataque cardíaco do outro, o filme acompanha Bob Odenkirk e David Cross na sua subida a Machu Picchu, enquanto se fazem rir mutuamente e refletem sobre a sua amizade, as suas carreiras e a própria fragilidade da vida. Bob Odenkirk e David Cross são amigos e colegas há décadas, tendo criado e protagonizado comédias e dramas icónicos como Mr. Show, Arrested…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Bob-and-David-Climb-Machu-Picchu-Still-300x225.webp",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Bob-and-David-Climb-Machu-Picchu-Still-1024x768.webp",
    "info": [
     "100 min",
     "Tribeca Cinema Sessions"
@@ -1992,13 +1855,38 @@
    ],
    "url": "https://cinemasaojorge.pt/evento/shorts-selection-tribeca-cinema-sessions/"
   },
-  "batalha:ganhar-a-vida-1784020834519": {
-   "titulo": "Ganhar a Vida",
-   "realizador": "João Canijo",
-   "sinopse": "A começar esta retrospetiva, apresentamos um filme singular, no qual se começam a acentuar as características noturnas e claustrofóbicas das narrativas de João Canijo, aqui no território da emigração portuguesa em França. Cidália vive com a família nos arredores de Paris e dedica a sua vida ao trabalho para juntar dinheiro. Quando o filho mais velho é morto pela polícia, vê-se forçada a abandonar a discrição que…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ganharavida3.jpeg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/ganhar-a-vida-1784020834519/"
+  "saojorge:josephine-tribeca-cinema-sessions": {
+   "titulo": "Josephine",
+   "realizador": "",
+   "sinopse": "Após testemunhar um acontecimento, uma jovem é assombrada pelo trauma do incidente perturbador, abrindo os olhos para a violência que a cerca. Baseado nas vivências pessoais da argumentista, realizadora e produtora Beth de Araújo, Josephine acompanha as repercussões psicológicas após Josephine (Mason Reeves), de oito anos, testemunhar um crime no Golden Gate Park. À medida que ela começa a manifestar o seu…",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-12-124654-300x169.webp",
+   "info": [
+    "119 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/josephine-tribeca-cinema-sessions/"
+  },
+  "saojorge:finnegans-foursome-tribeca-cinema-sessions": {
+   "titulo": "Finnegan’S Foursome",
+   "realizador": "",
+   "sinopse": "Edward Burns realiza e interpreta nesta comédia que acompanha dois irmãos irlandês-americanos num jogo de golfe em honra do pai. Esta comédia acompanha dois irmãos irlandês-americanos e os seus filhos, todos golfistas altamente competitivos, que regressam à sua pátria ancestral para jogar golfe em honra do falecido pai, que lhes ensinou a modalidade. Sessão seguida de conversa com realizador e actor Edward Burns.",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Finnegans-Still-300x200.webp",
+   "info": [
+    "140 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/finnegans-foursome-tribeca-cinema-sessions/"
+  },
+  "saojorge:solos-tribeca-cinema-sessions": {
+   "titulo": "Solos",
+   "realizador": "",
+   "sinopse": "Sessão seguida de conversa com o realizador Sebastião Salgado e os atores Ricardo Pereira e Afonso Laginha. Rodrigo, um prostituto solitário, vê a sua vida virada do avesso quando é obrigado a acolher o filho que mal conhece e o pai que o rejeitou. Três gerações debaixo do mesmo tecto, numa última tentativa de reconstruir a família desfeita.",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/solos-300x167.webp",
+   "info": [
+    "112 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/solos-tribeca-cinema-sessions/"
   },
   "batalha:enter-the-void-1784372720437": {
    "titulo": "Enter the Void",
@@ -2039,6 +1927,14 @@
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/hair-milos-forman-batalha.jpg?fit=fill&w=800",
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/hair-1784021548486/"
+  },
+  "batalha:ganhar-a-vida-1784020834519": {
+   "titulo": "Ganhar a Vida",
+   "realizador": "João Canijo",
+   "sinopse": "A começar esta retrospetiva, apresentamos um filme singular, no qual se começam a acentuar as características noturnas e claustrofóbicas das narrativas de João Canijo, aqui no território da emigração portuguesa em França. Cidália vive com a família nos arredores de Paris e dedica a sua vida ao trabalho para juntar dinheiro. Quando o filho mais velho é morto pela polícia, vê-se forçada a abandonar a discrição que…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/ganharavida3.jpeg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/ganhar-a-vida-1784020834519/"
   },
   "batalha:telurismos-laboratoriais": {
    "titulo": "Telurismos Laboratoriais",
@@ -2104,15 +2000,15 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/noite-escura-versao-do-realizador-1784045632970/"
   },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+  "trindade:naza": {
+   "titulo": "Naza",
+   "realizador": "Yuval Abraham & Rachel Szor",
+   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
    "info": [
-    "155 min"
+    "80 min"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+   "url": "https://cinematrindade.pt/pt/filmes/naza"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
@@ -2124,16 +2020,15 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
    "info": [
-    "135 min",
-    "M/14"
+    "155 min"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
   "trindade:cavalo-selvagem-nove": {
    "titulo": "Cavalo Selvagem Nove",
@@ -2155,15 +2050,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/club-kid"
   },
-  "trindade:naza": {
-   "titulo": "Naza",
-   "realizador": "Yuval Abraham & Rachel Szor",
-   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
    "info": [
-    "80 min"
+    "135 min",
+    "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/naza"
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:you-can-see-everything": {
    "titulo": "You Can See Everything",
@@ -2218,6 +2114,36 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fjord"
   },
+  "trindade:chungking-express": {
+   "titulo": "Chungking Express",
+   "realizador": "Wong Kar-Wai",
+   "sinopse": "Sob os neons da paisagem urbana de Hong Kong, duas histórias paralelas exploram a melancolia do amor perdido e a inocência das novas paixões. A primeira narrativa segue o agente 223, um polícia que projecta o seu destino numa colecção de latas de ananás cujo prazo de validade expira a 1 de Maio. Um encontro com uma mulher misteriosa que usa uma peruca loira arranca-o do estado de estagnação em que se encontra. A…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/chungking-express-5409a.jpg",
+   "info": [
+    "102 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/chungking-express"
+  },
+  "trindade:o-dia-mais-curto-2026": {
+   "titulo": "O Dia Mais Curto 2026",
+   "realizador": "Matilde Camacho & Alexandre Siqueira & Marcy Page & João Niza Ribeiro",
+   "sinopse": "Nesta edição de O Dia Mais Curto 2026, o Cinema Trindade apresenta as seguintes curtas-metragens: Porto2000, Matilde Camacho 2026, Portugal, ANI, DOC, EXP, 8′ Uma cidade suspensa entre a memória e o sonho. Terminal, Alexandre Siqueira 2026, Portugal, França, Espanha, ANI, 17’ Jorge, um homem com mais de cinquenta anos, retorna a casa da sua mãe depois de mais de trinta anos viajando pelo mundo. Virgem Fandango,…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/dia_mais_curto_website-0ac82.png",
+   "info": [
+    "65 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/o-dia-mais-curto-2026"
+  },
+  "trindade:anjos-caidos": {
+   "titulo": "Anjos Caídos",
+   "realizador": "Wong Kar-Wai",
+   "sinopse": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/anjos-ca-dos-cd008.jpg",
+   "info": [
+    "99 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/anjos-caidos"
+  },
   "trindade:blow-up": {
    "titulo": "Blow Up",
    "realizador": "Michelangelo Antonioni",
@@ -2238,6 +2164,37 @@
     "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/a-desconhecida"
+  },
+  "trindade:frances-ha": {
+   "titulo": "Frances Ha",
+   "realizador": "Noah Baumbach",
+   "sinopse": "\"Frances Ha\" acompanha a vida de Frances Halladay, uma aspirante a bailarina de 27 anos que vive em Nova Iorque. Embora trabalhe como aprendiz numa companhia de dança, ela não tem um talento excecional e luta para concretizar os seus sonhos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/francesha-11d58.jpg",
+   "info": [
+    "86 min",
+    "M/12"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/frances-ha"
+  },
+  "trindade:annete": {
+   "titulo": "Annete",
+   "realizador": "Leos Carax",
+   "sinopse": "Nove anos depois de Holy Motors, Leos Carax abre o festival de Cannes com Annette, um musical desconcertante, uma experiência de cinema total, e o seu primeiro filme em língua inglesa, protagonizado por Marion Cotillard e Adam Driver. Escrita pelos Sparks, que também assinam a banda sonora original, esta é uma história passada na Los Angeles dos dias de hoje. Henry, um comediante de stand up com um sentido de humor…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/210709_annette_stills_rec709.0032670_RET-HDA-1600x1011-1-f0c9b.jpg",
+   "info": [
+    "141 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/annete"
+  },
+  "trindade:crianca-de-ferro": {
+   "titulo": "Criança de Ferro",
+   "realizador": "Louis Clichy",
+   "sinopse": "Beauce, anos 80. Christophe, de 11 anos, quer ser tão forte e robusto como o seu pai, um agricultor de poucas palavras, mas está sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro, descobre a música, o primeiro amor e a sua própria maneira de se manter de pé.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/crianca-de-ferro-e11a7.jpg",
+   "info": [
+    "90 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/crianca-de-ferro"
   },
   "nos:04e23cbd-07c4-4252-a3b0-1c64b4eb13ca": {
    "titulo": "A Bola Negra",
