@@ -281,7 +281,7 @@ $("undo").addEventListener("click",()=>{delete used[last];save();if(pend){escolh
 /* ---------- nuvem (Supabase) ---------- */
 const NV=CFG.supabaseUrl&&CFG.supabaseKey?{url:CFG.supabaseUrl.replace(/\/$/,""),key:CFG.supabaseKey}:null;
 let codigo=ler("codigo",""),fila=ler("fila",[]),aSync=false;
-const rpc=(fn,body)=>fetch(`${NV.url}/rest/v1/rpc/${fn}`,{method:"POST",headers:{apikey:NV.key,Authorization:"Bearer "+NV.key,"Content-Type":"application/json"},body:JSON.stringify(body)}).then(async r=>{if(!r.ok)throw new Error((await r.text()).includes("codigo errado")?"codigo":"rede");return r.json()});
+const rpc=(fn,body)=>fetch(`${NV.url}/rest/v1/rpc/${fn}`,{method:"POST",headers:{apikey:NV.key,...(NV.key.startsWith("eyJ")?{Authorization:"Bearer "+NV.key}:{}),"Content-Type":"application/json"},body:JSON.stringify(body)}).then(async r=>{if(!r.ok)throw new Error((await r.text()).includes("codigo errado")?"codigo":"rede");return r.json()});
 function estadoNuvem(t){const e=$("nvst");if(e)e.textContent=t}
 function mexeu(tipo,item,apagado=false){if(!NV)return;const id=tipo==="usado"?"usado:"+item:item.id;
  fila=fila.filter(x=>x.id!==id);fila.push({id,tipo,dados:tipo==="usado"?{}:item,apagado,t:Date.now()});gravar("fila",fila);enviar()}
