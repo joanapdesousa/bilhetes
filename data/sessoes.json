@@ -1,56 +1,43 @@
 {
- "gerado": "2026-12-12T21:09+00:00",
+ "gerado": "2026-12-13T14:22+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-12T21:08+00:00",
-   "sessoes": 15
+   "atualizado": "2026-12-13T14:21+00:00",
+   "sessoes": 11
   },
   "ide": {
-   "ok": false,
-   "erro": "403 Client Error: Forbidden for url: https://filmspot.pt/cinema/cinema-ideal-91/"
+   "ok": true,
+   "atualizado": "2026-12-13T14:21+00:00",
+   "sessoes": 16
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-12T21:09+00:00",
+   "atualizado": "2026-12-13T14:21+00:00",
    "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-12T21:09+00:00",
-   "sessoes": 9
+   "atualizado": "2026-12-13T14:22+00:00",
+   "sessoes": 10
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-12T21:09+00:00",
+   "atualizado": "2026-12-13T14:22+00:00",
    "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-12T21:09+00:00",
-   "sessoes": 51
+   "atualizado": "2026-12-13T14:22+00:00",
+   "sessoes": 50
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-12T21:09+00:00",
+   "atualizado": "2026-12-13T14:22+00:00",
    "sessoes": 0
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-12",
-   "hora": "17:15",
-   "filme": "batalha:aloise-1784127426665",
-   "extra": ""
-  },
-  {
-   "cinema": "bat",
-   "data": "2026-12-12",
-   "hora": "21:15",
-   "filme": "batalha:one-flew-over-the-cuckooand39s-nest-1784120838632",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-13",
@@ -129,31 +116,17 @@
    "extra": ""
   },
   {
-   "cinema": "cin",
-   "data": "2026-12-12",
-   "hora": "15:00",
-   "filme": "cinemateca:20561",
+   "cinema": "bat",
+   "data": "2026-12-27",
+   "hora": "15:15",
+   "filme": "batalha:o-meu-vizinho-totoro-1784282153184",
    "extra": ""
   },
   {
-   "cinema": "cin",
-   "data": "2026-12-12",
-   "hora": "18:00",
-   "filme": "cinemateca:20577",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-12",
-   "hora": "19:30",
-   "filme": "cinemateca:20606",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-12",
-   "hora": "21:30",
-   "filme": "cinemateca:20643",
+   "cinema": "bat",
+   "data": "2026-12-27",
+   "hora": "19:15",
+   "filme": "batalha:magnolia-1772024353014",
    "extra": ""
   },
   {
@@ -234,38 +207,115 @@
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-12",
-   "hora": "11:30",
-   "filme": "nimas:peco-a-palavra-1939",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-12",
+   "cinema": "ide",
+   "data": "2026-12-13",
    "hora": "14:00",
-   "filme": "nimas:memorias-do-carcere-2026",
+   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-12",
-   "hora": "17:30",
-   "filme": "nimas:happy-together-felizes-juntos-1997",
+   "cinema": "ide",
+   "data": "2026-12-13",
+   "hora": "16:30",
+   "filme": "ideal:mem%c3%b3ria-de-rapariga",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-12",
-   "hora": "19:15",
-   "filme": "nimas:club-kid-2026",
+   "cinema": "ide",
+   "data": "2026-12-13",
+   "hora": "18:45",
+   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-12",
-   "hora": "21:30",
-   "filme": "nimas:2001-odisseia-no-espaco-1968",
+   "cinema": "ide",
+   "data": "2026-12-13",
+   "hora": "21:15",
+   "filme": "ideal:a-bola-negra",
+   "extra": "Com legendas em inglês"
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-14",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-14",
+   "hora": "16:30",
+   "filme": "ideal:mem%c3%b3ria-de-rapariga",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-14",
+   "hora": "18:45",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-14",
+   "hora": "21:15",
+   "filme": "ideal:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-15",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-15",
+   "hora": "16:30",
+   "filme": "ideal:mem%c3%b3ria-de-rapariga",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-15",
+   "hora": "18:45",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-15",
+   "hora": "21:15",
+   "filme": "ideal:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-16",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-16",
+   "hora": "16:30",
+   "filme": "ideal:os-christophers",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-16",
+   "hora": "18:45",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-16",
+   "hora": "21:15",
+   "filme": "ideal:club-kid",
    "extra": ""
   },
   {
@@ -696,38 +746,38 @@
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-12",
+   "cinema": "nim",
+   "data": "2026-12-27",
+   "hora": "11:00",
+   "filme": "nimas:memorias-do-carcere-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2026-12-27",
    "hora": "14:00",
-   "filme": "saojorge:in-memoriam-tribeca-cinema-sessions",
+   "filme": "nimas:barry-lyndon-1975",
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-12",
-   "hora": "14:30",
-   "filme": "saojorge:shorts-selection-tribeca-cinema-sessions",
+   "cinema": "nim",
+   "data": "2026-12-27",
+   "hora": "17:15",
+   "filme": "nimas:in-the-mood-for-love-disponivel-para-amar-2000",
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-12",
-   "hora": "17:00",
-   "filme": "saojorge:josephine-tribeca-cinema-sessions",
+   "cinema": "nim",
+   "data": "2026-12-27",
+   "hora": "19:15",
+   "filme": "nimas:tempo-suspenso-2024",
    "extra": ""
   },
   {
-   "cinema": "sjo",
-   "data": "2026-12-12",
-   "hora": "17:30",
-   "filme": "saojorge:finnegans-foursome-tribeca-cinema-sessions",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-12",
-   "hora": "20:00",
-   "filme": "saojorge:solos-tribeca-cinema-sessions",
+   "cinema": "nim",
+   "data": "2026-12-27",
+   "hora": "21:15",
+   "filme": "nimas:morte-em-veneza-1971",
    "extra": ""
   },
   {
@@ -759,24 +809,45 @@
    "extra": ""
   },
   {
-   "cinema": "tri",
-   "data": "2026-12-12",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-12",
-   "hora": "21:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
+   "cinema": "sjo",
    "data": "2026-12-13",
-   "hora": "14:15",
-   "filme": "trindade:a-bola-negra",
+   "hora": "17:45",
+   "filme": "saojorge:desnorte-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-13",
+   "hora": "20:00",
+   "filme": "saojorge:vindima-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-13",
+   "hora": "20:00",
+   "filme": "saojorge:the-last-day-tribeca-cinema-sessions",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-20",
+   "hora": "10:00",
+   "filme": "saojorge:o-natal-dos-festivais",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-20",
+   "hora": "10:00",
+   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2026-12-20",
+   "hora": "11:00",
+   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
    "extra": ""
   },
   {
@@ -832,14 +903,14 @@
    "cinema": "tri",
    "data": "2026-12-14",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-14",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -888,14 +959,14 @@
    "cinema": "tri",
    "data": "2026-12-15",
    "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-15",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:a-bola-negra",
    "extra": ""
   },
   {
@@ -944,14 +1015,14 @@
    "cinema": "tri",
    "data": "2026-12-16",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-16",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1114,6 +1185,20 @@
    "hora": "18:00",
    "filme": "trindade:de-repente",
    "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-27",
+   "hora": "19:30",
+   "filme": "trindade:rose",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-27",
+   "hora": "21:15",
+   "filme": "trindade:the-man-i-love",
+   "extra": ""
   }
  ],
  "cartaz": {
@@ -1136,54 +1221,6 @@
   ]
  },
  "filmes": {
-  "cinemateca:20561": {
-   "titulo": "Winnie The Pooh",
-   "realizador": "Stephen J. Anderson, Don Hall",
-   "sinopse": "Igor, o burro, perde a cauda no Bosque dos Cem Acres. Pooh e os seus amigos tentam encontrar uma cauda substituta. Encon tram um bilhete deixado por Christopher Robin, dizendo que voltaria em breve. A Coruja interpreta mal o bilhete e acredita que ele foi raptado por um monstro. E isso é o suficiente para que o grupo elabore um plano para salvar o amigo.",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, Canadá, 2011 - 63 min",
-    "Cinemateca Júnior | Sábados em Família",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20561"
-  },
-  "cinemateca:20577": {
-   "titulo": "Nanatsu No Umi, Zenpem: Shojo-Hen | Nanatsu No Umi, Kohen: Teiso-Hen",
-   "realizador": "Hiroshi Shimizu",
-   "sinopse": "O díptico NANATSU NO UMI (“SETE MARES”), um melodrama urbano em dois capítulos (distribuído em duas partes na época), parte de um argumento de Kogo Noda (conhecido como argumentista de Ozu) que adapta um romance popular de Kaitaro Hasegawa. Especialmente atento à consciência de classe, é um “shomin-geki” (género que aborda histórias contemporâneas da vida comum). O enredo gira à volta de uma rapariga nascida numa…",
-   "cartaz": "",
-   "info": [
-    "Japão, 1932 - 72 min; 82 min (154 min)",
-    "Hiroshi Shimizu, a Luz do Movimento",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20577"
-  },
-  "cinemateca:20606": {
-   "titulo": "Liliom",
-   "realizador": "Frank Borzage",
-   "sinopse": "O dramaturgo húngaro Ferenc Molnár, muito adaptado ao longo dos anos 30, aparece no caminho de Hollywood (e no de Borzage, que a ele voltaria em NO GREATER GLORY) pela curiosa coincidência de o seu tradutor americano ter sido Benjamin Glazer, o argumentista de, entre outros, 7TH HEAVEN. Terá sido ele a mostrar aos produtores da Fox esta peça que o cinema tornou célebre (Michael Curtiz já a tinha filmado na Hungria,…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1930 - 94 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
-    "Sala Luís de Pina"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20606"
-  },
-  "cinemateca:20643": {
-   "titulo": "Chelovek S Kinoapparatom",
-   "realizador": "Dziga Vertov",
-   "sinopse": "“O HOMEM DA CÂMARA DE FILMAR” é o manifesto radical e futurista da vanguarda soviética dos anos vinte por Dziga Vertov: cinema de montagem, que recusa a trama narrativa, o ator e os intertítulos; cinema da “câmara-olho” (“kino-glaz”), mais perfeita que o olho humano. Um “filme ‘ao contrário’, com uma expressão fabulosamente ritmada”, na opinião de Jean Rouch, para quem Dziga Vertov “era antes de mais nada um poeta,…",
-   "cartaz": "",
-   "info": [
-    "URSS, 1929 - 66 min",
-    "Viagem Ao Fim Do Mudo",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20643"
-  },
   "cinemateca:20563": {
    "titulo": "Cinema Fora da Câmara",
    "realizador": "",
@@ -1312,60 +1349,61 @@
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20565&ciclo=2152"
   },
-  "nimas:peco-a-palavra-1939": {
-   "titulo": "Peço a Palavra",
-   "realizador": "Frank Capra",
-   "sinopse": "O idealista Jefferson Smith é inesperadamente nomeado para um cargo político em Washington. Ingénuo em relação ao sistema, depressa descobre que a corrupção e os interesses instalados imperam no congresso… Entre a defesa dos ideais e a crítica política, o clássico de Frank Capra é um retrato intemporal da integridade face ao poder.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mr_smith_goes_to_washington_1939_poster.jpg",
-   "info": [
-    "Ciclo \"LEFFEST – Continuação\"",
-    "Drama | 2h09 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/peco-a-palavra-1939"
+  "ideal:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrey Zvyagintsev",
+   "sinopse": "A vida meticulosamente controlada de Gleb, um executivo de topo, começa a desmoronar-se quando é confrontado com uma traição conjugal e problemas",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-30.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/minotauro/"
   },
-  "nimas:memorias-do-carcere-2026": {
-   "titulo": "Memórias do Cárcere",
-   "realizador": "Sérgio Graciano",
-   "sinopse": "Acusados de adultério, Ana Augusta Plácido e Camilo Castelo Branco foram encarcerados durante mais de um ano na Cadeia da Relação do Porto, ela em Junho de 1860, ele em Outubro do mesmo ano, após uma aventurosa fuga à justiça por terras do Norte.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/memorias-do-carcere.jpg",
-   "info": [
-    "sessão especial",
-    "Com conversa",
-    "Drama | 2h47 | M/12"
-   ],
-   "url": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026"
-  },
-  "nimas:happy-together-felizes-juntos-1997": {
-   "titulo": "Happy Together — Felizes Juntos",
-   "realizador": "Wong Kar Wai",
-   "sinopse": "Lai Yiu Fai e Ho Po Wing viajam para a Argentina em busca de aventuras. Pouco depois de chegar, o casal incompatibiliza-se e Ho abandona o seu parceiro. Na sua ausência, Lai arranja um emprego num bar de tango em Buenos Aires, até que Ho regressa à sua vida após ser vítima de um espancamento. Mas à medida que a vida de Lai toma uma nova direcção quando este conhece um rapaz Taiwanês, Ho continua o seu caminho de…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/happy-together-poster-digital-lq.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Romance | 1h 36min | Cópia Restaurada 4K | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/happy-together-felizes-juntos-1997"
-  },
-  "nimas:club-kid-2026": {
+  "ideal:club-kid": {
    "titulo": "Club Kid",
    "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
-   "info": [
-    "Comédia, Drama | 2h02 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
+   "sinopse": "Distribuidora cinematográfica portuguesa promotora de cinema de autor responsável pela reabertura do emblemático Cinema Trindade do Porto.",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/club-kid-cartaz-web-717x1024-1.png",
+   "info": [],
+   "url": "https://nitratofilmes.com/filmes/club-kid/"
   },
-  "nimas:2001-odisseia-no-espaco-1968": {
-   "titulo": "2001 – Odisseia no Espaço",
-   "realizador": "Stanley Kubrick",
-   "sinopse": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/bd37d22003b45820ca37089ec1192e01.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968"
+  "ideal:mem%c3%b3ria-de-rapariga": {
+   "titulo": "Memória De Rapariga",
+   "realizador": "Judith Godrèche",
+   "sinopse": "Annie Ernaux é convidada para a apresentação do seu último livro na cidade onde cresceu, Rouen. Esse convite leva-a a mergulhar no Verão de 1958, o ano em que",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-5-3.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/memoria-de-rapariga/"
+  },
+  "ideal:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "Distribuidora cinematográfica portuguesa promotora de cinema de autor responsável pela reabertura do emblemático Cinema Trindade do Porto.",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-29.jpg",
+   "info": [],
+   "url": "https://nitratofilmes.com/filmes/fatherland/"
+  },
+  "ideal:os-christophers": {
+   "titulo": "Os Christophers",
+   "realizador": "Steven Soderbergh",
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/christophers-cartaz.png",
+   "info": [],
+   "url": "https://alambique.pt/filme/os-christophers/"
+  },
+  "ideal:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/wh9_68x98.jpg",
+   "info": [],
+   "url": "https://www.imdb.com/pt/title/tt15799564/"
+  },
+  "ideal:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "Distribuidora cinematográfica portuguesa promotora de cinema de autor responsável pela reabertura do emblemático Cinema Trindade do Porto.",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/bola-negra-cartaz-web-1.png",
+   "info": [],
+   "url": "https://nitratofilmes.com/filmes/a-bola-negra/"
   },
   "nimas:a-bola-negra-2026": {
    "titulo": "A Bola Negra",
@@ -1406,6 +1444,16 @@
     "Drama | 1h22 | M/12"
    ],
    "url": "https://medeiafilmes.com/filmes/fatherland-2026"
+  },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
   },
   "nimas:solaris-1972": {
    "titulo": "Solaris",
@@ -1733,6 +1781,17 @@
    ],
    "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
   },
+  "nimas:2001-odisseia-no-espaco-1968": {
+   "titulo": "2001 – Odisseia no Espaço",
+   "realizador": "Stanley Kubrick",
+   "sinopse": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/bd37d22003b45820ca37089ec1192e01.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968"
+  },
   "nimas:um-crime-no-expresso-do-oriente-1974": {
    "titulo": "Um Crime no Expresso do Oriente",
    "realizador": "Sidney Lumet",
@@ -1744,66 +1803,45 @@
    ],
    "url": "https://medeiafilmes.com/filmes/um-crime-no-expresso-do-oriente-1974"
   },
-  "saojorge:in-memoriam-tribeca-cinema-sessions": {
-   "titulo": "In Memoriam",
-   "realizador": "",
-   "sinopse": "Qual é a única coisa que um homem prestes a morrer sente que provará que a sua vida valeu a pena? Um lugar no segmento “In Memoriam” dos Academy Awards®, claro. Uma comédia dramática singular e comovente sobre acordar para a vida antes que seja tarde demais. Langston (Marc Maron), um ator outrora respeitado e agora relegado a papéis de uma única cena, ficou preso ao passado. Com uma filha adolescente que mal…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/In-Memoriam-Still-1024x576.webp",
+  "nimas:memorias-do-carcere-2026": {
+   "titulo": "Memórias do Cárcere",
+   "realizador": "Sérgio Graciano",
+   "sinopse": "Acusados de adultério, Ana Augusta Plácido e Camilo Castelo Branco foram encarcerados durante mais de um ano na Cadeia da Relação do Porto, ela em Junho de 1860, ele em Outubro do mesmo ano, após uma aventurosa fuga à justiça por terras do Norte.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/memorias-do-carcere.jpg",
    "info": [
-    "138 min",
-    "Tribeca Cinema Sessions"
+    "sessão especial",
+    "Com conversa",
+    "Drama | 2h47 | M/12"
    ],
-   "url": "https://cinemasaojorge.pt/evento/in-memoriam-tribeca-cinema-sessions/"
+   "url": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026"
   },
-  "saojorge:shorts-selection-tribeca-cinema-sessions": {
-   "titulo": "Shorts Selection",
-   "realizador": "",
-   "sinopse": "Sessão de 4 shorts seguida de conversa com os realizadores. A seleção oficial de curtas-metragens do Tribeca Lisboa 2026 reúne quatro visões singulares do cinema contemporâneo numa única sessão. De um olhar aberto ao humanismo em Born Blind de Ângelo Rodrigues, ao olhar afetivo de Bom dia (Uma Espécie de Oração) de Diogo Brito; da busca de uma fatia da nossa contemporaneidade em Prova de Cor de Joana Botelho, às…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/cartaz_festival_digital_1920x1080_img-1024x576.webp",
+  "nimas:barry-lyndon-1975": {
+   "titulo": "Barry Lyndon",
+   "realizador": "Stanley Kubrick",
+   "sinopse": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/barry-lyndon-1.jpg",
    "info": [
-    "130 min",
-    "Tribeca Cinema Sessions"
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "3h04 | M/12 | Cópia Restaurada 4K"
    ],
-   "url": "https://cinemasaojorge.pt/evento/shorts-selection-tribeca-cinema-sessions/"
+   "url": "https://medeiafilmes.com/filmes/barry-lyndon-1975"
   },
-  "saojorge:josephine-tribeca-cinema-sessions": {
-   "titulo": "Josephine",
-   "realizador": "",
-   "sinopse": "Após testemunhar um acontecimento, uma jovem é assombrada pelo trauma do incidente perturbador, abrindo os olhos para a violência que a cerca. Baseado nas vivências pessoais da argumentista, realizadora e produtora Beth de Araújo, Josephine acompanha as repercussões psicológicas após Josephine (Mason Reeves), de oito anos, testemunhar um crime no Golden Gate Park. À medida que ela começa a manifestar o seu…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-12-124654-300x169.webp",
+  "nimas:in-the-mood-for-love-disponivel-para-amar-2000": {
+   "titulo": "In the Mood For Love — Disponível Para Amar",
+   "realizador": "Wong Kar Wai",
+   "sinopse": "Um retrato delicado de uma história de amor pouco convencional. Enquadrado pela sublime paleta de cores e pelos íntimos slow-motions de Wong Kar Wai, o filme viaja através dos olhares enigmáticos de dois indivíduos que, depois de se mudarem para o mesmo prédio com os seus parceiros ausentes, começam a acreditar que os seus respectivos esposos estão a ter um caso. Na sua solidão e aborrecimento, Chow e Su tornam-se…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/in_the_mood_for_love_poster_70x100_version_2020.jpg",
    "info": [
-    "119 min",
-    "Tribeca Cinema Sessions"
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Romance | 1h 38min | M/12 | Cópia Restaurada 4K"
    ],
-   "url": "https://cinemasaojorge.pt/evento/josephine-tribeca-cinema-sessions/"
-  },
-  "saojorge:finnegans-foursome-tribeca-cinema-sessions": {
-   "titulo": "Finnegan’S Foursome",
-   "realizador": "",
-   "sinopse": "Edward Burns realiza e interpreta nesta comédia que acompanha dois irmãos irlandês-americanos num jogo de golfe em honra do pai. Esta comédia acompanha dois irmãos irlandês-americanos e os seus filhos, todos golfistas altamente competitivos, que regressam à sua pátria ancestral para jogar golfe em honra do falecido pai, que lhes ensinou a modalidade. Sessão seguida de conversa com realizador e actor Edward Burns.",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Finnegans-Still-300x200.webp",
-   "info": [
-    "140 min",
-    "Tribeca Cinema Sessions"
-   ],
-   "url": "https://cinemasaojorge.pt/evento/finnegans-foursome-tribeca-cinema-sessions/"
-  },
-  "saojorge:solos-tribeca-cinema-sessions": {
-   "titulo": "Solos",
-   "realizador": "",
-   "sinopse": "Sessão seguida de conversa com o realizador Sebastião Salgado e os atores Ricardo Pereira e Afonso Laginha. Rodrigo, um prostituto solitário, vê a sua vida virada do avesso quando é obrigado a acolher o filho que mal conhece e o pai que o rejeitou. Três gerações debaixo do mesmo tecto, numa última tentativa de reconstruir a família desfeita.",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/solos-300x167.webp",
-   "info": [
-    "112 min",
-    "Tribeca Cinema Sessions"
-   ],
-   "url": "https://cinemasaojorge.pt/evento/solos-tribeca-cinema-sessions/"
+   "url": "https://medeiafilmes.com/filmes/in-the-mood-for-love-disponivel-para-amar-2000"
   },
   "saojorge:viagens-entre-estrelas-e-ondas-tribeca-cinema-sessions": {
    "titulo": "Viagens - Entre Estrelas E Ondas",
    "realizador": "",
    "sinopse": "Entre a tradição portuguesa e a ficção científica, VIAGENS – ENTRE ESTRELAS E ONDAS é a longa-metragem de animação de Cláudio Jordão, onde pontificam as vozes de Ivo Canelas e Dalila Carmo, criando um território de “sci-fado”: naves, galáxias, buracos negros e viagens no tempo atravessados por fatalismo, solidão e saudade – não apenas daquilo que ficou para trás, mas também daquilo que ainda não aconteceu.",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Viagens-Still-300x169.webp",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Viagens-Still-1024x576.webp",
    "info": [
     "86 min",
     "Tribeca Cinema Sessions"
@@ -1814,7 +1852,7 @@
    "titulo": "The Incomer",
    "realizador": "",
    "sinopse": "Passado numa ilha remota da Escócia, dois irmãos sobrevivem caçando aves marinhas, recontando as histórias dos seus antepassados e defendendo a ilha dos temidos ‘Incomers’. O seu mundo é virado do avesso com a chegada de um desajeitado funcionário municipal que veio arrancá-los da sua terra natal. Nota do Realizador Há dez anos, comecei a escrever esta história com o objetivo de fazer um filme que fosse específico…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-12-130444-300x200.webp",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-12-130444-1024x682.webp",
    "info": [
     "102 min",
     "Tribeca Cinema Sessions"
@@ -1843,21 +1881,56 @@
    ],
    "url": "https://cinemasaojorge.pt/evento/o-dia-mais-feliz-da-minha-vida-tribeca-cinema-sessions/"
   },
-  "batalha:aloise-1784127426665": {
-   "titulo": "Aloïse",
-   "realizador": "Liliane de Kermadec",
-   "sinopse": "Aloïse Corbaz, uma das figuras mais reconhecidas da art brut, vê a sua vida mudar quando é diagnosticada com esquizofrenia e internada numa instituição psiquiátrica, onde permanecerá durante mais de quatro décadas. Liliane de Kermadec aborda os anos de confinamento da artista suíça e a forma como a escrita e a pintura se tornaram linguagens para expressar o seu imaginário. Com Isabelle Huppert num dos seus…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/aloise-batalha-tesouros-do-arquivo.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/aloise-1784127426665/"
+  "saojorge:desnorte-tribeca-cinema-sessions": {
+   "titulo": "Desnorte",
+   "realizador": "",
+   "sinopse": "Apresentação especial da série Desnorte, uma série OPTO/SIC Duração total: 45′ episódio + 30’ de Apresentação e Q&A com Sara Norte Sinopse do primeiro episódio: No primeiro episódio da nova série OPTO/SIC, Beatriz é detida em Algeciras com droga no estômago. Em paralelo, acompanhamos a sua vida em liberdade: a infância como atriz, a separação dos pais e a descoberta do vício da mãe, ao qual sucumbe e que acaba por…",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Desnorte-Still-300x200.webp",
+   "info": [
+    "90 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/desnorte-tribeca-cinema-sessions/"
   },
-  "batalha:one-flew-over-the-cuckooand39s-nest-1784120838632": {
-   "titulo": "One Flew Over the Cuckoo's Nest",
-   "realizador": "Miloš Forman",
-   "sinopse": "Em 1963, um pequeno criminoso finge sofrer de insanidade para cumprir pena numa instituição psiquiátrica no estado de Oregon, nos EUA, em vez de ir para a prisão. Aí, desafia a autoridade opressiva da enfermeira-chefe e incentiva os restantes pacientes a recuperarem a autonomia e a dignidade. Protagonizado por Jack Nicholson, One Flew Over the Cuckoo’s Nest funde comédia e drama psicológico para retratar o…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/one-flew-over-the-cuckoos-nest-milos-forman-batalha.jpg?fit=fill&w=800",
+  "saojorge:vindima-tribeca-cinema-sessions": {
+   "titulo": "Vindima",
+   "realizador": "",
+   "sinopse": "Anos 50. Douro, património mundial da humanidade. Um grupo de trabalhadores sazonais da vindima luta pela sobrevivência sob o jugo de um patrão brutal. Numa terra onde impera o silêncio e a opressão, desejos proibidos irão destruir a ordem coletiva e empurrar patrões e trabalhadores para a tragédia e a inevitável mudança. Sessão com apresentação do Realizador Luís Galvão Teles",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Captura-de-ecra-2026-11-12-131323-300x170.webp",
+   "info": [
+    "178 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/vindima-tribeca-cinema-sessions/"
+  },
+  "saojorge:the-last-day-tribeca-cinema-sessions": {
+   "titulo": "The Last Day",
+   "realizador": "",
+   "sinopse": "Uma reinterpretação contemporânea de Mrs. Dalloway, de Virginia Woolf, THE LAST DAY segue um dia na vida de duas mulheres em busca de si mesmas: Julia, uma escritora a preparar-se para acolher uma elaborada festa do Fourth of July (Dia da Independência) e Taylor, uma jovem mãe de três filhos a lutar para se manter firme.",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/The-Last-Day-Still-300x169.webp",
+   "info": [
+    "99 min",
+    "Tribeca Cinema Sessions"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/the-last-day-tribeca-cinema-sessions/"
+  },
+  "saojorge:o-natal-dos-festivais": {
+   "titulo": "O Natal dos Festivais",
+   "realizador": "",
+   "sinopse": "No dia 20 de dezembro, o Cinema São Jorge recebe O Natal dos Festivais, uma iniciativa conjunta da TELA – Associação Portuguesa de Festivais de Cinema e do Cinema São Jorge, que reúne seis festivais com identidades e propostas de programação muito distintas. Doclisboa, IndieLisboa, MONSTRA, MOTELX, Olhares do Mediterrâneo, e PLAY juntam-se para construir uma programação dedicada às crianças e às famílias, cruzando…",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Natal_tomi_World-300x191.webp",
    "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/one-flew-over-the-cuckooand39s-nest-1784120838632/"
+   "url": "https://cinemasaojorge.pt/evento/o-natal-dos-festivais/"
+  },
+  "saojorge:muu-mee-e-piu-0-3-anos": {
+   "titulo": "Muu, Méé e Piu! +0-3 anos",
+   "realizador": "",
+   "sinopse": "Programado por: PLAY + IndieLisboa/IndieJúnior Uma sessão com direito a uma viagem pelo mundo dos animais, onde não faltam aventuras, brincadeiras e descobertas! Entre uma pequena coruja à procura da mãe, ursinhos traquinas, girafas acrobáticas e animais com talentos muito especiais, estas sete curtas-metragens falam-nos de amizade, família, diferença e descoberta. Uma sessão especialmente pensada para bebés, onde…",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Imagem-PROGRAMA-0-3-anos-300x169.webp",
+   "info": [
+    "30 min"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/muu-mee-e-piu-0-3-anos/"
   },
   "batalha:coracao-coracao-tres-menos-eu": {
    "titulo": "Coração, Coração + Três Menos Eu",
@@ -1947,15 +2020,31 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/noite-escura-versao-do-realizador-1784045632970/"
   },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+  "batalha:o-meu-vizinho-totoro-1784282153184": {
+   "titulo": "O Meu Vizinho Totoro",
+   "realizador": "Hayao Miyazaki",
+   "sinopse": "Duas irmãs, Satsuki e Mei, mudam-se com o pai para o interior do Japão para ficarem mais perto da mãe, internada num hospital. Numa floresta próxima, descobrem um universo encantado habitado por criaturas fantásticas. É aí que conhecem Totoro, a maior delas, e iniciam uma amizade que transforma o seu dia a dia. Embora anterior à filmografia de Satoshi Kon, O Meu Vizinho Totoro evoca o mesmo momento de efervescência…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/totoro-miyazaki-batalha-cinema.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/o-meu-vizinho-totoro-1784282153184/"
+  },
+  "batalha:magnolia-1772024353014": {
+   "titulo": "Magnolia",
+   "realizador": "Paul Thomas Anderson",
+   "sinopse": "Profunda reflexão sobre as coincidências da vida, Magnolia segue os caminhos de uma série de personagens em San Fernando Valley, na Califórnia. Ao longo de 24 horas, entrelaçam-se as histórias de um produtor televisivo que procura reconciliar-se com o filho, um apresentador confrontado com a erosão dos laços familiares e um polícia solitário. Protagonizado por Tom Cruise, Julianne Moore, Philip Seymour Hoffman e…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/magnolia-paul-thomas-anderson-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/magnolia-1772024353014/"
+  },
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
    "info": [
-    "155 min"
+    "82 min"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
   "trindade:minotauro": {
    "titulo": "Minotauro",
@@ -1968,15 +2057,15 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
    "info": [
-    "82 min"
+    "155 min"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
   "trindade:club-kid": {
    "titulo": "Club Kid",
@@ -2193,6 +2282,26 @@
     "196 min"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/de-repente"
+  },
+  "trindade:rose": {
+   "titulo": "Rose",
+   "realizador": "Markus Schleinzer",
+   "sinopse": "No início do século XVII, um soldado chega a uma remota aldeia protestante na Alemanha, alegando ser o herdeiro de uma casa de campo abandonada. Embora demonstre ser um homem de bem, as suspeitas dos moradores aumentam, até que o obrigam a um confronto decisivo.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/rose1-11d29.jpg",
+   "info": [
+    "94 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/rose"
+  },
+  "trindade:the-man-i-love": {
+   "titulo": "The Man I Love",
+   "realizador": "Ira Sachs",
+   "sinopse": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/THE-MAN-I-LOVE-PHOTO-3-c-Jac-Martinez-TMIL-Inc.-2000-2000-1125-1125-crop-fill-c8658.jpg",
+   "info": [
+    "95 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/the-man-i-love"
   },
   "nos:04e23cbd-07c4-4252-a3b0-1c64b4eb13ca": {
    "titulo": "A Bola Negra",
