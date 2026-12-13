@@ -1,40 +1,41 @@
 {
- "gerado": "2026-12-13T14:23+00:00",
+ "gerado": "2026-12-13T15:10+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
+   "atualizado": "2026-12-13T15:10+00:00",
    "sessoes": 11
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
+   "atualizado": "2026-12-13T15:10+00:00",
    "sessoes": 16
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
+   "atualizado": "2026-12-13T15:10+00:00",
    "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
+   "atualizado": "2026-12-13T15:10+00:00",
    "sessoes": 10
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
+   "atualizado": "2026-12-13T15:10+00:00",
    "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-13T14:23+00:00",
-   "sessoes": 50
+   "atualizado": "2026-12-13T15:10+00:00",
+   "sessoes": 49
   },
   "nos": {
-   "ok": true,
+   "ok": false,
    "atualizado": "2026-12-13T14:23+00:00",
-   "sessoes": 0
+   "sessoes": 0,
+   "erro": "slice(None, 3, None)"
   }
  },
  "sessoes": [
@@ -853,13 +854,6 @@
   {
    "cinema": "tri",
    "data": "2026-12-13",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-13",
    "hora": "16:00",
    "filme": "trindade:minotauro",
    "extra": ""
@@ -903,14 +897,14 @@
    "cinema": "tri",
    "data": "2026-12-14",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-14",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
@@ -1015,14 +1009,14 @@
    "cinema": "tri",
    "data": "2026-12-16",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-16",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
@@ -2036,16 +2030,6 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/magnolia-1772024353014/"
   },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
-   "info": [
-    "82 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
-  },
   "trindade:minotauro": {
    "titulo": "Minotauro",
    "realizador": "Andrei Zvyagintsev",
@@ -2056,6 +2040,16 @@
     "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+  },
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+   "info": [
+    "82 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
   "trindade:a-bola-negra": {
    "titulo": "A Bola Negra",
