@@ -63,7 +63,8 @@ img.po{padding:0}
 .note{font-size:13px;color:var(--mute);margin-top:22px}
 dialog{border:0;padding:0;background:transparent;max-width:min(440px,92vw)}
 dialog::backdrop{background:rgba(20,4,8,.7)}
-.big{background:#f4b6c2;color:#2a1215;border-radius:10px;padding:26px 24px 22px 34px;position:relative}
+[hidden]{display:none!important}
+.big{background:#f6eedb;color:#2a1215;border-radius:10px;padding:26px 24px 22px 34px;position:relative}
 .big::before{content:"";position:absolute;left:16px;top:14px;bottom:14px;border-left:2px dashed rgba(42,18,21,.35)}
 .big .no{font:700 13px "Courier Prime",monospace}
 .big h3{font:400 30px/1.05 "Abril Fatface",serif;margin:6px 0}
@@ -558,7 +559,7 @@ strip();
 }
 
 /* ---------- versão nova? ---------- */
-const VERSAO="16";
+const VERSAO="17";
 async function haNova(){try{const t=await (await fetch("./?nv="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const VERSAO="(\d+)"/);
  if(m&&m[1]!==VERSAO&&sessionStorage.recarregou!==m[1]){sessionStorage.recarregou=m[1];location.reload()}}catch(e){}}
 haNova();document.addEventListener("visibilitychange",()=>{if(!document.hidden)haNova()});
