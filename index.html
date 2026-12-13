@@ -290,7 +290,7 @@ async function enviar(){if(!NV||!codigo||!fila.length||aSync)return;aSync=true;c
  catch(e){estadoNuvem(e.message==="codigo"?"Código errado.":"Sem rede. Guardo quando voltar.")}
  aSync=false}
 async function receber(){if(!NV||!codigo)return;
- try{const linhas=await rpc("ler",{codigo});
+ try{await rpc("gravar",{codigo,linhas:[]});const linhas=await rpc("ler",{codigo});
   const mapa=(arr)=>Object.fromEntries(arr.map(x=>[x.id,x]));
   let es=mapa(escolhas),di=mapa(diario);const pendentes=new Set(fila.map(x=>x.id));
   for(const l of linhas){if(pendentes.has(l.id))continue;
