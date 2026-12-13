@@ -432,7 +432,10 @@ def nos(c):
         img = (f.get("portraitimages") or {}).get("path") or ""
         info = [x for x in ["IMAX", f"{f['duration']} min" if f.get("duration") else "",
                             (f.get("classification") or "").replace("M", "M/", 1)] if x]
-        sin = curto(BeautifulSoup(f.get("synopsis") or "", "html.parser").get_text(" ")) or c.sinopse_em_cache(chave)
+        sx = f.get("synopsis") or ""
+        if isinstance(sx, dict):
+            sx = sx.get("plaintext") or sx.get("html") or ""
+        sin = curto(BeautifulSoup(str(sx), "html.parser").get_text(" ")) or c.sinopse_em_cache(chave)
         if not sin:
             try:
                 b = sopa(url).select_one(".movie-detail__content__synopsis")
