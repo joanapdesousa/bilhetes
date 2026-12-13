@@ -50,5 +50,8 @@ begin
   return n;
 end $$;
 
+grant usage on schema public to anon;
+revoke execute on function public.ler(text) from public;
+revoke execute on function public.gravar(text, jsonb) from public;
 grant execute on function public.ler(text) to anon;
 grant execute on function public.gravar(text, jsonb) to anon;
