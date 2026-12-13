@@ -1,39 +1,39 @@
 {
- "gerado": "2026-12-13T14:22+00:00",
+ "gerado": "2026-12-13T14:23+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-13T14:21+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 11
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-13T14:21+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 16
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-13T14:21+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-13T14:22+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 10
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-13T14:22+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-13T14:22+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 50
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-13T14:22+00:00",
+   "atualizado": "2026-12-13T14:23+00:00",
    "sessoes": 0
   }
  },
@@ -1366,7 +1366,7 @@
    "url": "https://nitratofilmes.com/filmes/club-kid/"
   },
   "ideal:mem%c3%b3ria-de-rapariga": {
-   "titulo": "Memória De Rapariga",
+   "titulo": "Memória de Rapariga",
    "realizador": "Judith Godrèche",
    "sinopse": "Annie Ernaux é convidada para a apresentação do seu último livro na cidade onde cresceu, Rouen. Esse convite leva-a a mergulhar no Verão de 1958, o ano em que",
    "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-5-3.jpg",
