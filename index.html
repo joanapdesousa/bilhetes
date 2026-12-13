@@ -457,7 +457,10 @@ function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||""
   <p class="cin">${esc(c.nm)}${c.no?" · bilhete "+esc(c.no):""}</p>
   <div class="acts"><button class="mini-btn red" data-vi="${esc(x.id)}">Já vi ★</button><button class="mini-btn ghost" data-rm="${esc(x.id)}">Tirar</button></div></div></article>`}).join("")}
 $("pvlist").addEventListener("click",e=>{const v=e.target.closest("[data-vi]"),r=e.target.closest("[data-rm]");
- if(r){const x=escolhas.find(y=>y.id===r.dataset.rm);escolhas=escolhas.filter(y=>y.id!==r.dataset.rm);gravar("escolhas",escolhas);badge();porVer();if(x)mexeu("escolha",x,true)}
+ if(r){const x=escolhas.find(y=>y.id===r.dataset.rm);escolhas=escolhas.filter(y=>y.id!==r.dataset.rm);gravar("escolhas",escolhas);
+  // tirar uma sessão marcada devolve o bilhete (tira o carimbo), se não houver outra sessão desse cinema
+  if(x){mexeu("escolha",x,true);if(used[x.cinema]&&!escolhas.some(y=>y.cinema===x.cinema)){delete used[x.cinema];save();mexeu("usado",x.cinema,true);strip()}}
+  badge();porVer()}
  if(v){const x=escolhas.find(y=>y.id===v.dataset.vi);if(x)precisoQuem(()=>abrirAval({novo:true,de:x}))}});
 
 /* ---------- Diário (duas opiniões) ---------- */
@@ -555,7 +558,7 @@ strip();
 }
 
 /* ---------- versão nova? ---------- */
-const VERSAO="15";
+const VERSAO="16";
 async function haNova(){try{const t=await (await fetch("./?nv="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const VERSAO="(\d+)"/);
  if(m&&m[1]!==VERSAO&&sessionStorage.recarregou!==m[1]){sessionStorage.recarregou=m[1];location.reload()}}catch(e){}}
 haNova();document.addEventListener("visibilitychange",()=>{if(!document.hidden)haNova()});
