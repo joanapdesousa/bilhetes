@@ -51,6 +51,16 @@ def curto(t, n=420):
     return t if len(t) <= n else t[: t.rfind(" ", 0, n - 1)] + "…"
 
 
+PEQUENAS = {"de", "da", "do", "das", "dos", "e", "a", "o", "as", "os", "em", "no", "na", "um", "uma", "com", "por", "para"}
+
+
+def titulo_bonito(t):
+    if not t.isupper():
+        return t
+    p = t.title().split(" ")
+    return " ".join(w.lower() if i and w.lower() in PEQUENAS else w for i, w in enumerate(p))
+
+
 def ano_para(dia, mes):
     """Datas sem ano: escolhe o ano que fica mais perto de hoje."""
     d = dt.date(HOJE.year, mes, dia)
@@ -194,8 +204,7 @@ def ideal(c):
         partes = re.findall(r"(segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo)\s+([\d:\s]+)(\*[^|]*)?", horarios, re.I)
         if not partes:
             continue
-        titulo = limpo(nome.get_text())
-        titulo = titulo.title() if titulo.isupper() else titulo
+        titulo = titulo_bonito(limpo(nome.get_text()))
         real = caixa.select_one(".nome_realizador_em_cartaz")
         img = caixa.select_one("img")
         info = next((a["href"] for a in caixa.select("a[href]") if "INFO" in a.get_text()), base)
@@ -213,6 +222,8 @@ def ideal(c):
                 try:
                     m = sopa(info).select_one('meta[property="og:description"]')
                     sin = curto(m["content"]) if m else ""
+                    if sin.lower().startswith("distribuidora"):
+                        sin = ""
                 except Exception:
                     sin = ""
             c.filmes[chave]["sinopse"] = sin
