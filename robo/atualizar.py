@@ -178,7 +178,49 @@ def cinemateca(c):
 
 
 # ---------- Cinema Ideal (o site deles falha; usamos o filmSPOT) ----------
+DIAS_SEMANA = {"segunda": 0, "terça": 1, "terca": 1, "quarta": 2, "quinta": 3,
+               "sexta": 4, "sábado": 5, "sabado": 5, "domingo": 6}
+
+
 def ideal(c):
+    """Programação da sala, publicada pelo próprio Ideal em cinemaidealemcasa.pt."""
+    base = "https://www.cinemaidealemcasa.pt/no-cinema/"
+    s = sopa(base)
+    for caixa in s.select("[data-movie-title]"):
+        nome = caixa.select_one(".nome_filme_em_cartaz")
+        if not nome:
+            continue
+        horarios = " | ".join(limpo(b.get_text()) for b in caixa.select(".info_link"))
+        partes = re.findall(r"(segunda|ter[çc]a|quarta|quinta|sexta|s[áa]bado|domingo)\s+([\d:\s]+)(\*[^|]*)?", horarios, re.I)
+        if not partes:
+            continue
+        titulo = limpo(nome.get_text())
+        titulo = titulo.title() if titulo.isupper() else titulo
+        real = caixa.select_one(".nome_realizador_em_cartaz")
+        img = caixa.select_one("img")
+        info = next((a["href"] for a in caixa.select("a[href]") if "INFO" in a.get_text()), base)
+        chave = "ideal:" + caixa["data-movie-title"]
+        c.filme(chave, titulo=titulo, realizador=limpo(real.get_text()) if real else "",
+                cartaz=(img.get("src") if img else ""), url=info)
+        for dia_nome, horas, nota in partes:
+            alvo = DIAS_SEMANA[dia_nome.lower()]
+            d = HOJE + dt.timedelta(days=(alvo - HOJE.weekday()) % 7)
+            for hora in re.findall(r"\d{1,2}:\d{2}", horas):
+                c.sessao("ide", d, hora.zfill(5), chave, limpo((nota or "").strip("* ")).capitalize())
+        if not c.filmes[chave]["sinopse"]:
+            sin = c.sinopse_em_cache(chave)
+            if not sin and info != base:
+                try:
+                    m = sopa(info).select_one('meta[property="og:description"]')
+                    sin = curto(m["content"]) if m else ""
+                except Exception:
+                    sin = ""
+            c.filmes[chave]["sinopse"] = sin
+    if not c.sessoes:
+        ideal_filmspot(c)
+
+
+def ideal_filmspot(c):
     base = "https://filmspot.pt/cinema/cinema-ideal-91/"
     s = sopa(base)
     for h3 in s.select("h3.cinemaFilme"):
