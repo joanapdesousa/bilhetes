@@ -22,6 +22,16 @@ jobs:
           python-version: "3.12"
       - run: pip install -r robo/requirements.txt
       - run: python robo/atualizar.py
+      - name: Manter a base de dados acordada
+        continue-on-error: true
+        run: |
+          URL=$(grep -oP 'supabaseUrl:\s*"\K[^"]+' config.js || true)
+          KEY=$(grep -oP 'supabaseKey:\s*"\K[^"]+' config.js || true)
+          if [ -n "$URL" ] && [ -n "$KEY" ]; then
+            curl -s -o /dev/null -w "supabase: %{http_code}\n" -X POST "$URL/rest/v1/rpc/ler" \
+              -H "apikey: $KEY" -H "Authorization: Bearer $KEY" -H "Content-Type: application/json" \
+              -d '{"codigo":"-"}'
+          fi
       - name: Guardar a nova programação
         run: |
           git config user.name "robo-dos-bilhetes"

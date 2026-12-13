@@ -151,6 +151,11 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .big textarea{min-height:96px;resize:vertical}
 .big .err{color:var(--accent);font:700 13px "Libre Franklin",sans-serif;min-height:18px;margin-top:6px}
 .addbar{margin-bottom:14px}
+.nuvem{margin-top:28px;background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:16px}
+.nuvem h3{margin:0 0 4px;font:700 17px "Libre Franklin",sans-serif}.nuvem p{margin:0 0 10px;color:var(--mute);font-size:15px}
+.nvrow{display:flex;gap:8px}.nvrow input{flex:1;font:16px "Libre Franklin",sans-serif;min-height:44px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
+.nvst{font:700 13px "Courier Prime",monospace!important;margin:8px 0 0!important}
+.sync{position:fixed;top:calc(env(safe-area-inset-top) + 8px);right:10px;z-index:25;font:700 11px "Courier Prime",monospace;background:rgba(0,0,0,.35);color:#fff;border-radius:999px;padding:3px 9px;display:none}
 @media(max-width:600px){.tools{gap:8px}.tools select{flex:1}}
 </style>
 </head>
@@ -183,6 +188,12 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
     <div class="chips" id="fil"></div></div>
   <p class="sum" id="dsum"></p>
   <div class="list" id="dlist"></div>
+  <section class="nuvem" id="nuvem" hidden>
+    <h3>Guardar e partilhar</h3>
+    <p id="nvtxt">Escreve o vosso código secreto para guardar as escolhas e o diário na nuvem e vê-los nos dois telemóveis.</p>
+    <form id="nvform" class="nvrow"><input id="nvcod" type="password" autocomplete="off" placeholder="Código secreto" aria-label="Código secreto"><button class="mini-btn" type="submit">Ligar</button></form>
+    <p class="nvst" id="nvst"></p>
+  </section>
 </div></main>
 </div>
 <nav class="tabbar" aria-label="Páginas">
@@ -265,8 +276,42 @@ $("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)r
  pend={id:uid(),cinema:c.id,filme:s.filme,titulo:f.titulo||"",cartaz:f.cartaz||"",url:f.url||c.url,data:s.nos?"":s.data,hora:s.nos?"":s.hora,nos:!!s.nos};
  try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}});
 $("cancel").addEventListener("click",()=>$("dlg").close());
-$("send").addEventListener("click",()=>{used[last]=1;save();if(pend){escolhas.push(pend);gravar("escolhas",escolhas);badge()}$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
-$("undo").addEventListener("click",()=>{delete used[last];save();if(pend){escolhas=escolhas.filter(x=>x.id!==pend.id);gravar("escolhas",escolhas);badge()}strip();$("toast").style.display="none"});
+$("send").addEventListener("click",()=>{used[last]=1;save();if(pend){pend.t=Date.now();escolhas.push(pend);gravar("escolhas",escolhas);badge();mexeu("escolha",pend)}mexeu("usado",last);$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
+$("undo").addEventListener("click",()=>{delete used[last];save();if(pend){escolhas=escolhas.filter(x=>x.id!==pend.id);gravar("escolhas",escolhas);badge();mexeu("escolha",pend,true)}mexeu("usado",last,true);strip();$("toast").style.display="none"});
+/* ---------- nuvem (Supabase) ---------- */
+const NV=CFG.supabaseUrl&&CFG.supabaseKey?{url:CFG.supabaseUrl.replace(/\/$/,""),key:CFG.supabaseKey}:null;
+let codigo=ler("codigo",""),fila=ler("fila",[]),aSync=false;
+const rpc=(fn,body)=>fetch(`${NV.url}/rest/v1/rpc/${fn}`,{method:"POST",headers:{apikey:NV.key,Authorization:"Bearer "+NV.key,"Content-Type":"application/json"},body:JSON.stringify(body)}).then(async r=>{if(!r.ok)throw new Error((await r.text()).includes("codigo errado")?"codigo":"rede");return r.json()});
+function estadoNuvem(t){const e=$("nvst");if(e)e.textContent=t}
+function mexeu(tipo,item,apagado=false){if(!NV)return;const id=tipo==="usado"?"usado:"+item:item.id;
+ fila=fila.filter(x=>x.id!==id);fila.push({id,tipo,dados:tipo==="usado"?{}:item,apagado,t:Date.now()});gravar("fila",fila);enviar()}
+async function enviar(){if(!NV||!codigo||!fila.length||aSync)return;aSync=true;const lote=[...fila];
+ try{await rpc("gravar",{codigo,linhas:lote});fila=fila.filter(x=>!lote.includes(x));gravar("fila",fila);estadoNuvem("Guardado às "+new Date().toLocaleTimeString("pt-PT",{hour:"2-digit",minute:"2-digit"}))}
+ catch(e){estadoNuvem(e.message==="codigo"?"Código errado.":"Sem rede. Guardo quando voltar.")}
+ aSync=false}
+async function receber(){if(!NV||!codigo)return;
+ try{const linhas=await rpc("ler",{codigo});
+  const mapa=(arr)=>Object.fromEntries(arr.map(x=>[x.id,x]));
+  let es=mapa(escolhas),di=mapa(diario);const pendentes=new Set(fila.map(x=>x.id));
+  for(const l of linhas){if(pendentes.has(l.id))continue;
+   if(l.tipo==="usado"){const c=l.id.slice(6);if(l.apagado)delete used[c];else used[c]=1;continue}
+   const alvo=l.tipo==="escolha"?es:di;const loc=alvo[l.id];
+   if(l.apagado){delete alvo[l.id];continue}
+   if(!loc||(loc.t||0)<=l.t)alvo[l.id]={...l.dados,t:l.t}}
+  const noServidor=new Set(linhas.map(l=>l.id));
+  for(const x of escolhas)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("escolha",x);
+  for(const x of diario)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("diario",x);
+  for(const c of Object.keys(used))if(!noServidor.has("usado:"+c)&&!pendentes.has("usado:"+c))mexeu("usado",c);
+  escolhas=Object.values(es);diario=Object.values(di);gravar("escolhas",escolhas);gravar("diario",diario);save();
+  badge();strip();const pg=PGS[location.hash.slice(1)]||"cartaz";if(pg==="porver")porVer();if(pg==="diario")verDiario();
+  estadoNuvem("Ligado · tudo guardado na nuvem.");await enviar()}
+ catch(e){estadoNuvem(e.message==="codigo"?"Código errado. Confirma com a "+(CFG.nome||"Joana")+".":"Sem rede. Tento outra vez mais tarde.")}}
+if(NV){$("nuvem").hidden=false;
+ if(codigo){$("nvtxt").textContent="As escolhas e o diário estão guardados na nuvem e aparecem nos dois telemóveis.";$("nvcod").placeholder="Código ligado (escreve outro para trocar)"}
+ $("nvform").addEventListener("submit",e=>{e.preventDefault();const v=$("nvcod").value.trim();if(!v)return;codigo=v;gravar("codigo",codigo);$("nvcod").value="";estadoNuvem("A ligar…");receber()});
+ addEventListener("online",()=>{enviar()});
+ document.addEventListener("visibilitychange",()=>{if(!document.hidden)receber()});}
+
 /* ---------- páginas ---------- */
 const PGS={cartaz:"cartaz","por-ver":"porver",diario:"diario"};
 function irPara(pg,push=true){if(!["cartaz","porver","diario"].includes(pg))pg="cartaz";
@@ -289,7 +334,7 @@ function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||""
   <p class="cin">${esc(c.nm)}${c.no?" · bilhete "+esc(c.no):""}</p>
   <div class="acts"><button class="mini-btn red" data-vi="${esc(x.id)}">Já vi ★</button><button class="mini-btn ghost" data-rm="${esc(x.id)}">Tirar</button></div></div></article>`}).join("")}
 $("pvlist").addEventListener("click",e=>{const v=e.target.closest("[data-vi]"),r=e.target.closest("[data-rm]");
- if(r){escolhas=escolhas.filter(x=>x.id!==r.dataset.rm);gravar("escolhas",escolhas);badge();porVer()}
+ if(r){const x=escolhas.find(y=>y.id===r.dataset.rm);escolhas=escolhas.filter(y=>y.id!==r.dataset.rm);gravar("escolhas",escolhas);badge();porVer();if(x)mexeu("escolha",x,true)}
  if(v){const x=escolhas.find(y=>y.id===v.dataset.vi);if(x)abrirAval({novo:true,de:x})}});
 
 /* ---------- Diário ---------- */
@@ -325,18 +370,19 @@ function abrirAval(o){aval=o;const x=o.edita||o.de||{};nota=o.edita?x.estrelas:0
  try{$("rdlg").showModal()}catch(err){$("rdlg").setAttribute("open","")}}
 $("rate").addEventListener("click",e=>{const b=e.target.closest("button");if(b){nota=+b.dataset.n;pintar();$("rerr").textContent=""}});
 $("rcancel").addEventListener("click",()=>$("rdlg").close());
-$("rdel").addEventListener("click",()=>{if(aval&&aval.edita){diario=diario.filter(x=>x.id!==aval.edita.id);gravar("diario",diario)}$("rdlg").close();verDiario()});
+$("rdel").addEventListener("click",()=>{if(aval&&aval.edita){diario=diario.filter(x=>x.id!==aval.edita.id);gravar("diario",diario);mexeu("diario",aval.edita,true)}$("rdlg").close();verDiario()});
 $("rform").addEventListener("submit",e=>{e.preventDefault();
  const titulo=(aval.edita||aval.de||{}).titulo||$("rtitle").value.trim();
  if(!titulo){$("rerr").textContent="Escreve o nome do filme.";return}
  if(!nota){$("rerr").textContent="Escolhe de 1 a 5 estrelas.";return}
  const dados={estrelas:nota,comentario:$("rcom").value.trim(),visto:$("rdate").value||hoje};
- if(aval.edita)Object.assign(aval.edita,dados);
- else{const d=aval.de||{};diario.push({id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados});
-  if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge()}}
+ dados.t=Date.now();
+ if(aval.edita){Object.assign(aval.edita,dados);mexeu("diario",aval.edita)}
+ else{const d=aval.de||{};const novo={id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados};diario.push(novo);mexeu("diario",novo);
+  if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge();mexeu("escolha",aval.de,true)}}
  gravar("diario",diario);$("rdlg").close();
  if(aval.de){irPara("diario")}else verDiario()});
-badge();irPara(PGS[location.hash.slice(1)]||"cartaz",false);
+badge();irPara(PGS[location.hash.slice(1)]||"cartaz",false);receber();
 
 fetch("data/sessoes.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$("cname").textContent="Ups";$("list").innerHTML='<div class="empty">Não consegui carregar a programação. Tenta outra vez daqui a pouco.</div>';strip()});
 strip();
