@@ -3,6 +3,6 @@ window.CONFIG = {
   whatsapp: "351962983391",
   nome: "Joana",
   // Base de dados (Supabase). A "anon key" é pública de propósito: sem o código secreto não dá para ler nem gravar nada.
-  supabaseUrl: "",
-  supabaseKey: ""
+  supabaseUrl: "https://gbqgkjhwztrxclawnvil.supabase.co",
+  supabaseKey: "sb_publishable_UiFiOkn_TZVq7CjHuINvFA_kvfBbF8E"
 };
