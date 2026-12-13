@@ -430,8 +430,9 @@ def nos(c):
         chave = "nos:" + agg
         url = urljoin(base, f.get("detailurl") or "/filmes")
         img = (f.get("portraitimages") or {}).get("path") or ""
+        cls = (f.get("classification") or "").upper()
         info = [x for x in ["IMAX", f"{f['duration']} min" if f.get("duration") else "",
-                            (f.get("classification") or "").replace("M", "M/", 1)] if x]
+                            cls.replace("M", "M/", 1) if cls.startswith("M") else ""] if x]
         sx = f.get("synopsis") or ""
         if isinstance(sx, dict):
             sx = sx.get("plaintext") or sx.get("html") or ""
