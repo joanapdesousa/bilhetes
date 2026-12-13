@@ -71,7 +71,7 @@ dialog::backdrop{background:rgba(20,4,8,.7)}
 .big .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .big .btn{font:700 15px "Libre Franklin",sans-serif;border-radius:6px;padding:11px 16px;min-height:44px;cursor:pointer;border:2px solid #2a1215;background:#2a1215;color:#fff;text-decoration:none;display:inline-flex;align-items:center}
 .big .ghost{background:transparent;color:#2a1215}
-.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px;display:none;gap:14px;align-items:center;max-width:92vw}
+.toast{position:fixed;z-index:30;left:50%;bottom:calc(80px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:12px 16px;border-radius:8px;display:none;gap:14px;align-items:center;max-width:92vw}
 .toast button{background:none;border:0;color:inherit;text-decoration:underline;font:inherit;cursor:pointer;min-height:44px}
 @media(prefers-reduced-motion:reduce){.tk{transition:none}}
 /* --- ar de app no telemóvel --- */
@@ -106,13 +106,56 @@ main.band{padding-bottom:calc(clamp(22px,4vw,48px) + env(safe-area-inset-bottom)
  dialog[open]{animation:sobe .25s ease-out}
  .big{border-radius:18px 18px 0 0;padding-bottom:calc(22px + env(safe-area-inset-bottom))}
  .big .row{flex-direction:column}.big .btn{justify-content:center;min-height:50px}
- .toast{bottom:calc(16px + env(safe-area-inset-bottom))}
 }
 @keyframes sobe{from{transform:translateY(40%);opacity:.4}to{transform:none;opacity:1}}
 @media(prefers-reduced-motion:reduce){dialog[open]{animation:none}.pick:active,.tk:active{transform:none}}
+
+/* --- páginas e barra de navegação --- */
+.pg[hidden]{display:none}
+body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+.tabbar button{position:relative;background:none;border:0;color:var(--mute);font:600 12px "Libre Franklin",sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;cursor:pointer}
+.tabbar svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.tabbar button[aria-current=page]{color:var(--accent)}
+.tabbar button[aria-current=page] svg{fill:currentColor;fill-opacity:.15}
+.tabbar button:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.badge{position:absolute;top:5px;left:calc(50% + 6px);min-width:19px;height:19px;border-radius:10px;background:var(--accent);color:#fff;font:700 11px/19px "Libre Franklin",sans-serif;padding:0 5px}
+.badge:empty{display:none}
+.top.mini{padding-bottom:18px}
+.top.mini h1{margin-bottom:2px}
+.pv{display:grid;grid-template-columns:10px 72px minmax(0,1fr);gap:0 14px;align-items:stretch;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pv .bar{background:var(--p)}
+.pv .po{width:72px;margin:12px 0}
+.pv .in{padding:12px 12px 12px 0}
+.pv .when{font:700 17px/1.3 "Courier Prime",monospace;margin:2px 0}
+.pv .cin{color:var(--mute);font-size:14px;margin:0 0 10px}
+.pv .acts{display:flex;flex-wrap:wrap;gap:8px}
+.mini-btn{font:700 14px "Libre Franklin",sans-serif;border-radius:8px;padding:9px 14px;min-height:44px;cursor:pointer;border:2px solid var(--ink);background:var(--ink);color:var(--bg)}
+.mini-btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+.mini-btn.red{background:var(--accent);border-color:var(--accent);color:#fff}
+.past{display:inline-block;font:700 12px "Courier Prime",monospace;color:var(--accent);margin-bottom:4px}
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.tools select{font:600 15px "Libre Franklin",sans-serif;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 10px}
+.chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;font:600 14px "Libre Franklin",sans-serif;min-height:40px;padding:0 13px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;white-space:nowrap}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.stars{color:#e0a100;font-size:20px;letter-spacing:2px;white-space:nowrap}
+.stars .off{color:var(--line)}
+.com{margin:6px 0 8px;font-style:italic;max-width:68ch;white-space:pre-wrap}
+.sum{color:var(--mute);font-size:14px;margin:0 0 14px}
+.rate{display:flex;gap:4px;margin:10px 0 4px}
+.rate button{font-size:36px;line-height:1;background:none;border:0;color:rgba(42,18,21,.25);cursor:pointer;min-width:44px;min-height:48px;padding:0}
+.rate button.on{color:#b37d00}
+.big label{display:block;font:700 13px "Courier Prime",monospace;margin:12px 0 4px}
+.big textarea,.big input{width:100%;font:16px "Libre Franklin",sans-serif;border:2px solid rgba(42,18,21,.3);border-radius:8px;padding:10px;background:rgba(255,255,255,.6);color:#2a1215}
+.big textarea{min-height:96px;resize:vertical}
+.big .err{color:var(--accent);font:700 13px "Libre Franklin",sans-serif;min-height:18px;margin-top:6px}
+.addbar{margin-bottom:14px}
+@media(max-width:600px){.tools{gap:8px}.tools select{flex:1}}
 </style>
 </head>
 <body>
+<div class="pg" id="pg-cartaz">
 <header class="band top"><div class="wrap">
   <h1>Seis bilhetes</h1>
   <p class="sub" id="sub">Um para cada cinema. Escolhe o filme e a sessão que te apetecer, carrega em “Quero este” e a Joana trata do resto.</p>
@@ -124,6 +167,42 @@ main.band{padding-bottom:calc(clamp(22px,4vw,48px) + env(safe-area-inset-bottom)
   <div class="list" id="list"><div class="empty">A carregar a programação…</div></div>
   <p class="note" id="note"></p>
 </div></main>
+</div>
+<div class="pg" id="pg-porver" hidden>
+<header class="band top mini"><div class="wrap"><h1>Por ver</h1><p class="sub">As sessões que já escolheste.</p></div></header>
+<main class="band"><div class="wrap"><div class="list" id="pvlist"></div></div></main>
+</div>
+<div class="pg" id="pg-diario" hidden>
+<header class="band top mini"><div class="wrap"><h1>Diário</h1><p class="sub">Os filmes que já viste, com as tuas estrelas.</p></div></header>
+<main class="band"><div class="wrap">
+  <div class="addbar"><button class="mini-btn ghost" id="addfilm">+ Juntar um filme que vi</button></div>
+  <div class="tools"><select id="ord" aria-label="Ordenar">
+    <option value="rec">Mais recentes</option><option value="ant">Mais antigos</option>
+    <option value="mais">Mais estrelas primeiro</option><option value="menos">Menos estrelas primeiro</option>
+    <option value="az">Título, A a Z</option></select>
+    <div class="chips" id="fil"></div></div>
+  <p class="sum" id="dsum"></p>
+  <div class="list" id="dlist"></div>
+</div></main>
+</div>
+<nav class="tabbar" aria-label="Páginas">
+  <button data-pg="cartaz"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M9 6v12" stroke-dasharray="2 2"/></svg>Cartaz</button>
+  <button data-pg="porver"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Por ver<span class="badge" id="pvn"></span></button>
+  <button data-pg="diario"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>Diário</button>
+</nav>
+<dialog id="rdlg"><form class="big" id="rform" method="dialog" novalidate>
+  <div class="no" id="rno">DIÁRIO</div>
+  <h3 id="rt"></h3>
+  <div id="rtw"><label for="rtitle">Filme</label><input id="rtitle" autocomplete="off"></div>
+  <label>Quantas estrelas?</label>
+  <div class="rate" id="rate" role="radiogroup" aria-label="Estrelas"></div>
+  <label for="rcom">Comentário</label>
+  <textarea id="rcom" placeholder="O que achaste?"></textarea>
+  <label for="rdate">Quando viste</label>
+  <input type="date" id="rdate">
+  <div class="err" id="rerr"></div>
+  <div class="row"><button class="btn" id="rsave" type="submit">Guardar</button><button class="btn ghost" type="button" id="rcancel">Cancelar</button><button class="btn ghost" type="button" id="rdel" hidden>Apagar</button></div>
+</form></dialog>
 <dialog id="dlg"><div class="big">
   <div class="no" id="dno"></div>
   <h3 id="dt"></h3>
@@ -152,7 +231,14 @@ const DS=["Dom","Seg","Ter","Qua","Qui","Sex","Sáb"], MS=["jan","fev","mar","ab
 const dia=k=>{const [y,m,d]=k.split("-").map(Number);const t=new Date(y,m-1,d);return {curto:(k===hoje?"Hoje":DS[t.getDay()])+" "+d+" "+MS[m-1],longo:DS[t.getDay()]+", "+d+" de "+MS[m-1]}};
 let used={};try{used=JSON.parse(localStorage.getItem("usados")||"{}")}catch(e){}
 const save=()=>{try{localStorage.setItem("usados",JSON.stringify(used))}catch(e){}};
-let DATA={sessoes:[],filmes:{},estado:{}},cur="nim",day=null,last=null;
+let DATA={sessoes:[],filmes:{},estado:{}},cur="nim",day=null,last=null,pend=null;
+const ler=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
+const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+let escolhas=ler("escolhas",[]),diario=ler("diario",[]),ordem=ler("ordem","rec"),filtro="todas";
+const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+const cinema=id=>C.find(x=>x.id===id)||{nm:"",p:"#ddd",no:""};
+const poster=(src,t,cls="po")=>src?`<img class="${cls}" loading="lazy" referrerpolicy="no-referrer" alt="Cartaz de ${esc(t)}" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'${cls}',textContent:this.alt.slice(10)}))">`:`<div class="${cls}">${esc(t)}</div>`;
+const estrelas=n=>`<span class="stars" aria-label="${n} de 5 estrelas">${"★".repeat(n)}<span class="off">${"★".repeat(5-n)}</span></span>`;
 const sess=()=>DATA.sessoes.filter(s=>s.cinema===cur&&(s.data>hoje||(s.data===hoje&&s.hora>=agora)));
 function strip(){$("strip").innerHTML=C.map((c,i)=>`<button class="tk" style="--p:${c.p}" data-c="${c.id}" aria-pressed="${c.id===cur}">
 <div class="no">ADMIT ONE · ${esc(c.no)}</div><div class="city">${esc(c.nm)}</div><div class="nm">${esc(c.fr)}</div>
@@ -176,10 +262,82 @@ $("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)r
  const msg=s.nos?`🎟️ Quero usar o bilhete NOS!\n${f.titulo}\nVou escolher a sala e a hora aqui: ${f.url||c.url}`:`🎟️ Quero usar o bilhete ${c.no} (${c.nm})!\n${f.titulo}\n${dia(s.data).longo}, às ${s.hora}\n${f.url||c.url}`;
  $("send").href=`https://wa.me/${(CFG.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
  $("send").textContent="Avisar "+(CFG.nome||"a Joana")+" no WhatsApp";last=c.id;
+ pend={id:uid(),cinema:c.id,filme:s.filme,titulo:f.titulo||"",cartaz:f.cartaz||"",url:f.url||c.url,data:s.nos?"":s.data,hora:s.nos?"":s.hora,nos:!!s.nos};
  try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}});
 $("cancel").addEventListener("click",()=>$("dlg").close());
-$("send").addEventListener("click",()=>{used[last]=1;save();$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
-$("undo").addEventListener("click",()=>{delete used[last];save();strip();$("toast").style.display="none"});
+$("send").addEventListener("click",()=>{used[last]=1;save();if(pend){escolhas.push(pend);gravar("escolhas",escolhas);badge()}$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
+$("undo").addEventListener("click",()=>{delete used[last];save();if(pend){escolhas=escolhas.filter(x=>x.id!==pend.id);gravar("escolhas",escolhas);badge()}strip();$("toast").style.display="none"});
+/* ---------- páginas ---------- */
+const PGS={cartaz:"cartaz","por-ver":"porver",diario:"diario"};
+function irPara(pg,push=true){if(!["cartaz","porver","diario"].includes(pg))pg="cartaz";
+ for(const k of ["cartaz","porver","diario"])$("pg-"+k).hidden=k!==pg;
+ document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.pg===pg?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
+ if(pg==="porver")porVer();if(pg==="diario")verDiario();
+ if(push){const hsh=pg==="porver"?"por-ver":pg;if(location.hash!=="#"+hsh)history.replaceState(null,"","#"+hsh)}
+ window.scrollTo(0,0)}
+document.querySelector(".tabbar").addEventListener("click",e=>{const b=e.target.closest("button");if(b)irPara(b.dataset.pg)});
+addEventListener("hashchange",()=>irPara(PGS[location.hash.slice(1)]||"cartaz",false));
+function badge(){const n=escolhas.length;$("pvn").textContent=n?String(n):""}
+
+/* ---------- Por ver ---------- */
+function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||"")<(b.data||"9999")+(b.hora||"")?-1:1);
+ if(!l.length){$("pvlist").innerHTML='<div class="empty">Ainda não escolheste nenhuma sessão. Vai ao Cartaz, escolhe um filme e carrega em “Quero este”.</div>';return}
+ $("pvlist").innerHTML=l.map(x=>{const c=cinema(x.cinema);const passou=x.data&&(x.data<hoje||(x.data===hoje&&x.hora<agora));
+  return `<article class="pv" style="--p:${c.p}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
+  ${passou?'<span class="past">JÁ PASSOU · JÁ VISTE?</span>':""}<h3 class="t">${esc(x.titulo)}</h3>
+  <p class="when">${x.data?esc(dia(x.data).longo+", "+x.hora):"Sala e hora à escolha"}</p>
+  <p class="cin">${esc(c.nm)}${c.no?" · bilhete "+esc(c.no):""}</p>
+  <div class="acts"><button class="mini-btn red" data-vi="${esc(x.id)}">Já vi ★</button><button class="mini-btn ghost" data-rm="${esc(x.id)}">Tirar</button></div></div></article>`}).join("")}
+$("pvlist").addEventListener("click",e=>{const v=e.target.closest("[data-vi]"),r=e.target.closest("[data-rm]");
+ if(r){escolhas=escolhas.filter(x=>x.id!==r.dataset.rm);gravar("escolhas",escolhas);badge();porVer()}
+ if(v){const x=escolhas.find(y=>y.id===v.dataset.vi);if(x)abrirAval({novo:true,de:x})}});
+
+/* ---------- Diário ---------- */
+function verDiario(){$("ord").value=ordem;
+ const conta=n=>diario.filter(x=>x.estrelas===n).length;
+ $("fil").innerHTML=[["todas","Todas"],...[5,4,3,2,1].map(n=>[String(n),"★".repeat(n)+" ("+conta(n)+")"])].map(([k,t])=>`<button data-f="${k}" aria-pressed="${filtro===k}">${t}</button>`).join("");
+ let l=diario.filter(x=>filtro==="todas"||x.estrelas===+filtro);
+ const cmp={rec:(a,b)=>(b.visto||"").localeCompare(a.visto||"")||b.criado-a.criado,ant:(a,b)=>(a.visto||"").localeCompare(b.visto||"")||a.criado-b.criado,
+  mais:(a,b)=>b.estrelas-a.estrelas||(b.visto||"").localeCompare(a.visto||""),menos:(a,b)=>a.estrelas-b.estrelas||(b.visto||"").localeCompare(a.visto||""),
+  az:(a,b)=>a.titulo.localeCompare(b.titulo,"pt")}[ordem]||(()=>0);
+ l.sort(cmp);
+ const media=diario.length?(diario.reduce((s,x)=>s+x.estrelas,0)/diario.length).toFixed(1).replace(".",","):"";
+ $("dsum").textContent=diario.length?`${diario.length} ${diario.length===1?"filme visto":"filmes vistos"} · média de ${media} estrelas`:"";
+ if(!diario.length){$("dlist").innerHTML='<div class="empty">Quando vires um filme, carrega em “Já vi” na página Por ver, ou junta-o aqui em cima. Dás-lhe estrelas e escreves o que achaste.</div>';return}
+ if(!l.length){$("dlist").innerHTML='<div class="empty">Nenhum filme com estas estrelas.</div>';return}
+ $("dlist").innerHTML=l.map(x=>{const c=cinema(x.cinema);return `<article class="pv" style="--p:${c.p}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
+  <h3 class="t">${esc(x.titulo)}</h3>${estrelas(x.estrelas)}
+  <p class="cin">${esc([c.nm,x.visto?dia(x.visto).longo:""].filter(Boolean).join(" · "))}</p>
+  ${x.comentario?`<p class="com">${esc(x.comentario)}</p>`:""}
+  <div class="acts"><button class="mini-btn ghost" data-ed="${esc(x.id)}">Editar</button></div></div></article>`}).join("")}
+$("ord").addEventListener("change",e=>{ordem=e.target.value;gravar("ordem",ordem);verDiario()});
+$("fil").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filtro=b.dataset.f;verDiario()}});
+$("dlist").addEventListener("click",e=>{const b=e.target.closest("[data-ed]");if(b){const x=diario.find(y=>y.id===b.dataset.ed);if(x)abrirAval({edita:x})}});
+$("addfilm").addEventListener("click",()=>abrirAval({novo:true}));
+
+/* ---------- janela das estrelas ---------- */
+let aval=null,nota=0;
+function pintar(){$("rate").innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="${n===nota}" aria-label="${n} ${n===1?"estrela":"estrelas"}" class="${n<=nota?"on":""}" data-n="${n}">★</button>`).join("")}
+function abrirAval(o){aval=o;const x=o.edita||o.de||{};nota=o.edita?x.estrelas:0;
+ $("rt").textContent=x.titulo||"Um filme que vi";$("rtw").hidden=!!x.titulo;$("rtitle").value="";
+ $("rcom").value=o.edita?x.comentario||"":"";$("rdate").value=o.edita?x.visto||"":(x.data&&x.data<=hoje?x.data:hoje);
+ $("rdel").hidden=!o.edita;$("rerr").textContent="";$("rno").textContent=x.cinema?"DIÁRIO · "+cinema(x.cinema).nm:"DIÁRIO";pintar();
+ try{$("rdlg").showModal()}catch(err){$("rdlg").setAttribute("open","")}}
+$("rate").addEventListener("click",e=>{const b=e.target.closest("button");if(b){nota=+b.dataset.n;pintar();$("rerr").textContent=""}});
+$("rcancel").addEventListener("click",()=>$("rdlg").close());
+$("rdel").addEventListener("click",()=>{if(aval&&aval.edita){diario=diario.filter(x=>x.id!==aval.edita.id);gravar("diario",diario)}$("rdlg").close();verDiario()});
+$("rform").addEventListener("submit",e=>{e.preventDefault();
+ const titulo=(aval.edita||aval.de||{}).titulo||$("rtitle").value.trim();
+ if(!titulo){$("rerr").textContent="Escreve o nome do filme.";return}
+ if(!nota){$("rerr").textContent="Escolhe de 1 a 5 estrelas.";return}
+ const dados={estrelas:nota,comentario:$("rcom").value.trim(),visto:$("rdate").value||hoje};
+ if(aval.edita)Object.assign(aval.edita,dados);
+ else{const d=aval.de||{};diario.push({id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados});
+  if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge()}}
+ gravar("diario",diario);$("rdlg").close();
+ if(aval.de){irPara("diario")}else verDiario()});
+badge();irPara(PGS[location.hash.slice(1)]||"cartaz",false);
+
 fetch("data/sessoes.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$("cname").textContent="Ups";$("list").innerHTML='<div class="empty">Não consegui carregar a programação. Tenta outra vez daqui a pouco.</div>';strip()});
 strip();
 }
