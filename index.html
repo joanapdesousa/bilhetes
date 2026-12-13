@@ -113,7 +113,7 @@ main.band{padding-bottom:calc(clamp(22px,4vw,48px) + env(safe-area-inset-bottom)
 /* --- páginas e barra de navegação --- */
 .pg[hidden]{display:none}
 body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
-.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(3,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
+.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(4,1fr);background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -6px 18px rgba(0,0,0,.08)}
 .tabbar button{position:relative;background:none;border:0;color:var(--mute);font:600 12px "Libre Franklin",sans-serif;display:flex;flex-direction:column;align-items:center;gap:3px;padding:9px 0 8px;min-height:60px;cursor:pointer}
 .tabbar svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .tabbar button[aria-current=page]{color:var(--accent)}
@@ -151,6 +151,18 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .big textarea{min-height:96px;resize:vertical}
 .big .err{color:var(--accent);font:700 13px "Libre Franklin",sans-serif;min-height:18px;margin-top:6px}
 .addbar{margin-bottom:14px}
+.pickrow{display:flex;gap:8px;align-items:stretch}.pickrow .pick{flex:1}
+.heart{flex:none;width:48px;min-height:44px;border-radius:10px;border:2px solid var(--line);background:var(--card);color:var(--accent);font-size:22px;cursor:pointer;line-height:1}
+.heart[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.dsrch{position:relative;margin-bottom:16px}
+.dsrch input{width:100%;font:16px "Libre Franklin",sans-serif;min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
+.dsrch .sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:8;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.where{margin-top:8px;display:grid;gap:8px}
+.where .wc{font:700 13px "Libre Franklin",sans-serif;display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.where .dot{width:12px;height:12px;border-radius:3px;background:var(--p)}
+.slots{display:flex;flex-wrap:wrap;gap:6px}
+.slots button{font:700 13px "Courier Prime",monospace;min-height:40px;padding:0 10px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
+.nowhere{color:var(--mute);font-size:14px;margin:6px 0 8px}
 .sug{display:grid;gap:4px;margin-top:6px;max-height:230px;overflow-y:auto}
 .sug:empty{display:none}
 .sug button{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:rgba(255,255,255,.65);border:0;border-radius:8px;padding:6px;min-height:48px;cursor:pointer;color:#2a1215;font:15px "Libre Franklin",sans-serif}
@@ -182,6 +194,13 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p class="note" id="note"></p>
 </div></main>
 </div>
+<div class="pg" id="pg-desejos" hidden>
+<header class="band top mini"><div class="wrap"><h1>Desejos</h1><p class="sub">Os filmes que queres ver. Aviso-te quando estiverem num dos cinemas.</p></div></header>
+<main class="band"><div class="wrap">
+  <div class="dsrch"><input id="dq" autocomplete="off" placeholder="Juntar um filme que queres ver…" aria-label="Procurar filme" role="combobox" aria-autocomplete="list" aria-controls="dsug"><div class="sug" id="dsug" role="listbox"></div></div>
+  <div class="list" id="wlist"></div>
+</div></main>
+</div>
 <div class="pg" id="pg-porver" hidden>
 <header class="band top mini"><div class="wrap"><h1>Por ver</h1><p class="sub">As sessões que já escolheste.</p></div></header>
 <main class="band"><div class="wrap"><div class="list" id="pvlist"></div></div></main>
@@ -208,6 +227,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 </div>
 <nav class="tabbar" aria-label="Páginas">
   <button data-pg="cartaz"><svg viewBox="0 0 24 24"><path d="M3 8a2 2 0 0 0 2-2h14a2 2 0 0 0 2 2v2a2 2 0 0 0 0 4v2a2 2 0 0 0-2 2H5a2 2 0 0 0-2-2v-2a2 2 0 0 0 0-4z"/><path d="M9 6v12" stroke-dasharray="2 2"/></svg>Cartaz</button>
+  <button data-pg="desejos"><svg viewBox="0 0 24 24"><path d="M12 20s-7.5-4.6-7.5-10.1A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.6C19.5 15.4 12 20 12 20z"/></svg>Desejos<span class="badge" id="wn"></span></button>
   <button data-pg="porver"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Por ver<span class="badge" id="pvn"></span></button>
   <button data-pg="diario"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></svg>Diário</button>
 </nav>
@@ -255,7 +275,7 @@ const save=()=>{try{localStorage.setItem("usados",JSON.stringify(used))}catch(e)
 let DATA={sessoes:[],filmes:{},estado:{}},cur="nim",day=null,last=null,pend=null;
 const ler=(k,d)=>{try{const v=JSON.parse(localStorage.getItem(k));return v??d}catch(e){return d}};
 const gravar=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
-let escolhas=ler("escolhas",[]),diario=ler("diario",[]),ordem=ler("ordem","rec"),filtro="todas";
+let escolhas=ler("escolhas",[]),diario=ler("diario",[]),desejos=ler("desejos",[]),ordem=ler("ordem","rec"),filtro="todas";
 const uid=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,6);
 const cinema=id=>C.find(x=>x.id===id)||{nm:"",p:"#ddd",no:""};
 const poster=(src,t,cls="po")=>src?`<img class="${cls}" loading="lazy" referrerpolicy="no-referrer" alt="Cartaz de ${esc(t)}" src="${esc(src)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'${cls}',textContent:this.alt.slice(10)}))">`:`<div class="${cls}">${esc(t)}</div>`;
@@ -273,18 +293,19 @@ function list(){const c=C.find(x=>x.id===cur),st=DATA.estado[cur]||{};$("cname")
   const po=f.cartaz?`<img class="po" loading="lazy" referrerpolicy="no-referrer" alt="Cartaz de ${esc(f.titulo)}" src="${esc(f.cartaz)}" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'po',textContent:this.alt.slice(10)}))">`:`<div class="po">${esc(f.titulo)}</div>`;
   return `<article class="s"><div class="time">${s.nos?'<span style="font-size:15px">Em cartaz</span>':esc(s.hora)}</div>${po}<div><h3 class="t"><a href="${esc(f.url)}" target="_blank" rel="noopener" style="color:inherit;text-decoration:none">${esc(f.titulo)}</a></h3>${f.realizador?`<p class="by">de ${esc(f.realizador)}</p>`:""}
   <div>${s.extra?`<span class="tag x">${esc(s.extra)}</span>`:""}${(f.info||[]).map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div>${f.sinopse?`<p class="syn">${esc(f.sinopse)}</p>`:""}
-  <button class="pick" data-i="${i}">Quero este</button></div></article>`}).join("");
+  <div class="pickrow"><button class="pick" data-i="${i}">Quero este</button><button class="heart" data-h="${esc(s.filme)}" aria-pressed="${!!desejoDe(f.titulo)}" aria-label="Juntar aos desejos">${desejoDe(f.titulo)?"♥":"♡"}</button></div></div></article>`}).join("");
  $("note").textContent=st.ok===false?`Não consegui atualizar o ${c.nm} da última vez; estas são as últimas sessões que li.`:(DATA.gerado?`Programação atualizada ${new Date(DATA.gerado).toLocaleString("pt-PT",{dateStyle:"long",timeStyle:"short"})}.`:"")}
 function render(){strip();days();list()}
 $("strip").addEventListener("click",e=>{const b=e.target.closest(".tk");if(b){cur=b.dataset.c;day=null;render()}});
 $("days").addEventListener("click",e=>{const b=e.target.closest("button");if(b){day=b.dataset.d;render()}});
-$("list").addEventListener("click",e=>{const b=e.target.closest(".pick");if(!b)return;const di=b.dataset.i;const s=di.startsWith("n:")?{cinema:"nos",filme:di.slice(2),nos:1}:DATA.sessoes[+di],c=C.find(x=>x.id===s.cinema),f=DATA.filmes[s.filme]||{};
+$("list").addEventListener("click",e=>{const hb=e.target.closest(".heart");if(hb){alternarDesejo(DATA.filmes[hb.dataset.h]);list();return}const b=e.target.closest(".pick");if(!b)return;abrirSessao(b.dataset.i)});
+function abrirSessao(di){di=String(di);const s=di.startsWith("n:")?{cinema:"nos",filme:di.slice(2),nos:1}:DATA.sessoes[+di],c=C.find(x=>x.id===s.cinema),f=DATA.filmes[s.filme]||{};
  $("dno").textContent="ADMIT ONE · "+c.no;$("dt").textContent=f.titulo;$("dw").textContent=s.nos?"Sala e hora à tua escolha":dia(s.data).longo+", às "+s.hora;$("dc").textContent=s.nos?"Cinemas NOS":c.nm;
  const msg=s.nos?`🎟️ Quero usar o bilhete NOS!\n${f.titulo}\nVou escolher a sala e a hora aqui: ${f.url||c.url}`:`🎟️ Quero usar o bilhete ${c.no} (${c.nm})!\n${f.titulo}\n${dia(s.data).longo}, às ${s.hora}\n${f.url||c.url}`;
  $("send").href=`https://wa.me/${(CFG.whatsapp||"").replace(/\D/g,"")}?text=${encodeURIComponent(msg)}`;
  $("send").textContent="Avisar "+(CFG.nome||"a Joana")+" no WhatsApp";last=c.id;
  pend={id:uid(),cinema:c.id,filme:s.filme,titulo:f.titulo||"",cartaz:f.cartaz||"",url:f.url||c.url,data:s.nos?"":s.data,hora:s.nos?"":s.hora,nos:!!s.nos};
- try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}});
+ try{$("dlg").showModal()}catch(err){$("dlg").setAttribute("open","")}}
 $("cancel").addEventListener("click",()=>$("dlg").close());
 $("send").addEventListener("click",()=>{used[last]=1;save();if(pend){pend.t=Date.now();escolhas.push(pend);gravar("escolhas",escolhas);badge();mexeu("escolha",pend)}mexeu("usado",last);$("dlg").close();strip();$("toast").style.display="flex";setTimeout(()=>$("toast").style.display="none",8000)});
 $("undo").addEventListener("click",()=>{delete used[last];save();if(pend){escolhas=escolhas.filter(x=>x.id!==pend.id);gravar("escolhas",escolhas);badge();mexeu("escolha",pend,true)}mexeu("usado",last,true);strip();$("toast").style.display="none"});
@@ -294,7 +315,9 @@ let codigo=ler("codigo",""),fila=ler("fila",[]),aSync=false;
 const rpc=(fn,body)=>fetch(`${NV.url}/rest/v1/rpc/${fn}`,{method:"POST",headers:{apikey:NV.key,...(NV.key.startsWith("eyJ")?{Authorization:"Bearer "+NV.key}:{}),"Content-Type":"application/json"},body:JSON.stringify(body)}).then(async r=>{if(!r.ok)throw new Error((await r.text()).includes("codigo errado")?"codigo":"rede");return r.json()});
 function estadoNuvem(t){const e=$("nvst");if(e)e.textContent=t}
 function mexeu(tipo,item,apagado=false){if(!NV)return;const id=tipo==="usado"?"usado:"+item:item.id;
- fila=fila.filter(x=>x.id!==id);fila.push({id,tipo,dados:tipo==="usado"?{}:item,apagado,t:Date.now()});gravar("fila",fila);enviar()}
+ // os desejos vão para a mesma tabela que as escolhas, marcados com lista:"desejo"
+ const dados=tipo==="usado"?{}:tipo==="desejo"?{...item,lista:"desejo"}:item;
+ fila=fila.filter(x=>x.id!==id);fila.push({id,tipo:tipo==="desejo"?"escolha":tipo,dados,apagado,t:Date.now()});gravar("fila",fila);enviar()}
 async function enviar(){if(!NV||!codigo||!fila.length||aSync)return;aSync=true;const lote=[...fila];
  try{await rpc("gravar",{codigo,linhas:lote});fila=fila.filter(x=>!lote.includes(x));gravar("fila",fila);estadoNuvem("Guardado às "+new Date().toLocaleTimeString("pt-PT",{hour:"2-digit",minute:"2-digit"}))}
  catch(e){estadoNuvem(e.message==="codigo"?"Código errado.":"Sem rede. Guardo quando voltar.")}
@@ -302,18 +325,19 @@ async function enviar(){if(!NV||!codigo||!fila.length||aSync)return;aSync=true;c
 async function receber(){if(!NV||!codigo)return;
  try{await rpc("gravar",{codigo,linhas:[]});const linhas=await rpc("ler",{codigo});
   const mapa=(arr)=>Object.fromEntries(arr.map(x=>[x.id,x]));
-  let es=mapa(escolhas),di=mapa(diario);const pendentes=new Set(fila.map(x=>x.id));
+  let es=mapa(escolhas),di=mapa(diario),ds=mapa(desejos);const pendentes=new Set(fila.map(x=>x.id));
   for(const l of linhas){if(pendentes.has(l.id))continue;
    if(l.tipo==="usado"){const c=l.id.slice(6);if(l.apagado)delete used[c];else used[c]=1;continue}
-   const alvo=l.tipo==="escolha"?es:di;const loc=alvo[l.id];
+   const alvo=l.tipo==="diario"?di:(l.dados&&l.dados.lista==="desejo")?ds:es;const loc=alvo[l.id];
    if(l.apagado){delete alvo[l.id];continue}
    if(!loc||(loc.t||0)<=l.t)alvo[l.id]={...l.dados,t:l.t}}
   const noServidor=new Set(linhas.map(l=>l.id));
   for(const x of escolhas)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("escolha",x);
   for(const x of diario)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("diario",x);
+  for(const x of desejos)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("desejo",x);
   for(const c of Object.keys(used))if(!noServidor.has("usado:"+c)&&!pendentes.has("usado:"+c))mexeu("usado",c);
-  escolhas=Object.values(es);diario=Object.values(di);gravar("escolhas",escolhas);gravar("diario",diario);save();
-  badge();strip();const pg=PGS[location.hash.slice(1)]||"cartaz";if(pg==="porver")porVer();if(pg==="diario")verDiario();
+  escolhas=Object.values(es);diario=Object.values(di);desejos=Object.values(ds);gravar("escolhas",escolhas);gravar("diario",diario);gravar("desejos",desejos);save();
+  badge();strip();const pg=PGS[location.hash.slice(1)]||"cartaz";if(pg==="porver")porVer();if(pg==="diario")verDiario();if(pg==="desejos")verDesejos();if(pg==="cartaz")list();
   estadoNuvem("Ligado · tudo guardado na nuvem.");await enviar()}
  catch(e){estadoNuvem(e.message==="codigo"?"Código errado. Confirma com a "+(CFG.nome||"Joana")+".":"Sem rede. Tento outra vez mais tarde.")}}
 if(NV){$("nuvem").hidden=false;
@@ -323,16 +347,47 @@ if(NV){$("nuvem").hidden=false;
  document.addEventListener("visibilitychange",()=>{if(!document.hidden)receber()});}
 
 /* ---------- páginas ---------- */
-const PGS={cartaz:"cartaz","por-ver":"porver",diario:"diario"};
-function irPara(pg,push=true){if(!["cartaz","porver","diario"].includes(pg))pg="cartaz";
- for(const k of ["cartaz","porver","diario"])$("pg-"+k).hidden=k!==pg;
+const PGS={cartaz:"cartaz",desejos:"desejos","por-ver":"porver",diario:"diario"};
+function irPara(pg,push=true){const T=["cartaz","desejos","porver","diario"];if(!T.includes(pg))pg="cartaz";
+ for(const k of T)$("pg-"+k).hidden=k!==pg;
  document.querySelectorAll(".tabbar button").forEach(b=>b.dataset.pg===pg?b.setAttribute("aria-current","page"):b.removeAttribute("aria-current"));
- if(pg==="porver")porVer();if(pg==="diario")verDiario();
+ if(pg==="porver")porVer();if(pg==="diario")verDiario();if(pg==="desejos")verDesejos();if(pg==="cartaz"&&DATA.sessoes.length)list();
  if(push){const hsh=pg==="porver"?"por-ver":pg;if(location.hash!=="#"+hsh)history.replaceState(null,"","#"+hsh)}
  window.scrollTo(0,0)}
 document.querySelector(".tabbar").addEventListener("click",e=>{const b=e.target.closest("button");if(b)irPara(b.dataset.pg)});
 addEventListener("hashchange",()=>irPara(PGS[location.hash.slice(1)]||"cartaz",false));
-function badge(){const n=escolhas.length;$("pvn").textContent=n?String(n):""}
+function badge(){const n=escolhas.length;$("pvn").textContent=n?String(n):"";const w=desejos.filter(x=>onde(x.titulo).length).length;$("wn").textContent=w?String(w):""}
+
+/* ---------- Desejos ---------- */
+function mesmoFilme(a,b){a=norm(a);b=norm(b);if(!a||!b)return false;if(a===b)return true;
+ const [c,l]=a.length<b.length?[a,b]:[b,a];return c.length>=8&&(l.startsWith(c+" ")||l.endsWith(" "+c))}
+function desejoDe(t){return desejos.find(x=>mesmoFilme(x.titulo,t))}
+function onde(t){const ks=new Set(Object.entries(DATA.filmes||{}).filter(([k,f])=>mesmoFilme(f.titulo,t)).map(([k])=>k));
+ return DATA.sessoes.map((s,i)=>({...s,i})).filter(s=>ks.has(s.filme)&&(s.data>hoje||(s.data===hoje&&s.hora>=agora)))}
+function alternarDesejo(f){if(!f||!f.titulo)return;const ja=desejoDe(f.titulo);
+ if(ja){desejos=desejos.filter(x=>x.id!==ja.id);mexeu("desejo",ja,true)}
+ else{const novo={id:uid(),criado:Date.now(),t:Date.now(),titulo:f.titulo,cartaz:f.cartaz||"",url:f.url||"",sub:f.sub||(f.realizador?"de "+f.realizador:"")};desejos.push(novo);mexeu("desejo",novo)}
+ gravar("desejos",desejos);badge()}
+function verDesejos(){
+ if(!desejos.length){$("wlist").innerHTML='<div class="empty">Ainda não tens desejos. Procura um filme aqui em cima, ou toca no ♡ de um filme no Cartaz.</div>';return}
+ const l=desejos.map(x=>({x,ss:onde(x.titulo)})).sort((a,b)=>(b.ss.length>0)-(a.ss.length>0)||b.x.criado-a.x.criado);
+ $("wlist").innerHTML=l.map(({x,ss})=>{const por={};for(const s of ss)(por[s.cinema]=por[s.cinema]||[]).push(s);
+  const w=Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);return `<div style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)}</div><div class="slots">${arr.slice(0,6).map(s=>`<button data-ses="${s.i}">${esc(dia(s.data).curto)} · ${esc(s.hora)}</button>`).join("")}${arr.length>6?`<span class="nowhere">+${arr.length-6}</span>`:""}</div></div>`}).join("");
+  return `<article class="pv" style="--p:${ss.length?"var(--accent)":"var(--line)"}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
+  <h3 class="t">${esc(x.titulo)}</h3>${x.sub?`<p class="cin">${esc(x.sub)}</p>`:""}
+  ${ss.length?`<div class="where">${w}</div>`:`<p class="nowhere">Ainda não está em nenhum dos teus cinemas. A app procura todos os dias.</p>`}
+  <div class="acts" style="margin-top:10px"><button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar dos desejos</button></div></div></article>`}).join("")}
+$("wlist").addEventListener("click",e=>{const s=e.target.closest("[data-ses]"),r=e.target.closest("[data-wrm]");
+ if(s)abrirSessao(s.dataset.ses);
+ if(r){const x=desejos.find(y=>y.id===r.dataset.wrm);if(x){desejos=desejos.filter(y=>y.id!==x.id);gravar("desejos",desejos);mexeu("desejo",x,true);badge();verDesejos()}}});
+let DSUG=[],tD=null,pD=0;
+function mostrarD(l){DSUG=l;$("dsug").innerHTML=l.map((x,i)=>`<button type="button" role="option" data-s="${i}">${mini(x)}<span>${esc(x.titulo)}<small>${esc(x.sub)}</small></span></button>`).join("")}
+$("dq").addEventListener("input",()=>{const q=$("dq").value.trim();clearTimeout(tD);if(q.length<2){mostrarD([]);return}
+ const loc=locais(q);mostrarD(loc);const meu=++pD;
+ tD=setTimeout(async()=>{const t=await tmdb(q);if(meu!==pD)return;const ja=new Set(loc.map(x=>norm(x.titulo)));mostrarD([...loc,...t.filter(x=>!ja.has(norm(x.titulo)))].slice(0,10))},350)});
+$("dsug").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const x=DSUG[+b.dataset.s];
+ if(!desejoDe(x.titulo))alternarDesejo(x);$("dq").value="";mostrarD([]);verDesejos()});
+document.addEventListener("click",e=>{if(!e.target.closest(".dsrch"))mostrarD([])});
 
 /* ---------- Por ver ---------- */
 function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||"")<(b.data||"9999")+(b.hora||"")?-1:1);
@@ -415,7 +470,7 @@ $("rform").addEventListener("submit",e=>{e.preventDefault();
  if(aval.de){irPara("diario")}else verDiario()});
 badge();irPara(PGS[location.hash.slice(1)]||"cartaz",false);receber();
 
-fetch("data/sessoes.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$("cname").textContent="Ups";$("list").innerHTML='<div class="empty">Não consegui carregar a programação. Tenta outra vez daqui a pouco.</div>';strip()});
+fetch("data/sessoes.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{DATA=d;render();badge();if(!$("pg-desejos").hidden)verDesejos()}).catch(()=>{$("cname").textContent="Ups";$("list").innerHTML='<div class="empty">Não consegui carregar a programação. Tenta outra vez daqui a pouco.</div>';strip()});
 strip();
 }
 </script>
