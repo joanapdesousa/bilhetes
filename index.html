@@ -141,6 +141,17 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .stars{color:#e0a100;font-size:20px;letter-spacing:2px;white-space:nowrap}
 .stars .off{color:var(--line)}
+.ops{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 10px}
+.op{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:rgba(255,255,255,.45);min-width:0}
+.op.eu{border-color:var(--ink)}
+.op b{display:block;font:700 13px "Libre Franklin",sans-serif;margin-bottom:2px}
+.op .stars{font-size:15px;letter-spacing:0}
+.op .com{margin:4px 0 0;font-size:14px;overflow-wrap:anywhere}
+.op .falta{color:var(--mute);font-size:13px;margin:2px 0 0}
+.raio{display:inline-block;font:700 12.5px "Libre Franklin",sans-serif;background:#ffe08a;color:#2a1215;border-radius:999px;padding:3px 9px;margin:0 0 6px}
+#dsou{margin-top:-10px}
+#dsou button{background:none;border:0;color:var(--ink);text-decoration:underline;font:inherit;cursor:pointer;padding:4px}
+@media(max-width:330px){.ops{grid-template-columns:1fr}}
 .com{margin:6px 0 8px;font-style:italic;max-width:68ch;white-space:pre-wrap}
 .sum{color:var(--mute);font-size:14px;margin:0 0 14px}
 .rate{display:flex;gap:4px;margin:10px 0 4px}
@@ -222,15 +233,16 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 <main class="band"><div class="wrap"><div class="list" id="pvlist"></div></div></main>
 </div>
 <div class="pg" id="pg-diario" hidden>
-<header class="band top mini"><div class="wrap"><h1>Diário</h1><p class="sub">Os filmes que já viste, com as tuas estrelas.</p></div></header>
+<header class="band top mini"><div class="wrap"><h1>Diário</h1><p class="sub">Os filmes que já viram, com as estrelas dos dois.</p></div></header>
 <main class="band"><div class="wrap">
   <div class="addbar"><button class="mini-btn ghost" id="addfilm">+ Juntar um filme que vi</button></div>
   <div class="tools"><select id="ord" aria-label="Ordenar">
     <option value="rec">Mais recentes</option><option value="ant">Mais antigos</option>
     <option value="mais">Mais estrelas primeiro</option><option value="menos">Menos estrelas primeiro</option>
     <option value="az">Título, A a Z</option></select>
+    <select id="quem" aria-label="Estrelas de quem"></select>
     <div class="chips" id="fil"></div></div>
-  <p class="sum" id="dsum"></p>
+  <p class="sum" id="dsum"></p><p class="sum" id="dsou"></p>
   <div class="list" id="dlist"></div>
   <section class="nuvem" id="nuvem" hidden>
     <h3>Guardar e partilhar</h3>
@@ -260,6 +272,12 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <div class="err" id="rerr"></div>
   <div class="row"><button class="btn" id="rsave" type="submit">Guardar</button><button class="btn ghost" type="button" id="rcancel">Cancelar</button><button class="btn ghost" type="button" id="rdel" hidden>Apagar</button></div>
 </form></dialog>
+<dialog id="qdlg"><div class="big">
+  <div class="no">DIÁRIO</div>
+  <h3>Quem és tu?</h3>
+  <p>Assim a tua opinião fica com o teu nome. Só perguntamos uma vez neste telemóvel.</p>
+  <div class="row" id="qrow"></div>
+</div></dialog>
 <dialog id="dlg"><div class="big">
   <div class="no" id="dno"></div>
   <h3 id="dt"></h3>
@@ -276,7 +294,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <div class="row"><button class="btn ghost" type="button" id="wdclose">Fechar</button></div>
 </div></dialog>
 <div class="toast" id="toast"><span>Bilhete carimbado.</span><button id="undo">Desfazer</button></div>
-<script src="config.js?v=4"></script>
+<script src="config.js?v=5"></script>
 <script>
 {
 const C=[
@@ -349,15 +367,20 @@ async function enviar(){if(!NV||!codigo||!fila.length||aSync)return;aSync=true;c
 async function receber(){if(!NV||!codigo)return;
  try{await rpc("gravar",{codigo,linhas:[]});const linhas=await rpc("ler",{codigo});
   const mapa=(arr)=>Object.fromEntries(arr.map(x=>[x.id,x]));
-  let es=mapa(escolhas),di=mapa(diario),ds=mapa(desejos);const pendentes=new Set(fila.map(x=>x.id));
+  let es=mapa(escolhas),di=mapa(diario),ds=mapa(desejos);const pendentes=new Set(fila.map(x=>x.id)),subir=[];
   for(const l of linhas){if(pendentes.has(l.id))continue;
    if(l.tipo==="usado"){const c=l.id.slice(6);if(l.apagado)delete used[c];else used[c]=1;continue}
    const alvo=l.tipo==="diario"?di:(l.dados&&l.dados.lista==="desejo")?ds:es;const loc=alvo[l.id];
    if(l.apagado){delete alvo[l.id];continue}
+   if(l.tipo==="diario"&&loc){// juntar as opiniões: cada uma vale pela sua própria hora
+    const srv={...l.dados,t:l.t},novoSrv=srv.t>=(loc.t||0),base=novoSrv?srv:loc,outro=novoSrv?loc:srv,o={...ops(base)},oo=ops(outro);let juntou=false;
+    for(const p of PESS)if(oo[p]&&(oo[p].t||0)>(base.t||0)){o[p]=oo[p];juntou=true}
+    const m={...base,op:o};delete m.estrelas;delete m.comentario;if(juntou)m.t=Math.max(srv.t,loc.t||0)+1;alvo[l.id]=m;if(juntou||!novoSrv)subir.push(m);continue}
    if(!loc||(loc.t||0)<=l.t)alvo[l.id]={...l.dados,t:l.t}}
   const noServidor=new Set(linhas.map(l=>l.id));
   for(const x of escolhas)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("escolha",x);
   for(const x of diario)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("diario",x);
+  for(const x of subir)mexeu("diario",x);
   for(const x of desejos)if(!noServidor.has(x.id)&&!pendentes.has(x.id))mexeu("desejo",x);
   for(const c of Object.keys(used))if(!noServidor.has("usado:"+c)&&!pendentes.has("usado:"+c))mexeu("usado",c);
   escolhas=Object.values(es);diario=Object.values(di);desejos=Object.values(ds);gravar("escolhas",escolhas);gravar("diario",diario);gravar("desejos",desejos);save();
@@ -435,30 +458,48 @@ function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||""
   <div class="acts"><button class="mini-btn red" data-vi="${esc(x.id)}">Já vi ★</button><button class="mini-btn ghost" data-rm="${esc(x.id)}">Tirar</button></div></div></article>`}).join("")}
 $("pvlist").addEventListener("click",e=>{const v=e.target.closest("[data-vi]"),r=e.target.closest("[data-rm]");
  if(r){const x=escolhas.find(y=>y.id===r.dataset.rm);escolhas=escolhas.filter(y=>y.id!==r.dataset.rm);gravar("escolhas",escolhas);badge();porVer();if(x)mexeu("escolha",x,true)}
- if(v){const x=escolhas.find(y=>y.id===v.dataset.vi);if(x)abrirAval({novo:true,de:x})}});
+ if(v){const x=escolhas.find(y=>y.id===v.dataset.vi);if(x)precisoQuem(()=>abrirAval({novo:true,de:x}))}});
 
-/* ---------- Diário ---------- */
+/* ---------- Diário (duas opiniões) ---------- */
+const NOMES={david:CFG.namorado||"David",joana:CFG.nome||"Joana"},PESS=["david","joana"],art=q=>q==="joana"?"a":"o";
+let eu=ler("eu",""),quem=ler("quem","media");
+// cada filme do diário guarda op:{david:{estrelas,comentario,t}, joana:{...}}; os antigos (sem op) eram do David
+function ops(x){if(x.op)return x.op;return x.estrelas?{david:{estrelas:x.estrelas,comentario:x.comentario||"",t:x.t||0}}:{}}
+function pontos(x,q=quem){const o=ops(x);if(q!=="media")return o[q]?o[q].estrelas:null;const v=PESS.map(p=>o[p]&&o[p].estrelas).filter(Boolean);return v.length?v.reduce((a,b)=>a+b,0)/v.length:null}
+function caixa(x,p){const o=ops(x)[p];return `<div class="op${p===eu?" eu":""}"><b>${esc(NOMES[p])}</b>${o?estrelas(o.estrelas)+(o.comentario?`<p class="com">${esc(o.comentario)}</p>`:""):`<p class="falta">${p===eu?"Ainda não deste a tua opinião.":esc(art(p).toUpperCase()+" "+NOMES[p]+" ainda não deu a opinião.")}</p>`}</div>`}
 function verDiario(){$("ord").value=ordem;
- const conta=n=>diario.filter(x=>x.estrelas===n).length;
+ $("quem").innerHTML=[["media","Estrelas: média dos dois"],["david","Estrelas d"+art("david")+" "+NOMES.david],["joana","Estrelas d"+art("joana")+" "+NOMES.joana]].map(([k,t])=>`<option value="${k}"${k===quem?" selected":""}>${esc(t)}</option>`).join("");
+ const r=x=>{const n=pontos(x);return n==null?0:Math.round(n)};const conta=n=>diario.filter(x=>r(x)===n).length;
  $("fil").innerHTML=[["todas","Todas"],...[5,4,3,2,1].map(n=>[String(n),"★".repeat(n)+" ("+conta(n)+")"])].map(([k,t])=>`<button data-f="${k}" aria-pressed="${filtro===k}">${t}</button>`).join("");
- let l=diario.filter(x=>filtro==="todas"||x.estrelas===+filtro);
+ let l=diario.filter(x=>filtro==="todas"||r(x)===+filtro);
+ const nn=x=>{const n=pontos(x);return n==null?-1:n};
  const cmp={rec:(a,b)=>(b.visto||"").localeCompare(a.visto||"")||b.criado-a.criado,ant:(a,b)=>(a.visto||"").localeCompare(b.visto||"")||a.criado-b.criado,
-  mais:(a,b)=>b.estrelas-a.estrelas||(b.visto||"").localeCompare(a.visto||""),menos:(a,b)=>a.estrelas-b.estrelas||(b.visto||"").localeCompare(a.visto||""),
+  mais:(a,b)=>nn(b)-nn(a)||(b.visto||"").localeCompare(a.visto||""),menos:(a,b)=>(nn(a)<0)-(nn(b)<0)||nn(a)-nn(b)||(b.visto||"").localeCompare(a.visto||""),
   az:(a,b)=>a.titulo.localeCompare(b.titulo,"pt")}[ordem]||(()=>0);
  l.sort(cmp);
- const media=diario.length?(diario.reduce((s,x)=>s+x.estrelas,0)/diario.length).toFixed(1).replace(".",","):"";
- $("dsum").textContent=diario.length?`${diario.length} ${diario.length===1?"filme visto":"filmes vistos"} · média de ${media} estrelas`:"";
- if(!diario.length){$("dlist").innerHTML='<div class="empty">Quando vires um filme, carrega em “Já vi” na página Por ver, ou junta-o aqui em cima. Dás-lhe estrelas e escreves o que achaste.</div>';return}
+ const med=p=>{const v=diario.map(x=>ops(x)[p]).filter(Boolean).map(o=>o.estrelas);return v.length?(v.reduce((a,b)=>a+b,0)/v.length).toFixed(1).replace(".",","):null};
+ $("dsum").textContent=diario.length?[`${diario.length} ${diario.length===1?"filme visto":"filmes vistos"}`,...PESS.map(p=>med(p)?`média d${art(p)} ${NOMES[p]} ${med(p)}★`:"").filter(Boolean)].join(" · "):"";
+ $("dsou").innerHTML=eu?`Estás como ${esc(NOMES[eu])}. <button type="button" id="troca">Trocar</button>`:"";
+ if(!diario.length){$("dlist").innerHTML='<div class="empty">Quando virem um filme, carreguem em “Já vi” na página Por ver, ou juntem-no aqui em cima. Cada um dá as suas estrelas e escreve o que achou.</div>';return}
  if(!l.length){$("dlist").innerHTML='<div class="empty">Nenhum filme com estas estrelas.</div>';return}
- $("dlist").innerHTML=l.map(x=>{const c=cinema(x.cinema);return `<article class="pv" style="--p:${c.p}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
-  <h3 class="t">${esc(x.titulo)}</h3>${estrelas(x.estrelas)}
+ $("dlist").innerHTML=l.map(x=>{const c=cinema(x.cinema),o=ops(x);const dif=o.david&&o.joana&&Math.abs(o.david.estrelas-o.joana.estrelas)>=2;
+  return `<article class="pv" style="--p:${c.p}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
+  <h3 class="t">${esc(x.titulo)}</h3>
   <p class="cin">${esc([c.nm,x.visto?dia(x.visto).longo:""].filter(Boolean).join(" · "))}</p>
-  ${x.comentario?`<p class="com">${esc(x.comentario)}</p>`:""}
-  <div class="acts"><button class="mini-btn ghost" data-ed="${esc(x.id)}">Editar</button></div></div></article>`}).join("")}
+  ${dif?'<span class="raio">⚡ Opiniões bem diferentes</span>':""}
+  <div class="ops">${PESS.map(p=>caixa(x,p)).join("")}</div>
+  <div class="acts"><button class="mini-btn${eu&&o[eu]?" ghost":""}" data-ed="${esc(x.id)}">${eu&&o[eu]?"Editar a minha opinião":"A minha opinião"}</button></div></div></article>`}).join("")}
+// pergunta "quem és tu?" e depois continua o que se queria fazer
+let depoisQuem=null;
+function precisoQuem(fn){if(eu){fn();return}depoisQuem=fn;$("qrow").innerHTML=PESS.map(p=>`<button class="btn" type="button" data-q="${p}">Sou ${art(p)} ${esc(NOMES[p])}</button>`).join("");
+ try{$("qdlg").showModal()}catch(err){$("qdlg").setAttribute("open","")}}
+$("qrow").addEventListener("click",e=>{const b=e.target.closest("[data-q]");if(!b)return;eu=b.dataset.q;gravar("eu",eu);$("qdlg").close();verDiario();const f=depoisQuem;depoisQuem=null;if(f)f()});
+$("dsou").addEventListener("click",e=>{if(e.target.id==="troca"){eu="";gravar("eu","");precisoQuem(()=>{})}});
+$("quem").addEventListener("change",e=>{quem=e.target.value;gravar("quem",quem);verDiario()});
 $("ord").addEventListener("change",e=>{ordem=e.target.value;gravar("ordem",ordem);verDiario()});
 $("fil").addEventListener("click",e=>{const b=e.target.closest("button");if(b){filtro=b.dataset.f;verDiario()}});
-$("dlist").addEventListener("click",e=>{const b=e.target.closest("[data-ed]");if(b){const x=diario.find(y=>y.id===b.dataset.ed);if(x)abrirAval({edita:x})}});
-$("addfilm").addEventListener("click",()=>abrirAval({novo:true}));
+$("dlist").addEventListener("click",e=>{const b=e.target.closest("[data-ed]");if(b){const x=diario.find(y=>y.id===b.dataset.ed);if(x)precisoQuem(()=>abrirAval({edita:x}))}});
+$("addfilm").addEventListener("click",()=>precisoQuem(()=>abrirAval({novo:true})));
 
 /* ---------- sugestões ao juntar um filme ---------- */
 const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
@@ -484,23 +525,27 @@ $("esc").addEventListener("click",e=>{if(e.target.id==="escx"){escolhido=null;$(
 /* ---------- janela das estrelas ---------- */
 let aval=null,nota=0;
 function pintar(){$("rate").innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="${n===nota}" aria-label="${n} ${n===1?"estrela":"estrelas"}" class="${n<=nota?"on":""}" data-n="${n}">★</button>`).join("")}
-function abrirAval(o){aval=o;const x=o.edita||o.de||{};nota=o.edita?x.estrelas:0;
+function abrirAval(o){aval=o;const x=o.edita||o.de||{};const m=o.edita&&ops(x)[eu];nota=m?m.estrelas:0;
  $("rt").textContent=x.titulo||"Um filme que vi";$("rtw").hidden=!!x.titulo;$("rtitle").value="";escolhido=null;mostrar([]);$("esc").classList.remove("on");
- $("rcom").value=o.edita?x.comentario||"":"";$("rdate").value=o.edita?x.visto||"":(x.data&&x.data<=hoje?x.data:hoje);
- $("rdel").hidden=!o.edita;$("rerr").textContent="";$("rno").textContent=x.cinema?"DIÁRIO · "+cinema(x.cinema).nm:"DIÁRIO";pintar();
+ $("rcom").value=m?m.comentario||"":"";$("rdate").value=o.edita?x.visto||"":(x.data&&x.data<=hoje?x.data:hoje);
+ $("rdel").hidden=!m;$("rdel").textContent="Apagar a minha opinião";$("rerr").textContent="";$("rno").textContent="A OPINIÃO D"+art(eu).toUpperCase()+" "+NOMES[eu].toUpperCase()+(x.cinema?" · "+cinema(x.cinema).nm:"");pintar();
  try{$("rdlg").showModal()}catch(err){$("rdlg").setAttribute("open","")}}
 $("rate").addEventListener("click",e=>{const b=e.target.closest("button");if(b){nota=+b.dataset.n;pintar();$("rerr").textContent=""}});
 $("rcancel").addEventListener("click",()=>$("rdlg").close());
-$("rdel").addEventListener("click",()=>{if(aval&&aval.edita){diario=diario.filter(x=>x.id!==aval.edita.id);gravar("diario",diario);mexeu("diario",aval.edita,true)}$("rdlg").close();verDiario()});
+function porOps(x,o){x.op=o;delete x.estrelas;delete x.comentario;x.t=Date.now()}
+$("rdel").addEventListener("click",()=>{const x=aval&&aval.edita;if(x){const o={...ops(x)};delete o[eu];
+  if(!Object.keys(o).length){diario=diario.filter(y=>y.id!==x.id);mexeu("diario",x,true)}else{porOps(x,o);mexeu("diario",x)}gravar("diario",diario)}
+ $("rdlg").close();verDiario()});
 $("rform").addEventListener("submit",e=>{e.preventDefault();
  const titulo=(aval.edita||aval.de||{}).titulo||$("rtitle").value.trim();
  if(!titulo){$("rerr").textContent="Escreve o nome do filme.";return}
  if(!nota){$("rerr").textContent="Escolhe de 1 a 5 estrelas.";return}
- const dados={estrelas:nota,comentario:$("rcom").value.trim(),visto:$("rdate").value||hoje};
- dados.t=Date.now();
- if(aval.edita){Object.assign(aval.edita,dados);mexeu("diario",aval.edita)}
- else{let d=aval.de||{};if(!aval.de){const k=norm(titulo);d=escolhido||Object.values(DATA.filmes||{}).find(f=>norm(f.titulo)===k)||{}}const novo={id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados};diario.push(novo);mexeu("diario",novo);
-  if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge();mexeu("escolha",aval.de,true)}}
+ const minha={estrelas:nota,comentario:$("rcom").value.trim(),t:Date.now()},visto=$("rdate").value||hoje;
+ // se o outro já juntou este filme, a opinião vai para o mesmo cartão
+ const alvo=aval.edita||diario.find(y=>mesmoFilme(y.titulo,titulo));
+ if(alvo){porOps(alvo,{...ops(alvo),[eu]:minha});if(aval.edita||!alvo.visto)alvo.visto=visto;mexeu("diario",alvo)}
+ else{let d=aval.de||{};if(!aval.de){const k=norm(titulo);d=escolhido||Object.values(DATA.filmes||{}).find(f=>norm(f.titulo)===k)||{}}const novo={id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",visto,op:{[eu]:minha},t:Date.now()};diario.push(novo);mexeu("diario",novo)}
+ if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge();mexeu("escolha",aval.de,true)}
  gravar("diario",diario);$("rdlg").close();
  if(aval.de){irPara("diario")}else verDiario()});
 badge();irPara(PGS[location.hash.slice(1)]||"cartaz",false);receber();
@@ -510,7 +555,7 @@ strip();
 }
 
 /* ---------- versão nova? ---------- */
-const VERSAO="14";
+const VERSAO="15";
 async function haNova(){try{const t=await (await fetch("./?nv="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const VERSAO="(\d+)"/);
  if(m&&m[1]!==VERSAO&&sessionStorage.recarregou!==m[1]){sessionStorage.recarregou=m[1];location.reload()}}catch(e){}}
 haNova();document.addEventListener("visibilitychange",()=>{if(!document.hidden)haNova()});
