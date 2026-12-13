@@ -440,14 +440,14 @@ const NSEM=["Esta semana","Próxima semana"];
 function sessoesHtml(ss){const por={};for(const s of ss)(por[s.cinema]=por[s.cinema]||[]).push(s);
  return Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);const sem={};for(const s of arr)(sem[semana(s.data)]=sem[semana(s.data)]||[]).push(s);
   return `<div class="wcin" style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)} <small>· ${esc(c.no)} · ${arr.length} ${arr.length===1?"sessão":"sessões"}</small></div>${Object.entries(sem).sort((x,y)=>x[0]-y[0]).map(([w,l])=>`<div class="wk"><div class="wkn">${esc(NSEM[w]||"Daqui a "+w+" semanas")}</div><div class="slots">${l.map(s=>{const d=dia(s.data).curto.replace(/ \S+$/,"");return `<button type="button" class="ws" data-ses="${s.i}" aria-label="${esc(dia(s.data).longo)} às ${esc(s.hora)}"><small>${esc(d)}</small>${esc(s.hora)}</button>`}).join("")}</div></div>`).join("")}</div>`}).join("")}
-function resumo(ss){const n=new Set(ss.map(s=>s.cinema)).size;return ss.length?`Em ${n} ${n===1?"cinema":"cinemas"} · ${ss.length} ${ss.length===1?"sessão":"sessões"}`:"Ainda não está nos teus cinemas"}
+function resumo(ss){const n=new Set(ss.map(s=>s.cinema)).size;return ss.length?`Em ${n} ${n===1?"cinema":"cinemas"} · ${ss.length} ${ss.length===1?"sessão":"sessões"}`:"Ainda não está nos teus cinemas · toca para ver em casa"}
 function verDesejos(){
  if(!desejos.length){$("wlist").innerHTML='<div class="empty">Ainda não tens desejos. Procura um filme aqui em cima, ou toca no ♡ de um filme no Cartaz.</div>';return}
  const l=desejos.map(x=>({x,ss:onde(x.titulo)})).sort((a,b)=>(b.ss.length>0)-(a.ss.length>0)||b.x.criado-a.x.criado);
  $("wlist").innerHTML=l.map(({x,ss})=>`<article class="pv wish" style="--p:${ss.length?"var(--accent)":"var(--line)"}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
   <h3 class="t">${esc(x.titulo)}</h3>${x.sub?`<p class="cin">${esc(x.sub)}</p>`:""}
   <p class="${ss.length?"onde-sim":"nowhere"}">${esc(resumo(ss))}</p>
-  <div class="acts" style="margin-top:10px"><button class="mini-btn" data-wver="${esc(x.id)}">${ss.length?"Ver cinemas e sessões":"Ver detalhes"}</button><button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar</button></div></div></article>`).join("")}
+  <div class="acts" style="margin-top:10px"><button class="mini-btn" data-wver="${esc(x.id)}">${ss.length?"Ver cinemas e sessões":"Onde ver"}</button><button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar</button></div></div></article>`).join("")}
 /* onde ver em casa (TMDB / JustWatch, Portugal) */
 const CASA={};
 async function idTmdb(x){const m=(x.url||"").match(/themoviedb\.org\/movie\/(\d+)/);if(m)return m[1];const r=await tmdb(x.titulo);const n=r[0]&&r[0].url.match(/movie\/(\d+)/);return n?n[1]:null}
@@ -460,7 +460,7 @@ async function emCasa(x){const el=()=>$("wcasa");const fim=h=>{if(el()&&$("wdt")
   fim(h?h+`<p class="wdica"><a href="${esc(pt.link||"https://www.themoviedb.org/movie/"+id)}" target="_blank" rel="noopener">Ver mais</a> · dados da JustWatch</p>`:'<p class="wdica">Para já não está em nenhuma plataforma em Portugal.</p>')}
  catch(e){fim('<p class="wdica">Não consegui ver agora. Tenta mais tarde.</p>')}}
 function abrirDesejo(id){const x=desejos.find(y=>y.id===id);if(!x)return;const ss=onde(x.titulo);
- $("wdt").textContent=x.titulo;$("wds").textContent=x.sub||"";$("wdr").textContent=resumo(ss);
+ $("wdt").textContent=x.titulo;$("wds").textContent=x.sub||"";$("wdr").textContent=ss.length?resumo(ss):"Ainda não está nos teus cinemas";
  $("wdc").innerHTML=(ss.length?sessoesHtml(ss)+'<p class="wdica">Toca numa hora para escolher essa sessão.</p>':'<p>Este filme ainda não tem sessões em nenhum dos teus cinemas. A app procura todos os dias e, quando aparecer, fica aqui com os cinemas e as horas.</p>')+'<div class="casa" id="wcasa"><h4>Ver em casa</h4><p class="wdica">A procurar…</p></div>';
  emCasa(x);
  try{$("wdlg").showModal()}catch(err){$("wdlg").setAttribute("open","")}}
@@ -471,12 +471,12 @@ $("wlist").addEventListener("click",e=>{const v=e.target.closest("[data-wver]"),
 $("wdc").addEventListener("click",e=>{const s=e.target.closest("[data-ses]");if(!s)return;$("wdlg").close();abrirSessao(s.dataset.ses)});
 $("wdclose").addEventListener("click",()=>$("wdlg").close());
 let DSUG=[],tD=null,pD=0;
-function mostrarD(l){DSUG=l;$("dsug").innerHTML=l.map((x,i)=>`<button type="button" role="option" data-s="${i}">${mini(x)}<span>${esc(x.titulo)}<small>${esc(x.sub)}</small></span></button>`).join("")}
+function mostrarD(l){DSUG=l;$("dsug").innerHTML=l.map((x,i)=>`<button type="button" role="option" data-s="${i}">${mini(x)}<span>${esc(x.titulo)}<small>${esc(x.livre?"Juntar com este nome":x.sub)}</small></span></button>`).join("")}
 $("dq").addEventListener("input",()=>{const q=$("dq").value.trim();clearTimeout(tD);if(q.length<2){mostrarD([]);return}
  const loc=locais(q);mostrarD(loc);const meu=++pD;
  tD=setTimeout(async()=>{const t=await tmdb(q);if(meu!==pD)return;const ja=new Set(loc.map(x=>norm(x.titulo)));const l=[...loc,...t.filter(x=>!ja.has(norm(x.titulo)))].slice(0,10);
   // qualquer filme: se não estiver na lista, dá para juntar com o nome escrito
-  if(!l.some(x=>norm(x.titulo)===norm(q)))l.push({titulo:q,cartaz:"",url:"",sub:"Juntar com este nome"});mostrarD(l)},350)});
+  if(!l.some(x=>norm(x.titulo)===norm(q)))l.push({titulo:q,cartaz:"",url:"",sub:"",livre:true});mostrarD(l)},350)});
 $("dsug").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const x=DSUG[+b.dataset.s];
  if(!desejoDe(x.titulo))alternarDesejo(x);$("dq").value="";mostrarD([]);verDesejos()});
 document.addEventListener("click",e=>{if(!e.target.closest(".dsrch"))mostrarD([])});
@@ -592,7 +592,7 @@ strip();
 }
 
 /* ---------- versão nova? ---------- */
-const VERSAO="20";
+const VERSAO="21";
 async function haNova(){try{const t=await (await fetch("./?nv="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const VERSAO="(\d+)"/);
  if(!m||m[1]===VERSAO)return;
  // no máximo uma vez a cada 2 minutos, e por um endereço novo (assim o telemóvel não usa a cópia antiga)
