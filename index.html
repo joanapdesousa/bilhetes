@@ -151,6 +151,15 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .big textarea{min-height:96px;resize:vertical}
 .big .err{color:var(--accent);font:700 13px "Libre Franklin",sans-serif;min-height:18px;margin-top:6px}
 .addbar{margin-bottom:14px}
+.sug{display:grid;gap:4px;margin-top:6px;max-height:230px;overflow-y:auto}
+.sug:empty{display:none}
+.sug button{display:grid;grid-template-columns:34px minmax(0,1fr);gap:10px;align-items:center;text-align:left;background:rgba(255,255,255,.65);border:0;border-radius:8px;padding:6px;min-height:48px;cursor:pointer;color:#2a1215;font:15px "Libre Franklin",sans-serif}
+.sug button:focus-visible,.sug button:hover{background:#fff;outline:2px solid #2a1215}
+.sug img,.sug .ph{width:34px;height:50px;object-fit:cover;border-radius:3px;background:#6e1423}
+.sug small{display:block;color:#6d5557;font-size:12.5px}
+.esc{display:none;grid-template-columns:46px minmax(0,1fr) auto;gap:10px;align-items:center;margin-top:8px;background:rgba(255,255,255,.65);border-radius:8px;padding:6px}
+.esc.on{display:grid}.esc img,.esc .ph{width:46px;height:68px;object-fit:cover;border-radius:3px;background:#6e1423}
+.esc button{background:none;border:0;text-decoration:underline;cursor:pointer;color:#2a1215;font:14px "Libre Franklin",sans-serif;min-height:44px}
 .nuvem{margin-top:28px;background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:16px}
 .nuvem h3{margin:0 0 4px;font:700 17px "Libre Franklin",sans-serif}.nuvem p{margin:0 0 10px;color:var(--mute);font-size:15px}
 .nvrow{display:flex;gap:8px}.nvrow input{flex:1;font:16px "Libre Franklin",sans-serif;min-height:44px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);padding:0 10px}
@@ -194,6 +203,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
     <form id="nvform" class="nvrow"><input id="nvcod" type="password" autocomplete="off" placeholder="Código secreto" aria-label="Código secreto"><button class="mini-btn" type="submit">Ligar</button></form>
     <p class="nvst" id="nvst"></p>
   </section>
+  <p class="note">Os cartazes de filmes que não passaram nestes cinemas vêm do <a href="https://www.themoviedb.org/" target="_blank" rel="noopener">TMDB</a>. Esta app usa a API do TMDB, mas não é aprovada nem certificada pelo TMDB.</p>
 </div></main>
 </div>
 <nav class="tabbar" aria-label="Páginas">
@@ -204,7 +214,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 <dialog id="rdlg"><form class="big" id="rform" method="dialog" novalidate>
   <div class="no" id="rno">DIÁRIO</div>
   <h3 id="rt"></h3>
-  <div id="rtw"><label for="rtitle">Filme</label><input id="rtitle" autocomplete="off"></div>
+  <div id="rtw"><label for="rtitle">Filme</label><input id="rtitle" autocomplete="off" placeholder="Começa a escrever o título" role="combobox" aria-autocomplete="list" aria-controls="sug"><div class="sug" id="sug" role="listbox"></div><div class="esc" id="esc"></div></div>
   <label>Quantas estrelas?</label>
   <div class="rate" id="rate" role="radiogroup" aria-label="Estrelas"></div>
   <label for="rcom">Comentário</label>
@@ -222,7 +232,7 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <div class="row"><a class="btn" id="send" target="_blank" rel="noopener">Avisar no WhatsApp</a><button class="btn ghost" id="cancel">Ainda não</button></div>
 </div></dialog>
 <div class="toast" id="toast"><span>Bilhete carimbado.</span><button id="undo">Desfazer</button></div>
-<script src="config.js?v=2"></script>
+<script src="config.js?v=3"></script>
 <script>
 {
 const C=[
@@ -360,11 +370,32 @@ $("fil").addEventListener("click",e=>{const b=e.target.closest("button");if(b){f
 $("dlist").addEventListener("click",e=>{const b=e.target.closest("[data-ed]");if(b){const x=diario.find(y=>y.id===b.dataset.ed);if(x)abrirAval({edita:x})}});
 $("addfilm").addEventListener("click",()=>abrirAval({novo:true}));
 
+/* ---------- sugestões ao juntar um filme ---------- */
+const norm=t=>String(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim();
+let escolhido=null,tSug=null,pedido=0;
+function locais(q){const n=norm(q),vistos=new Set(),r=[];
+ for(const f of Object.values(DATA.filmes||{})){const k=norm(f.titulo);if(!k.includes(n)||vistos.has(k))continue;vistos.add(k);
+  r.push({titulo:f.titulo,cartaz:f.cartaz||"",url:f.url||"",sub:f.realizador?"de "+f.realizador:"Em cartaz na app",ini:k.startsWith(n)})}
+ return r.sort((a,b)=>b.ini-a.ini).slice(0,5)}
+async function tmdb(q){if(!CFG.tmdbKey)return[];
+ try{const j=await fetch(`https://api.themoviedb.org/3/search/movie?api_key=${encodeURIComponent(CFG.tmdbKey)}&language=pt-PT&include_adult=false&query=${encodeURIComponent(q)}`).then(r=>r.json());
+  return (j.results||[]).slice(0,8).map(m=>({titulo:m.title||m.original_title,cartaz:m.poster_path?"https://image.tmdb.org/t/p/w342"+m.poster_path:"",url:"https://www.themoviedb.org/movie/"+m.id,sub:[m.release_date?m.release_date.slice(0,4):"",m.original_title&&m.original_title!==m.title?m.original_title:""].filter(Boolean).join(" · ")||"TMDB"}))}
+ catch(e){return[]}}
+const mini=x=>x.cartaz?`<img alt="" referrerpolicy="no-referrer" src="${esc(x.cartaz)}">`:`<span class="ph"></span>`;
+let SUG=[];
+function mostrar(l){SUG=l;$("sug").innerHTML=l.map((x,i)=>`<button type="button" role="option" data-s="${i}">${mini(x)}<span>${esc(x.titulo)}<small>${esc(x.sub)}</small></span></button>`).join("")}
+$("rtitle").addEventListener("input",()=>{escolhido=null;$("esc").classList.remove("on");const q=$("rtitle").value.trim();clearTimeout(tSug);
+ if(q.length<2){mostrar([]);return}const loc=locais(q);mostrar(loc);const meu=++pedido;
+ tSug=setTimeout(async()=>{const t=await tmdb(q);if(meu!==pedido)return;const ja=new Set(loc.map(x=>norm(x.titulo)));mostrar([...loc,...t.filter(x=>!ja.has(norm(x.titulo)))].slice(0,10))},350)});
+$("sug").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;escolhido=SUG[+b.dataset.s];
+ $("rtitle").value=escolhido.titulo;mostrar([]);$("esc").innerHTML=`${mini(escolhido)}<span><b>${esc(escolhido.titulo)}</b><small style="display:block">${esc(escolhido.sub)}</small></span><button type="button" id="escx">Trocar</button>`;$("esc").classList.add("on")});
+$("esc").addEventListener("click",e=>{if(e.target.id==="escx"){escolhido=null;$("esc").classList.remove("on");$("rtitle").value="";$("rtitle").focus()}});
+
 /* ---------- janela das estrelas ---------- */
 let aval=null,nota=0;
 function pintar(){$("rate").innerHTML=[1,2,3,4,5].map(n=>`<button type="button" role="radio" aria-checked="${n===nota}" aria-label="${n} ${n===1?"estrela":"estrelas"}" class="${n<=nota?"on":""}" data-n="${n}">★</button>`).join("")}
 function abrirAval(o){aval=o;const x=o.edita||o.de||{};nota=o.edita?x.estrelas:0;
- $("rt").textContent=x.titulo||"Um filme que vi";$("rtw").hidden=!!x.titulo;$("rtitle").value="";
+ $("rt").textContent=x.titulo||"Um filme que vi";$("rtw").hidden=!!x.titulo;$("rtitle").value="";escolhido=null;mostrar([]);$("esc").classList.remove("on");
  $("rcom").value=o.edita?x.comentario||"":"";$("rdate").value=o.edita?x.visto||"":(x.data&&x.data<=hoje?x.data:hoje);
  $("rdel").hidden=!o.edita;$("rerr").textContent="";$("rno").textContent=x.cinema?"DIÁRIO · "+cinema(x.cinema).nm:"DIÁRIO";pintar();
  try{$("rdlg").showModal()}catch(err){$("rdlg").setAttribute("open","")}}
@@ -378,7 +409,7 @@ $("rform").addEventListener("submit",e=>{e.preventDefault();
  const dados={estrelas:nota,comentario:$("rcom").value.trim(),visto:$("rdate").value||hoje};
  dados.t=Date.now();
  if(aval.edita){Object.assign(aval.edita,dados);mexeu("diario",aval.edita)}
- else{const d=aval.de||{};const novo={id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados};diario.push(novo);mexeu("diario",novo);
+ else{let d=aval.de||{};if(!aval.de){const k=norm(titulo);d=escolhido||Object.values(DATA.filmes||{}).find(f=>norm(f.titulo)===k)||{}}const novo={id:uid(),criado:Date.now(),titulo,cinema:d.cinema||"",cartaz:d.cartaz||"",url:d.url||"",...dados};diario.push(novo);mexeu("diario",novo);
   if(aval.de){escolhas=escolhas.filter(x=>x.id!==aval.de.id);gravar("escolhas",escolhas);badge();mexeu("escolha",aval.de,true)}}
  gravar("diario",diario);$("rdlg").close();
  if(aval.de){irPara("diario")}else verDiario()});
