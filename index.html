@@ -161,6 +161,9 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .where .wc{font:700 13px "Libre Franklin",sans-serif;display:flex;align-items:center;gap:6px;margin-bottom:4px}
 .where .dot{width:12px;height:12px;border-radius:3px;background:var(--p)}
 .slots{display:flex;flex-wrap:wrap;gap:6px}
+.where .wc small{font-weight:400;color:#6d5557}
+.wd{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;align-items:center;margin-top:6px}
+.wd>span{font:700 12.5px "Libre Franklin",sans-serif;color:#6d5557}
 .slots button{font:700 13px "Courier Prime",monospace;min-height:40px;padding:0 10px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
 .nowhere{color:var(--mute);font-size:14px;margin:6px 0 8px}
 .sug{display:grid;gap:4px;margin-top:6px;max-height:230px;overflow-y:auto}
@@ -368,16 +371,22 @@ function alternarDesejo(f){if(!f||!f.titulo)return;const ja=desejoDe(f.titulo);
  if(ja){desejos=desejos.filter(x=>x.id!==ja.id);mexeu("desejo",ja,true)}
  else{const novo={id:uid(),criado:Date.now(),t:Date.now(),titulo:f.titulo,cartaz:f.cartaz||"",url:f.url||"",sub:f.sub||(f.realizador?"de "+f.realizador:"")};desejos.push(novo);mexeu("desejo",novo)}
  gravar("desejos",desejos);badge()}
+const WABERTO=new Set();
 function verDesejos(){
  if(!desejos.length){$("wlist").innerHTML='<div class="empty">Ainda não tens desejos. Procura um filme aqui em cima, ou toca no ♡ de um filme no Cartaz.</div>';return}
  const l=desejos.map(x=>({x,ss:onde(x.titulo)})).sort((a,b)=>(b.ss.length>0)-(a.ss.length>0)||b.x.criado-a.x.criado);
  $("wlist").innerHTML=l.map(({x,ss})=>{const por={};for(const s of ss)(por[s.cinema]=por[s.cinema]||[]).push(s);
-  const w=Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);return `<div style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)}</div><div class="slots">${arr.slice(0,6).map(s=>`<button data-ses="${s.i}">${esc(dia(s.data).curto)} · ${esc(s.hora)}</button>`).join("")}${arr.length>6?`<span class="nowhere">+${arr.length-6}</span>`:""}</div></div>`}).join("");
+  const todas=WABERTO.has(x.id);let escondidas=0;
+  const w=Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);const ver=todas?arr:arr.slice(0,3);escondidas+=arr.length-ver.length;
+   const dias={};for(const s of ver)(dias[s.data]=dias[s.data]||[]).push(s);
+   return `<div style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)} <small>· ${arr.length} ${arr.length===1?"sessão":"sessões"}</small></div>${Object.entries(dias).map(([d,l])=>`<div class="wd"><span>${esc(dia(d).curto)}</span><div class="slots">${l.map(s=>`<button data-ses="${s.i}" aria-label="${esc(dia(d).curto)} às ${esc(s.hora)}">${esc(s.hora)}</button>`).join("")}</div></div>`).join("")}</div>`}).join("");
+  const mais=todas?`<button class="mini-btn ghost" data-wall="${esc(x.id)}">Mostrar menos</button>`:escondidas?`<button class="mini-btn" data-wall="${esc(x.id)}">Ver todas as sessões (${ss.length})</button>`:"";
   return `<article class="pv" style="--p:${ss.length?"var(--accent)":"var(--line)"}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
   <h3 class="t">${esc(x.titulo)}</h3>${x.sub?`<p class="cin">${esc(x.sub)}</p>`:""}
   ${ss.length?`<div class="where">${w}</div>`:`<p class="nowhere">Ainda não está em nenhum dos teus cinemas. A app procura todos os dias.</p>`}
-  <div class="acts" style="margin-top:10px"><button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar dos desejos</button></div></div></article>`}).join("")}
-$("wlist").addEventListener("click",e=>{const s=e.target.closest("[data-ses]"),r=e.target.closest("[data-wrm]");
+  <div class="acts" style="margin-top:10px">${mais}<button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar dos desejos</button></div></div></article>`}).join("")}
+$("wlist").addEventListener("click",e=>{const s=e.target.closest("[data-ses]"),r=e.target.closest("[data-wrm]"),a=e.target.closest("[data-wall]");
+ if(a){const id=a.dataset.wall;WABERTO.has(id)?WABERTO.delete(id):WABERTO.add(id);verDesejos();return}
  if(s)abrirSessao(s.dataset.ses);
  if(r){const x=desejos.find(y=>y.id===r.dataset.wrm);if(x){desejos=desejos.filter(y=>y.id!==x.id);gravar("desejos",desejos);mexeu("desejo",x,true);badge();verDesejos()}}});
 let DSUG=[],tD=null,pD=0;
