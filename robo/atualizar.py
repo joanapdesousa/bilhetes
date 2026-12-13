@@ -391,26 +391,48 @@ def trindade(c):
             c.sessao("tri", d, s["time"]["start"], chave, extra)
 
 
-# ---------- NOS (qualquer sala): só os filmes em cartaz, sem sessões ----------
+# ---------- NOS Colombo, sala IMAX ----------
+COLOMBO = "e0ea3044-4a1b-46b1-bca2-69fd8eae16d7"
+
+
 def nos(c):
     base = "https://www.cinemas.nos.pt"
-    j = get(base + "/graphql/execute.json/cinemas/getMoviesInTheatersBigBanner").json()
-    vistos = set()
-    for f in j["data"]["movieList"]["items"]:
-        if not f.get("intheaters"):
+    gq = base + "/graphql/execute.json/cinemas/"
+    filmes = {}
+    for q in ("getMoviesByFormat;format=imax", "getMoviesInTheatersBigBanner"):
+        try:
+            for f in get(gq + q).json()["data"]["movieList"]["items"]:
+                filmes.setdefault(f.get("aggregateformatnumber") or f["uuid"], f)
+        except Exception:
+            traceback.print_exc()
+    for agg, f in filmes.items():
+        try:
+            j = get(base + "/bin/cinemas/render/getMovieSessions.getMovieSessionsAggregator.json",
+                    params={"aggregateMovieId": agg}).json()
+        except Exception:
+            continue
+        sess = []
+        for d in j.get("days") or []:
+            for t in d.get("theaters") or []:
+                if t.get("theaterId") != COLOMBO:
+                    continue
+                for x in t.get("sessions") or []:
+                    if (x.get("format") or "").lower() != "imax" and "imax" not in (x.get("description") or "").lower():
+                        continue
+                    data = dt.date.fromisoformat(x["operationalDate"][:10])
+                    hora = x["time"][:5]
+                    if hora < "05:00":  # sessões depois da meia-noite contam para o dia seguinte
+                        data += dt.timedelta(days=1)
+                    sess.append((data, hora))
+        if not sess:
             continue
         titulo = limpo(re.sub(r"\s*\((VP|VO|IMAX|4DX|3D)[^)]*\)\s*$", "", f.get("aggregatetitle") or f["title"], flags=re.I))
-        if titulo.lower() in vistos:
-            continue
-        vistos.add(titulo.lower())
-        chave = "nos:" + f["uuid"]
+        chave = "nos:" + agg
         url = urljoin(base, f.get("detailurl") or "/filmes")
         img = (f.get("portraitimages") or {}).get("path") or ""
-        info = [x for x in [f.get("genre"), f"{f['duration']} min" if f.get("duration") else "",
+        info = [x for x in ["IMAX", f"{f['duration']} min" if f.get("duration") else "",
                             (f.get("classification") or "").replace("M", "M/", 1)] if x]
-        c.filme(chave, titulo=titulo, realizador=limpo((f.get("director") or "").replace(", ", " & ")),
-                cartaz=("https:" + img) if img.startswith("//") else img, info=info, url=url)
-        sin = c.sinopse_em_cache(chave)
+        sin = curto(BeautifulSoup(f.get("synopsis") or "", "html.parser").get_text(" ")) or c.sinopse_em_cache(chave)
         if not sin:
             try:
                 b = sopa(url).select_one(".movie-detail__content__synopsis")
@@ -420,9 +442,10 @@ def nos(c):
                     sin = curto(b.get_text(" "))
             except Exception:
                 sin = ""
-        c.filmes[chave]["sinopse"] = sin
-        c.cartaz.append(chave)
-
+        c.filme(chave, titulo=titulo, realizador=limpo((f.get("director") or "").replace(", ", " & ")),
+                cartaz=("https:" + img) if img.startswith("//") else img, info=info, url=url, sinopse=sin)
+        for data, hora in sorted(set(sess)):
+            c.sessao("nos", data, hora, chave)
 
 CINEMAS = {"cin": cinemateca, "ide": ideal, "nim": nimas, "sjo": sao_jorge,
            "bat": batalha, "tri": trindade, "nos": nos}
