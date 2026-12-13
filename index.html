@@ -285,7 +285,7 @@ function porVer(){const l=[...escolhas].sort((a,b)=>(a.data||"9999")+(a.hora||""
  $("pvlist").innerHTML=l.map(x=>{const c=cinema(x.cinema);const passou=x.data&&(x.data<hoje||(x.data===hoje&&x.hora<agora));
   return `<article class="pv" style="--p:${c.p}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
   ${passou?'<span class="past">JÁ PASSOU · JÁ VISTE?</span>':""}<h3 class="t">${esc(x.titulo)}</h3>
-  <p class="when">${x.data?esc(dia(x.data).longo+", "+x.hora):"Sala e hora à escolha"}</p>
+  <p class="when">${x.data?esc(dia(x.data).longo+", às "+x.hora):"Sala e hora à escolha"}</p>
   <p class="cin">${esc(c.nm)}${c.no?" · bilhete "+esc(c.no):""}</p>
   <div class="acts"><button class="mini-btn red" data-vi="${esc(x.id)}">Já vi ★</button><button class="mini-btn ghost" data-rm="${esc(x.id)}">Tirar</button></div></div></article>`}).join("")}
 $("pvlist").addEventListener("click",e=>{const v=e.target.closest("[data-vi]"),r=e.target.closest("[data-rm]");
