@@ -158,10 +158,19 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
 .dsrch input{width:100%;font:16px "Libre Franklin",sans-serif;min-height:48px;border-radius:12px;border:2px solid var(--line);background:var(--card);color:var(--ink);padding:0 14px}
 .dsrch .sug{position:absolute;left:0;right:0;top:calc(100% + 4px);z-index:8;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 10px 24px rgba(0,0,0,.18)}
 .where{margin-top:8px;display:grid;gap:8px}
-.where .wc{font:700 13px "Libre Franklin",sans-serif;display:flex;align-items:center;gap:6px;margin-bottom:4px}
-.where .dot{width:12px;height:12px;border-radius:3px;background:var(--p)}
+.wcin .wc{font:700 15px "Libre Franklin",sans-serif;display:flex;align-items:center;gap:6px;margin-bottom:4px}
+.wcin .dot{width:14px;height:14px;border-radius:3px;background:var(--p);border:1.5px solid #2a1215}
+.wish{cursor:pointer}
+.onde-sim{font-weight:700;color:var(--accent);font-size:14px;margin:6px 0 8px}
+.wbig{max-height:85vh;overflow-y:auto}
+.wbig .wsub{font-size:14px;opacity:.8}
+.wbig .wres{font-weight:700}
+.wcin{margin-top:14px;padding-top:12px;border-top:1px solid rgba(42,18,21,.2)}
+.wbig .slots button{background:rgba(255,255,255,.55);color:#2a1215;border-color:#2a1215}
+.wbig .wd>span,.wbig .wc small{color:#4a2a2e}
+.wdica{font-size:13px;opacity:.8;margin-top:12px!important}
 .slots{display:flex;flex-wrap:wrap;gap:6px}
-.where .wc small{font-weight:400;color:#6d5557}
+.wcin .wc small{font-weight:400;color:#6d5557}
 .wd{display:grid;grid-template-columns:78px minmax(0,1fr);gap:8px;align-items:center;margin-top:6px}
 .wd>span{font:700 12.5px "Libre Franklin",sans-serif;color:#6d5557}
 .slots button{font:700 13px "Courier Prime",monospace;min-height:40px;padding:0 10px;border-radius:8px;border:2px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;white-space:nowrap}
@@ -253,6 +262,14 @@ body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   <p id="dw"></p>
   <p id="dc"></p>
   <div class="row"><a class="btn" id="send" target="_blank" rel="noopener">Avisar no WhatsApp</a><button class="btn ghost" id="cancel">Ainda não</button></div>
+</div></dialog>
+<dialog id="wdlg"><div class="big wbig">
+  <div class="no">♡ DESEJO</div>
+  <h3 id="wdt"></h3>
+  <p id="wds" class="wsub"></p>
+  <p id="wdr" class="wres"></p>
+  <div id="wdc"></div>
+  <div class="row"><button class="btn ghost" type="button" id="wdclose">Fechar</button></div>
 </div></dialog>
 <div class="toast" id="toast"><span>Bilhete carimbado.</span><button id="undo">Desfazer</button></div>
 <script src="config.js?v=4"></script>
@@ -371,24 +388,27 @@ function alternarDesejo(f){if(!f||!f.titulo)return;const ja=desejoDe(f.titulo);
  if(ja){desejos=desejos.filter(x=>x.id!==ja.id);mexeu("desejo",ja,true)}
  else{const novo={id:uid(),criado:Date.now(),t:Date.now(),titulo:f.titulo,cartaz:f.cartaz||"",url:f.url||"",sub:f.sub||(f.realizador?"de "+f.realizador:"")};desejos.push(novo);mexeu("desejo",novo)}
  gravar("desejos",desejos);badge()}
-const WABERTO=new Set();
+function sessoesHtml(ss){const por={};for(const s of ss)(por[s.cinema]=por[s.cinema]||[]).push(s);
+ return Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);const dias={};for(const s of arr)(dias[s.data]=dias[s.data]||[]).push(s);
+  return `<div class="wcin" style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)} <small>· ${esc(c.no)} · ${arr.length} ${arr.length===1?"sessão":"sessões"}</small></div>${Object.entries(dias).map(([d,l])=>`<div class="wd"><span>${esc(dia(d).curto)}</span><div class="slots">${l.map(s=>`<button type="button" data-ses="${s.i}" aria-label="${esc(dia(d).curto)} às ${esc(s.hora)}">${esc(s.hora)}</button>`).join("")}</div></div>`).join("")}</div>`}).join("")}
+function resumo(ss){const n=new Set(ss.map(s=>s.cinema)).size;return ss.length?`Em ${n} ${n===1?"cinema":"cinemas"} · ${ss.length} ${ss.length===1?"sessão":"sessões"}`:"Ainda não está nos teus cinemas"}
 function verDesejos(){
  if(!desejos.length){$("wlist").innerHTML='<div class="empty">Ainda não tens desejos. Procura um filme aqui em cima, ou toca no ♡ de um filme no Cartaz.</div>';return}
  const l=desejos.map(x=>({x,ss:onde(x.titulo)})).sort((a,b)=>(b.ss.length>0)-(a.ss.length>0)||b.x.criado-a.x.criado);
- $("wlist").innerHTML=l.map(({x,ss})=>{const por={};for(const s of ss)(por[s.cinema]=por[s.cinema]||[]).push(s);
-  const todas=WABERTO.has(x.id);let escondidas=0;
-  const w=Object.entries(por).map(([cid,arr])=>{const c=cinema(cid);const ver=todas?arr:arr.slice(0,3);escondidas+=arr.length-ver.length;
-   const dias={};for(const s of ver)(dias[s.data]=dias[s.data]||[]).push(s);
-   return `<div style="--p:${c.p}"><div class="wc"><span class="dot"></span>${esc(c.nm)} <small>· ${arr.length} ${arr.length===1?"sessão":"sessões"}</small></div>${Object.entries(dias).map(([d,l])=>`<div class="wd"><span>${esc(dia(d).curto)}</span><div class="slots">${l.map(s=>`<button data-ses="${s.i}" aria-label="${esc(dia(d).curto)} às ${esc(s.hora)}">${esc(s.hora)}</button>`).join("")}</div></div>`).join("")}</div>`}).join("");
-  const mais=todas?`<button class="mini-btn ghost" data-wall="${esc(x.id)}">Mostrar menos</button>`:escondidas?`<button class="mini-btn" data-wall="${esc(x.id)}">Ver todas as sessões (${ss.length})</button>`:"";
-  return `<article class="pv" style="--p:${ss.length?"var(--accent)":"var(--line)"}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
+ $("wlist").innerHTML=l.map(({x,ss})=>`<article class="pv wish" style="--p:${ss.length?"var(--accent)":"var(--line)"}"><div class="bar"></div>${poster(x.cartaz,x.titulo)}<div class="in">
   <h3 class="t">${esc(x.titulo)}</h3>${x.sub?`<p class="cin">${esc(x.sub)}</p>`:""}
-  ${ss.length?`<div class="where">${w}</div>`:`<p class="nowhere">Ainda não está em nenhum dos teus cinemas. A app procura todos os dias.</p>`}
-  <div class="acts" style="margin-top:10px">${mais}<button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar dos desejos</button></div></div></article>`}).join("")}
-$("wlist").addEventListener("click",e=>{const s=e.target.closest("[data-ses]"),r=e.target.closest("[data-wrm]"),a=e.target.closest("[data-wall]");
- if(a){const id=a.dataset.wall;WABERTO.has(id)?WABERTO.delete(id):WABERTO.add(id);verDesejos();return}
- if(s)abrirSessao(s.dataset.ses);
- if(r){const x=desejos.find(y=>y.id===r.dataset.wrm);if(x){desejos=desejos.filter(y=>y.id!==x.id);gravar("desejos",desejos);mexeu("desejo",x,true);badge();verDesejos()}}});
+  <p class="${ss.length?"onde-sim":"nowhere"}">${esc(resumo(ss))}</p>
+  <div class="acts" style="margin-top:10px"><button class="mini-btn" data-wver="${esc(x.id)}">${ss.length?"Ver cinemas e sessões":"Ver detalhes"}</button><button class="mini-btn ghost" data-wrm="${esc(x.id)}">Tirar</button></div></div></article>`).join("")}
+function abrirDesejo(id){const x=desejos.find(y=>y.id===id);if(!x)return;const ss=onde(x.titulo);
+ $("wdt").textContent=x.titulo;$("wds").textContent=x.sub||"";$("wdr").textContent=resumo(ss);
+ $("wdc").innerHTML=ss.length?sessoesHtml(ss)+'<p class="wdica">Toca numa hora para escolher essa sessão.</p>':'<p>Este filme ainda não tem sessões em nenhum dos teus cinemas. A app procura todos os dias e, quando aparecer, fica aqui com os cinemas e as horas.</p>';
+ try{$("wdlg").showModal()}catch(err){$("wdlg").setAttribute("open","")}}
+$("wlist").addEventListener("click",e=>{const v=e.target.closest("[data-wver]"),r=e.target.closest("[data-wrm]");
+ if(v){abrirDesejo(v.dataset.wver);return}
+ if(r){const x=desejos.find(y=>y.id===r.dataset.wrm);if(x){desejos=desejos.filter(y=>y.id!==x.id);gravar("desejos",desejos);mexeu("desejo",x,true);badge();verDesejos()}return}
+ const card=e.target.closest(".wish");if(card){const b=card.querySelector("[data-wver]");if(b)abrirDesejo(b.dataset.wver)}});
+$("wdc").addEventListener("click",e=>{const s=e.target.closest("[data-ses]");if(!s)return;$("wdlg").close();abrirSessao(s.dataset.ses)});
+$("wdclose").addEventListener("click",()=>$("wdlg").close());
 let DSUG=[],tD=null,pD=0;
 function mostrarD(l){DSUG=l;$("dsug").innerHTML=l.map((x,i)=>`<button type="button" role="option" data-s="${i}">${mini(x)}<span>${esc(x.titulo)}<small>${esc(x.sub)}</small></span></button>`).join("")}
 $("dq").addEventListener("input",()=>{const q=$("dq").value.trim();clearTimeout(tD);if(q.length<2){mostrarD([]);return}
@@ -484,7 +504,7 @@ strip();
 }
 
 /* ---------- versão nova? ---------- */
-const VERSAO="11";
+const VERSAO="12";
 async function haNova(){try{const t=await (await fetch("./?nv="+Date.now(),{cache:"no-store"})).text();const m=t.match(/const VERSAO="(\d+)"/);
  if(m&&m[1]!==VERSAO&&sessionStorage.recarregou!==m[1]){sessionStorage.recarregou=m[1];location.reload()}}catch(e){}}
 haNova();document.addEventListener("visibilitychange",()=>{if(!document.hidden)haNova()});
