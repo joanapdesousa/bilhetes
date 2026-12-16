@@ -1,40 +1,40 @@
 {
- "gerado": "2026-12-16T01:42+00:00",
+ "gerado": "2026-12-16T16:25+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-16T01:39+00:00",
+   "atualizado": "2026-12-16T16:23+00:00",
    "sessoes": 20
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-16T01:39+00:00",
+   "atualizado": "2026-12-16T16:23+00:00",
    "sessoes": 6
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-16T01:40+00:00",
+   "atualizado": "2026-12-16T16:23+00:00",
    "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-16T01:40+00:00",
+   "atualizado": "2026-12-16T16:23+00:00",
    "sessoes": 8
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-16T01:40+00:00",
+   "atualizado": "2026-12-16T16:23+00:00",
    "sessoes": 12
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-16T01:40+00:00",
-   "sessoes": 79
+   "atualizado": "2026-12-16T16:23+00:00",
+   "sessoes": 76
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-16T01:42+00:00",
-   "sessoes": 54
+   "atualizado": "2026-12-16T16:25+00:00",
+   "sessoes": 53
   }
  },
  "sessoes": [
@@ -292,8 +292,8 @@
   },
   {
    "cinema": "ide",
-   "data": "2026-12-22",
-   "hora": "16:30",
+   "data": "2026-12-21",
+   "hora": "14:00",
    "filme": "ideal:mem%c3%b3ria-de-rapariga",
    "extra": ""
   },
@@ -769,13 +769,6 @@
   {
    "cinema": "nos",
    "data": "2026-12-16",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-16",
    "hora": "17:00",
    "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
    "extra": ""
@@ -1203,27 +1196,6 @@
   {
    "cinema": "tri",
    "data": "2026-12-16",
-   "hora": "14:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-16",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-16",
-   "hora": "16:00",
-   "filme": "trindade:cavalo-selvagem-nove",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-16",
    "hora": "17:30",
    "filme": "trindade:fatherland",
    "extra": ""
@@ -1260,14 +1232,14 @@
    "cinema": "tri",
    "data": "2026-12-17",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-17",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1393,14 +1365,14 @@
    "cinema": "tri",
    "data": "2026-12-19",
    "hora": "16:00",
-   "filme": "trindade:cavalo-selvagem-nove",
+   "filme": "trindade:a-bola-negra",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-19",
    "hora": "16:00",
-   "filme": "trindade:a-bola-negra",
+   "filme": "trindade:cavalo-selvagem-nove",
    "extra": ""
   },
   {
@@ -1442,14 +1414,14 @@
    "cinema": "tri",
    "data": "2026-12-20",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-20",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1554,14 +1526,14 @@
    "cinema": "tri",
    "data": "2026-12-22",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-22",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1610,14 +1582,14 @@
    "cinema": "tri",
    "data": "2026-12-23",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-23",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -2195,7 +2167,7 @@
    "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnmjjothlytytyzflzc00nji1lwfhnzitymiznzk5ndzkzmrml2ltywdll2ltywdlxkeyxkfqcgdeqxvynjc1ntyymjg_v1_fmjpg_uy3306.jpg",
    "info": [
     "Ciclo \"Coups de Coeur\"",
-    "3h28 | M/12 | Cópia Restaurada"
+    "3h28 | M/6 | Cópia Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
   },
@@ -2639,17 +2611,6 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/cow-1783612285978/"
   },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
-   "info": [
-    "135 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
-  },
   "trindade:fatherland": {
    "titulo": "Fatherland",
    "realizador": "Paweł Pawlikowski",
@@ -2660,15 +2621,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
-  "trindade:cavalo-selvagem-nove": {
-   "titulo": "Cavalo Selvagem Nove",
-   "realizador": "Martin McDonagh",
-   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
    "info": [
-    "132 min"
+    "135 min",
+    "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:club-kid": {
    "titulo": "Club Kid",
@@ -2699,6 +2661,16 @@
     "145 min"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/dune-parte-iii"
+  },
+  "trindade:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
+   "info": [
+    "132 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
   },
   "trindade:gradiva": {
    "titulo": "Gradiva",
