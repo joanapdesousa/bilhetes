@@ -1,50 +1,43 @@
 {
- "gerado": "2026-12-18T11:42+00:00",
+ "gerado": "2026-12-19T11:09+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-18T11:40+00:00",
-   "sessoes": 19
+   "atualizado": "2026-12-19T11:07+00:00",
+   "sessoes": 18
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-18T11:40+00:00",
+   "atualizado": "2026-12-19T11:07+00:00",
    "sessoes": 11
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-18T11:42+00:00",
+   "atualizado": "2026-12-19T11:07+00:00",
    "sessoes": 65
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-18T11:42+00:00",
+   "atualizado": "2026-12-19T11:07+00:00",
    "sessoes": 8
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-18T11:42+00:00",
-   "sessoes": 9
+   "atualizado": "2026-12-19T11:07+00:00",
+   "sessoes": 8
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-18T11:42+00:00",
-   "sessoes": 63
+   "atualizado": "2026-12-19T11:08+00:00",
+   "sessoes": 61
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-18T11:42+00:00",
-   "sessoes": 46
+   "atualizado": "2026-12-19T11:09+00:00",
+   "sessoes": 42
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-18",
-   "hora": "21:15",
-   "filme": "batalha:a-matter-of-life-and-death-1784374292678",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-19",
@@ -103,34 +96,6 @@
   },
   {
    "cinema": "cin",
-   "data": "2026-12-18",
-   "hora": "15:30",
-   "filme": "cinemateca:20600",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-18",
-   "hora": "19:00",
-   "filme": "cinemateca:20583",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-18",
-   "hora": "19:30",
-   "filme": "cinemateca:20639",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-18",
-   "hora": "21:30",
-   "filme": "cinemateca:20584",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
    "data": "2026-12-19",
    "hora": "11:00",
    "filme": "cinemateca:20563",
@@ -141,6 +106,27 @@
    "data": "2026-12-19",
    "hora": "15:00",
    "filme": "cinemateca:20564",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-19",
+   "hora": "18:00",
+   "filme": "cinemateca:20585",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-19",
+   "hora": "19:30",
+   "filme": "cinemateca:20603",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-19",
+   "hora": "21:30",
+   "filme": "cinemateca:20618",
    "extra": ""
   },
   {
@@ -236,13 +222,6 @@
   },
   {
    "cinema": "ide",
-   "data": "2026-12-18",
-   "hora": "14:00",
-   "filme": "ideal:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
    "data": "2026-12-19",
    "hora": "21:15",
    "filme": "ideal:gradiva",
@@ -312,38 +291,10 @@
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-18",
-   "hora": "13:30",
-   "filme": "nimas:stromboli-1950",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-18",
-   "hora": "15:30",
-   "filme": "nimas:victor-como-toda-a-gente-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-18",
-   "hora": "17:15",
-   "filme": "nimas:a-casa-encantada-1945",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-18",
-   "hora": "19:30",
-   "filme": "nimas:m-butterfly-1993",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-18",
-   "hora": "21:30",
-   "filme": "nimas:gradiva-2026",
+   "cinema": "ide",
+   "data": "2026-12-25",
+   "hora": "14:00",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
@@ -767,31 +718,38 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-18",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-02",
+   "hora": "11:00",
+   "filme": "nimas:sacanas-sem-lei-2009",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-18",
-   "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-02",
+   "hora": "14:00",
+   "filme": "nimas:espectadores-2024",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-18",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-02",
+   "hora": "16:00",
+   "filme": "nimas:o-leopardo-1963",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-18",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-02",
+   "hora": "19:30",
+   "filme": "nimas:lilith-e-o-seu-destino-1964",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-02",
+   "hora": "21:45",
+   "filme": "nimas:a-mosca-1986",
    "extra": ""
   },
   {
@@ -1146,69 +1104,6 @@
   },
   {
    "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "16:00",
-   "filme": "trindade:naza",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "17:00",
-   "filme": "trindade:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "19:00",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "19:30",
-   "filme": "trindade:chungking-express",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-18",
-   "hora": "21:30",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
    "data": "2026-12-19",
    "hora": "14:30",
    "filme": "trindade:fatherland",
@@ -1330,14 +1225,14 @@
    "cinema": "tri",
    "data": "2026-12-21",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:cavalo-selvagem-nove",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-21",
    "hora": "14:30",
-   "filme": "trindade:cavalo-selvagem-nove",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1504,8 +1399,57 @@
   {
    "cinema": "tri",
    "data": "2026-12-25",
+   "hora": "16:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "16:00",
+   "filme": "trindade:o-convite",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
    "hora": "17:30",
    "filme": "trindade:crianca-de-ferro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "18:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "19:30",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-25",
+   "hora": "21:30",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1588,54 +1532,6 @@
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20600": {
-   "titulo": "Stranded",
-   "realizador": "Frank Borzage",
-   "sinopse": "STRANDED vem do período que Borzage passou na Warner, sem ser sempre capaz de fugir dos temas de “realismo social” que eram uma imagem de marca de estúdio. Com argumento de Delmer Daves, STRANDED tem Kay Francis como funcionária de uma organização que zela por desfavorecidos de vários tipos (sem-abrigo, órfãos, imigrantes explorados na construção civil) e vai-se ver envolvida numa história que mete a infiltração do…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1935 - 78 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20600"
-  },
-  "cinemateca:20583": {
-   "titulo": "Katei Nikki",
-   "realizador": "Hiroshi Shimizu",
-   "sinopse": "Adaptado de um romance da escritora Nobuko Yoshiya, o filme de Shimizu para a Shochiku é contemporâneo da adaptação realizada por Satsuo Yamamoto para a Toho, ilustrando a concorrência feroz dos estúdios. Mais livre do que a versão de Yamamoto, este “diário de família” de Shimizu aborda a questão do casamento por amor e por conveniência numa história protagonizada por homens: dois amigos de infância de diferentes…",
-   "cartaz": "",
-   "info": [
-    "Japão, 1938 - 99 min",
-    "Hiroshi Shimizu, a Luz do Movimento",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20583"
-  },
-  "cinemateca:20639": {
-   "titulo": "Linhas de Wellington",
-   "realizador": "Valeria Sarmiento",
-   "sinopse": "Em setembro de 1810, as tropas de Napoleão Bonaparte invadem Portugal pela terceira vez. O Exército anglo-português, liderado pelo general Wellington, desenvolve uma ampla operação com o objetivo de atrair o inimigo a Torres Vedras, onde Wellington mandou construir linhas fortificadas dificilmente transponíveis. É neste cenário que se desenham e se entrelaçam as histórias de várias personagens de diferentes…",
-   "cartaz": "",
-   "info": [
-    "Portugal, França, 2012 - 151 min",
-    "Paulo Branco Ou A Vã Glória De Produzir",
-    "Sala Luís de Pina"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20639"
-  },
-  "cinemateca:20584": {
-   "titulo": "Anma To Onna",
-   "realizador": "Hiroshi Shimizu",
-   "sinopse": "É um cume da arte de Shimizu, um dos seus filmes termais, em que o drama é em boa medida elidido, a narrativa estilhaçada, o lirismo avassalador. Caso transparente da poesia do cineasta, feita de emoções, sensações, delicadeza, movimento, ANMA TO ONNA parte da história do encontro ocasional de uma série de personagens durante uma estadia primaveril numa remota estância de montanha, onde acontecem roubos…",
-   "cartaz": "",
-   "info": [
-    "Japão, 1938 - 66 min",
-    "Hiroshi Shimizu, a Luz do Movimento",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20584"
-  },
   "cinemateca:20563": {
    "titulo": "Cinema Fora da Câmara",
    "realizador": "",
@@ -1645,7 +1541,7 @@
     "Cinemateca Júnior | Sábados em Família",
     "Biblioteca da Cinemateca"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20563&ciclo=2136"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20563"
   },
   "cinemateca:20564": {
    "titulo": "Singin' in The Rain",
@@ -1657,7 +1553,43 @@
     "Cinemateca Júnior | Sábados em Família",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20564&ciclo=2136"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20564"
+  },
+  "cinemateca:20585": {
+   "titulo": "Kodomo No Shiki: Haru-Natsu No Maki | Kodomo No Shiki: Aki-Fuyu No Maki",
+   "realizador": "Hiroshi Shimizu",
+   "sinopse": "Novo díptico, ou filme em dois capítulos, KODOMO NO SHIKI é uma sequela de KAZE NO NAKA NO KODOMO (“CRIANÇAS AO VENTO”). Igualmente baseado num romance de Joji Tsubota, prossegue o retrato das aventuras e agruras das vidas de Zenta, Sanpei e das suas famílias ao longo de um ano de tempos difíceis. O capítulo “PRIMAVERA, VERÃO” centra-se nos acontecimentos que rodeiam a doença do pai das crianças. O capítulo…",
+   "cartaz": "",
+   "info": [
+    "Japão, 1939 - 70 min + 71 min (141 min)",
+    "Hiroshi Shimizu, a Luz do Movimento",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20585"
+  },
+  "cinemateca:20603": {
+   "titulo": "Living On Velvet",
+   "realizador": "Frank Borzage",
+   "sinopse": "Esta história do encontro entre um aviador traumatizado pela “culpa de sobrevivente” (foi o único a sair vivo de um acidente em que morreu toda a sua família) e uma socialite é, considera Dumont, “o filme mais original e pessoal” do período de Borzage na Warner. Com um embalo narrativo romanesco, cheio de complexidades psicológicas (o death wish do aviador), está também repleto de simbologia tipicamente borzageana…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1935 - 75 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala Luís de Pina"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20603"
+  },
+  "cinemateca:20618": {
+   "titulo": "The Song of Love",
+   "realizador": "Chester Franklin, Frances Marion, Frank Borzage",
+   "sinopse": "Um filme de produção acidentada, em que Borzage devia filmar a vedeta Norma Talmadge a partir de (mais um) argumento de Frances Marion que contava uma história de aventuras exóticas no norte de África, envolvendo uma dançarina (Talmadge), tribos berberes e um legionário francês (Schildkraut). Apesar de não ser um projeto pessoal, Borzage empenhou todo o seu profissionalismo (escolheu os cenários e os atores,…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1923 - 96 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20618"
   },
   "cinemateca:20624": {
    "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
@@ -1859,59 +1791,6 @@
    "info": [],
    "url": "https://nitratofilmes.com/filmes/a-bola-negra/"
   },
-  "nimas:stromboli-1950": {
-   "titulo": "Stromboli",
-   "realizador": "Roberto Rossellini",
-   "sinopse": "Karen é uma refugiada. De modo a poder ficar em Itália, ela casa-se com um marinheiro da ilha de Stromboli, na Sicília. Rapidamente, o facto de ambos terem mentalidades diferentes cria conflitos entre o casal. Odiada pelos habitantes da ilha e praticamente ignorada pelo marido, Karen procura forças para sobreviver nesse contexto. Este é o filme que marca a primeira colaboração entre Rossellini e Ingrid Bergman.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/stromboli.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "Drama | 1h21 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/stromboli-1950"
-  },
-  "nimas:victor-como-toda-a-gente-2026": {
-   "titulo": "Victor como Toda a Gente",
-   "realizador": "Pascal Bonitzer",
-   "sinopse": "Mergulhado na obra de Victor Hugo, o actor Robert Zucchini tenta definir o seu lugar entre o palco e a vida, entre a matéria das palavras e o mundo contemporâneo. Todas as noites, ele enche uma sala parisiense que só o quer ouvir recitar o clássico francês. O reaparecimento da filha, com quem perdera contacto, cria uma brecha emocional na sua melancolia quotidiana. Entre o palco e a vida, o novo filme de Pascal…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/victor_como_toda_a_gente_poster_digital.jpg",
-   "info": [
-    "1h29 | M/12"
-   ],
-   "url": "https://medeiafilmes.com/filmes/victor-como-toda-a-gente-2026"
-  },
-  "nimas:a-casa-encantada-1945": {
-   "titulo": "A Casa Encantada",
-   "realizador": "Alfred Hitchcock",
-   "sinopse": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/211.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "1h58 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/a-casa-encantada-1945"
-  },
-  "nimas:m-butterfly-1993": {
-   "titulo": "M. Butterfly",
-   "realizador": "David Cronenberg",
-   "sinopse": "Rodado em parte na China, com Jeremy Irons, este é um filme sobre a origem ‘mental’ do desejo da sensualidade, escreveu Gianni Canova, um filme feito de cores luxuriantes, máscaras e subtis enganos. Transforma-se o amador na cousa amada.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bodhhmgewogetndjjmi00owq1lthlzjitntk3y2izzthlnjdkxkeyxkfqcgdeqxvymta0mju0ng_v1_fmjpg_ux838.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "1h 41min | M/16 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/m-butterfly-1993"
-  },
-  "nimas:gradiva-2026": {
-   "titulo": "Gradiva",
-   "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
-   "info": [
-    "2h25 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
-  },
   "nimas:stalker-1979": {
    "titulo": "Stalker",
    "realizador": "Andrei Tarkovsky",
@@ -1997,6 +1876,16 @@
     "Drama | 1h22 | M/12"
    ],
    "url": "https://medeiafilmes.com/filmes/fatherland-2026"
+  },
+  "nimas:gradiva-2026": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
+   "info": [
+    "2h25 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
   },
   "nimas:you-can-see-everything-2026": {
    "titulo": "You Can See Everything",
@@ -2159,6 +2048,17 @@
     "2h08 | M/12 | Cópia Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/um-crime-no-expresso-do-oriente-1974"
+  },
+  "nimas:a-casa-encantada-1945": {
+   "titulo": "A Casa Encantada",
+   "realizador": "Alfred Hitchcock",
+   "sinopse": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/211.jpg",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "1h58 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-casa-encantada-1945"
   },
   "nimas:memorias-do-carcere-2026": {
    "titulo": "Memórias do Cárcere",
@@ -2358,6 +2258,50 @@
    ],
    "url": "https://medeiafilmes.com/filmes/o-espelho-1974"
   },
+  "nimas:sacanas-sem-lei-2009": {
+   "titulo": "Sacanas Sem Lei",
+   "realizador": "Quentin Tarantino",
+   "sinopse": "Durante a II Guerra Mundial assistem-se a corajosas lutas: do tenente Aldo Raine (Brad Pitt), conhecido como Aldo, o Apache, especialista nos escalpes e líder dos Sacanas, um grupo de soldados americanos escolhidos para espalhar o terror entre os nazis, eliminando-os com especial requinte; de Bridget von Hammersmark (Diane Kruger), uma famosa actriz alemã que na verdade colabora com a Resistência Francesa; e de…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/inglourious-basterds-md-web.jpg",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "2h33 | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009"
+  },
+  "nimas:o-leopardo-1963": {
+   "titulo": "O Leopardo",
+   "realizador": "Luchino Visconti",
+   "sinopse": "Recriação nostálgica, dramática e opulente dos anos tumultuosos da Unificação italiana, quando a aristocracia perdeu o seu poder e as classes médias se uniram para criar uma Itália democrática. Burt Lancaster interpreta um príncipe envelhecido que observa a decadência da sua cultura e fortuna perante a ascensão de uma nova geração, representada pelo seu sobrinho arrivista (Alain Delon) e a sua bela noiva (Claudia…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/53f7a1606f1eff08f926a7edece18d3d.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, História | 3h05 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/o-leopardo-1963"
+  },
+  "nimas:lilith-e-o-seu-destino-1964": {
+   "titulo": "Lilith e o Seu Destino",
+   "realizador": "Robert Rossen",
+   "sinopse": "Regressado da Guerra da Coreia, Vincent (Warren Beatty), procura trabalho numa clínica psiquiátrica de luxo em Maryland. Aí conhece uma jovem e sedutora rapariga que sofre de esquizofrenia, Lilith (Jean Seberg). À medida que mergulha no seu mundo privado, Vincent vai-se deixando fascinar por Lilith. Adaptação do romance de J.R. Salamanca, o derradeiro filme de Rossen desdobra-se tanto no real como na fantasia,…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/lilith_8be3b14c.jpg",
+   "info": [
+    "Ciclo \"Coups de Coeur\"",
+    "Drama | 1h50 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/lilith-e-o-seu-destino-1964"
+  },
+  "nimas:a-mosca-1986": {
+   "titulo": "A Mosca",
+   "realizador": "David Cronenberg",
+   "sinopse": "Um cientista à beira de uma descoberta importante transforma-se numa mosca numa experiência que corre mal.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5botblntlintity2vhns00mja5ltllyzitmmqyngrjytayzwqxxkeyxkfqcgc_v1.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h36 | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-mosca-1986"
+  },
   "saojorge:o-natal-dos-festivais": {
    "titulo": "O Natal dos Festivais",
    "realizador": "",
@@ -2405,14 +2349,6 @@
     "61 min"
    ],
    "url": "https://cinemasaojorge.pt/evento/o-mundo-a-nossa-espera-8-anos/"
-  },
-  "batalha:a-matter-of-life-and-death-1784374292678": {
-   "titulo": "A Matter of Life and Death",
-   "realizador": "Michael Powell e Emeric Pressburger",
-   "sinopse": "Ambientado na Segunda Guerra Mundial, este drama romântico com elementos de fantasia acompanha um piloto britânico (David Niven) que, após saltar de um avião sem paraquedas, sobrevive devido a um erro administrativo no Além. Enquanto se apaixona por June (Kim Hunter), a operadora de rádio estadunidense a quem dirigiu as suas últimas palavras antes da queda, vê-se obrigado a defender o direito à vida e ao amor…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-matter-of-life-and-death-batalha.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/a-matter-of-life-and-death-1784374292678/"
   },
   "batalha:ernest-e-celestine-contos-de-inverno-1784289013633": {
    "titulo": "Especial Natal em Família: Ernest e Célestine: Contos de Inverno",
@@ -2478,16 +2414,6 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/cow-1783612285978/"
   },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
-   "info": [
-    "155 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
-  },
   "trindade:fatherland": {
    "titulo": "Fatherland",
    "realizador": "Paweł Pawlikowski",
@@ -2508,47 +2434,15 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/naza"
   },
-  "trindade:gradiva": {
-   "titulo": "Gradiva",
-   "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1794547903259-34c00753c348ea246bccdc8bfdb2e7d1935ae965-83fae.jpg",
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
    "info": [
-    "145 min",
-    "M/14"
+    "155 min"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/gradiva"
-  },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
-   "info": [
-    "135 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
-  },
-  "trindade:chungking-express": {
-   "titulo": "Chungking Express",
-   "realizador": "Wong Kar-Wai",
-   "sinopse": "Sob os neons da paisagem urbana de Hong Kong, duas histórias paralelas exploram a melancolia do amor perdido e a inocência das novas paixões. A primeira narrativa segue o agente 223, um polícia que projecta o seu destino numa colecção de latas de ananás cujo prazo de validade expira a 1 de Maio. Um encontro com uma mulher misteriosa que usa uma peruca loira arranca-o do estado de estagnação em que se encontra. A…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/chungking-express-5409a.jpg",
-   "info": [
-    "102 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/chungking-express"
-  },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
-   "info": [
-    "122 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
   "trindade:cavalo-selvagem-nove": {
    "titulo": "Cavalo Selvagem Nove",
@@ -2560,6 +2454,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
   },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
   "trindade:o-convite": {
    "titulo": "O Convite",
    "realizador": "Olivia Wilde",
@@ -2569,6 +2473,17 @@
     "107 min"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/o-convite"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+   "info": [
+    "135 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:o-dia-mais-curto-2026": {
    "titulo": "O Dia Mais Curto 2026",
@@ -2589,6 +2504,17 @@
     "119 min"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/everytime"
+  },
+  "trindade:gradiva": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1794547903259-34c00753c348ea246bccdc8bfdb2e7d1935ae965-83fae.jpg",
+   "info": [
+    "145 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/gradiva"
   },
   "trindade:anjos-caidos": {
    "titulo": "Anjos Caídos",
