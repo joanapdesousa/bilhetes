@@ -1,58 +1,44 @@
 {
- "gerado": "2026-12-20T11:19+00:00",
+ "gerado": "2026-12-21T13:40+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 13
+   "atualizado": "2026-12-21T13:39+00:00",
+   "sessoes": 16
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 16
+   "atualizado": "2026-12-21T13:39+00:00",
+   "sessoes": 6
   },
   "nim": {
-   "ok": false,
-   "atualizado": "2026-12-19T11:07+00:00",
-   "sessoes": 65,
-   "erro": "nenhuma sessão encontrada"
+   "ok": true,
+   "atualizado": "2026-12-21T13:39+00:00",
+   "sessoes": 65
   },
   "sjo": {
-   "ok": true,
+   "ok": false,
    "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 8
+   "sessoes": 8,
+   "erro": "nenhuma sessão encontrada"
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 9
+   "atualizado": "2026-12-21T13:39+00:00",
+   "sessoes": 7
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 52
+   "atualizado": "2026-12-21T13:39+00:00",
+   "sessoes": 44
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-20T11:19+00:00",
-   "sessoes": 38
+   "atualizado": "2026-12-21T13:40+00:00",
+   "sessoes": 34
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-20",
-   "hora": "11:15",
-   "filme": "batalha:its-a-wonderful-life-1784133511349",
-   "extra": ""
-  },
-  {
-   "cinema": "bat",
-   "data": "2026-12-20",
-   "hora": "17:15",
-   "filme": "batalha:a-raiz-do-coracao-1784134301563",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-23",
@@ -100,6 +86,27 @@
    "data": "2027-01-03",
    "hora": "19:15",
    "filme": "batalha:tokyo-godfathers-1783700786786",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-21",
+   "hora": "15:30",
+   "filme": "cinemateca:20619",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-21",
+   "hora": "19:00",
+   "filme": "cinemateca:20586",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-21",
+   "hora": "19:30",
+   "filme": "cinemateca:20615",
    "extra": ""
   },
   {
@@ -195,149 +202,44 @@
   },
   {
    "cinema": "ide",
-   "data": "2026-12-20",
-   "hora": "11:00",
-   "filme": "ideal:la-gradiva-1154730",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-20",
-   "hora": "14:00",
-   "filme": "ideal:minotaure-848700",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-20",
-   "hora": "16:45",
-   "filme": "ideal:vaterland-1437696",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-20",
-   "hora": "18:30",
-   "filme": "ideal:minotaure-848700",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
    "data": "2026-12-21",
    "hora": "14:00",
-   "filme": "ideal:memoire-de-fille-1514891",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-21",
-   "hora": "16:45",
-   "filme": "ideal:vaterland-1437696",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-21",
-   "hora": "18:30",
-   "filme": "ideal:minotaure-848700",
+   "filme": "ideal:mem%c3%b3ria-de-rapariga",
    "extra": ""
   },
   {
    "cinema": "ide",
    "data": "2026-12-21",
    "hora": "21:15",
-   "filme": "ideal:la-gradiva-1154730",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
    "cinema": "ide",
    "data": "2026-12-22",
    "hora": "14:00",
-   "filme": "ideal:la-gradiva-1154730",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-22",
-   "hora": "16:45",
-   "filme": "ideal:vaterland-1437696",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-22",
-   "hora": "18:30",
-   "filme": "ideal:minotaure-848700",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
    "cinema": "ide",
    "data": "2026-12-22",
    "hora": "21:15",
-   "filme": "ideal:club-kid-1585239",
+   "filme": "ideal:club-kid",
    "extra": ""
   },
   {
    "cinema": "ide",
    "data": "2026-12-23",
    "hora": "14:00",
-   "filme": "ideal:la-gradiva-1154730",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-23",
-   "hora": "16:45",
-   "filme": "ideal:vaterland-1437696",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-23",
-   "hora": "18:30",
-   "filme": "ideal:minotaure-848700",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
    "cinema": "ide",
    "data": "2026-12-23",
    "hora": "21:15",
-   "filme": "ideal:la-bola-negra-1422041",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-20",
-   "hora": "10:30",
-   "filme": "nimas:guerra-e-paz-1956",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-20",
-   "hora": "14:30",
-   "filme": "nimas:veludo-azul-1986",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-20",
-   "hora": "17:00",
-   "filme": "nimas:fatherland-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-20",
-   "hora": "19:00",
-   "filme": "nimas:gradiva-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-20",
-   "hora": "21:45",
-   "filme": "nimas:club-kid-2026",
+   "filme": "ideal:a-bola-negra",
    "extra": ""
   },
   {
@@ -726,31 +628,73 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-20",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-03",
+   "hora": "10:00",
+   "filme": "nimas:ludwig-luis-da-baviera-1973",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-20",
+   "cinema": "nim",
+   "data": "2027-01-03",
+   "hora": "14:30",
+   "filme": "nimas:a-desaparecida-1956",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-03",
+   "hora": "16:45",
+   "filme": "nimas:twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-03",
+   "hora": "19:15",
+   "filme": "nimas:irmaos-inseparaveis-1988",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-03",
+   "hora": "21:30",
+   "filme": "nimas:007-spectre-2015",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-04",
+   "hora": "13:00",
+   "filme": "nimas:a-morte-de-um-apostador-chines-1976",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-04",
+   "hora": "15:15",
+   "filme": "nimas:noites-brancas-1957",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-04",
    "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "filme": "nimas:o-homem-elefante-1980",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-20",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-04",
+   "hora": "19:30",
+   "filme": "nimas:espectadores-2024",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-20",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-04",
+   "hora": "21:30",
+   "filme": "nimas:uma-historia-de-violencia-2005",
    "extra": ""
   },
   {
@@ -989,118 +933,6 @@
    "data": "2026-12-30",
    "hora": "23:50",
    "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "10:00",
-   "filme": "saojorge:o-natal-dos-festivais",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "10:00",
-   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "11:00",
-   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "11:30",
-   "filme": "saojorge:amizade-com-sabor-a-doce-3-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "15:00",
-   "filme": "saojorge:o-nosso-maravilhoso-mundo-estranho-6-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "15:30",
-   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "16:30",
-   "filme": "saojorge:o-mundo-a-nossa-espera-8-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "sjo",
-   "data": "2026-12-20",
-   "hora": "17:00",
-   "filme": "saojorge:muu-mee-e-piu-0-3-anos",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "14:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "16:00",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "17:15",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "19:30",
-   "filme": "trindade:o-dia-mais-curto-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "21:15",
-   "filme": "trindade:everytime",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-20",
-   "hora": "21:30",
-   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
@@ -1414,16 +1246,39 @@
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20624": {
-   "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
+  "cinemateca:20619": {
+   "titulo": "Nugget Jim's Partner | The Gun Woman",
+   "realizador": "",
+   "sinopse": "NUGGET JIM’S PARTNER com Frank Borzage, Jack Farrell, Ann Little Estados Unidos, 1916 – 22 min THE GUN WOMAN com Texas Guinan, Ed Brady, Francis McDonald Estados Unidos, 1918 – 60 min filmes de Frank Borzage Duração total da projeção: 82 min / mudos, legendados eletronicamente em português | M/12 NUGGET JIM’S PARTNER é uma comédia sobre um homem de origens abastadas mas de família austera, que se farta da sua…",
+   "cartaz": "",
+   "info": [
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20619"
+  },
+  "cinemateca:20586": {
+   "titulo": "Nobuko",
+   "realizador": "Hiroshi Shimizu",
+   "sinopse": "Uma jovem desempoeirada professora rural muda-se para lecionar num colégio de raparigas em Tóquio, onde é posta a dar aulas de ginástica. Nobuko tem de enfrentar a rigidez da escola, incluindo uma perda de salário, o desagrado provocado pelo seu sotaque ou pela tia gerente de uma casa de geishas que começa por acolhê-la, mas também a troça e a agressividade das alunas. A mais mimada entre elas desafia-a…",
+   "cartaz": "",
+   "info": [
+    "Japão, 1940 - 90 min",
+    "Hiroshi Shimizu, a Luz do Movimento",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20586"
+  },
+  "cinemateca:20615": {
+   "titulo": "Day is Done | The Day I Met Caruso | A Ticket For Thaddeus",
    "realizador": "",
    "sinopse": "",
    "cartaz": "",
    "info": [
-    "Sessão especial",
+    "Frank Borzage – O Lugar Mais Sagrado",
     "Sala Luís de Pina"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20624&ciclo=2139"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20615"
   },
   "cinemateca:20631": {
    "titulo": "A Vira Páginas | The Dark Knot at The Center | Rio Infinito | Algumas Coisas que…",
@@ -1434,7 +1289,18 @@
     "O Dia Mais Curto",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631&ciclo=2144"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20631"
+  },
+  "cinemateca:20624": {
+   "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "",
+   "info": [
+    "Sessão especial",
+    "Sala Luís de Pina"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20624&ciclo=2139"
   },
   "cinemateca:20621": {
    "titulo": "Lucky Star",
@@ -1566,105 +1432,37 @@
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20566&ciclo=2152"
   },
-  "ideal:la-bola-negra-1422041": {
-   "titulo": "A Bola Negra",
-   "realizador": "",
-   "sinopse": "Passado em três épocas da história recente de Espanha - em 1932 durante a República, na Guerra Civil de 1937 e na Espanha contemporânea de 2017 - o filme acompanha um conjunto de vidas interligadas, centradas em três jovens homens, cujos ecos emocionais e políticos se vão revelando gradualmente. Prémio de melhor realização no Festival de Cannes 2026.",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/1422041_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/la-bola-negra-1422041/"
-  },
-  "ideal:club-kid-1585239": {
-   "titulo": "Club Kid",
-   "realizador": "",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/1585239_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/club-kid-1585239/"
-  },
-  "ideal:vaterland-1437696": {
-   "titulo": "Fatherland",
-   "realizador": "",
-   "sinopse": "Verão de 1949. De regresso a casa no auge da Guerra Fria após 16 anos de exílio nos Estados Unidos, o escritor Thomas Mann e a sua filha Erika iniciam uma viagem de carro pela Alemanha em ruínas, dividida entre o domínio americano e a ocupação soviética. Prémio de melhor realização no Festival de Cannes 2026.",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/1437696_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/vaterland-1437696/"
-  },
-  "ideal:la-gradiva-1154730": {
-   "titulo": "Gradiva",
-   "realizador": "",
-   "sinopse": "Entre as antigas ruínas de Pompeia, um grupo de adolescentes franceses numa viagem escolar a Nápoles, enfrenta a ansiedade e a euforia que antecedem a conclusão do ensino secundário.",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/1154730_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/la-gradiva-1154730/"
-  },
-  "ideal:memoire-de-fille-1514891": {
-   "titulo": "Memória de Rapariga",
-   "realizador": "",
-   "sinopse": "Durante uma sessão de autógrafos na Normandia, Annie Ernaux revisita as memórias do verão de 1958. Nesse verão, deixou a sua terra natal para trabalhar como monitora num campo de férias. Na primeira festa, o responsável dos monitores decide seduzi-la e iniciar a sua vida sexual. Annie, atraída por ele, deixa-se levar, numa experiência marcada por uma profunda ambivalência entre o desejo, a passividade e a perda de…",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/1514891_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/memoire-de-fille-1514891/"
-  },
-  "ideal:minotaure-848700": {
-   "titulo": "Minotauro",
-   "realizador": "",
-   "sinopse": "Quando Gleb, um bem-sucedido director de empresa, se vê cercado por crescentes pressões profissionais, por um mundo cada vez mais instável e pela descoberta da infidelidade da mulher, a vida meticulosamente organizada que construiu começa a desmoronar-se, numa espiral que o conduz inexoravelmente à violência. Grande Prémio do Júri no Festival de Cannes 2026.",
-   "cartaz": "https://filmspot.com.pt/images/filmes/posters/big/848700_pt.jpg",
-   "info": [],
-   "url": "https://filmspot.pt/filme/minotaure-848700/"
-  },
-  "nimas:guerra-e-paz-1956": {
-   "titulo": "Guerra e Paz",
-   "realizador": "King Vidor",
-   "sinopse": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnmjjothlytytyzflzc00nji1lwfhnzitymiznzk5ndzkzmrml2ltywdll2ltywdlxkeyxkfqcgdeqxvynjc1ntyymjg_v1_fmjpg_uy3306.jpg",
-   "info": [
-    "Ciclo \"Coups de Coeur\"",
-    "3h28 | M/6 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
-  },
-  "nimas:veludo-azul-1986": {
-   "titulo": "Veludo Azul",
-   "realizador": "David Lynch",
-   "sinopse": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/7hlgzjxlgyecs1mk3lsn3e72l5n.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 2h 01min | M/16 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/veludo-azul-1986"
-  },
-  "nimas:fatherland-2026": {
-   "titulo": "Fatherland",
-   "realizador": "Pawel Pawlikowski",
-   "sinopse": "Verão de 1949. De regresso a casa no auge da Guerra Fria, após 16 anos de exílio nos Estados Unidos, o escritor Thomas Mann e a sua filha Erika, actriz, escritora e piloto de rali, iniciam uma viagem de carro pela Alemanha em ruínas, dividida entre o domínio americano (Frankfurt) e a ocupação soviética (Weimar).",
-   "cartaz": "https://medeiafilmes.com/uploads/library/fatherland---cartaz-70x100cm.jpg",
-   "info": [
-    "Drama | 1h22 | M/12"
-   ],
-   "url": "https://medeiafilmes.com/filmes/fatherland-2026"
-  },
-  "nimas:gradiva-2026": {
+  "ideal:gradiva": {
    "titulo": "Gradiva",
    "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
-   "info": [
-    "2h25 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/159e294c-620e-7128-aecd-9907ef75dfe3.jpg",
+   "info": [],
+   "url": "https://www.cinemas.nos.pt/filmes/gradiva-1794080"
   },
-  "nimas:club-kid-2026": {
+  "ideal:club-kid": {
    "titulo": "Club Kid",
    "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
-   "info": [
-    "Comédia, Drama | 2h02 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/club-kid-cartaz-web-717x1024-1.png",
+   "info": [],
+   "url": "https://nitratofilmes.com/filmes/club-kid/"
+  },
+  "ideal:mem%c3%b3ria-de-rapariga": {
+   "titulo": "Memória de Rapariga",
+   "realizador": "Judith Godrèche",
+   "sinopse": "Annie Ernaux é convidada para a apresentação do seu último livro na cidade onde cresceu, Rouen. Esse convite leva-a a mergulhar no Verão de 1958, o ano em que",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-5-3.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/memoria-de-rapariga/"
+  },
+  "ideal:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/bola-negra-cartaz-web-1.png",
+   "info": [],
+   "url": "https://nitratofilmes.com/filmes/a-bola-negra/"
   },
   "nimas:you-can-see-everything-2026": {
    "titulo": "You Can See Everything",
@@ -1698,6 +1496,16 @@
     "1h17 | M/12"
    ],
    "url": "https://medeiafilmes.com/filmes/a-savana-e-a-montanha-2024"
+  },
+  "nimas:gradiva-2026": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
+   "info": [
+    "2h25 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
   },
   "nimas:helena-e-os-homens-1956": {
    "titulo": "Helena e os Homens",
@@ -1806,6 +1614,16 @@
    ],
    "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
   },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
+  },
   "nimas:lawrence-da-arabia-1962": {
    "titulo": "Lawrence da Arábia",
    "realizador": "David Lean",
@@ -1838,6 +1656,17 @@
     "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
    ],
    "url": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968"
+  },
+  "nimas:veludo-azul-1986": {
+   "titulo": "Veludo Azul",
+   "realizador": "David Lynch",
+   "sinopse": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/7hlgzjxlgyecs1mk3lsn3e72l5n.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h 01min | M/16 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/veludo-azul-1986"
   },
   "nimas:um-crime-no-expresso-do-oriente-1974": {
    "titulo": "Um Crime no Expresso do Oriente",
@@ -1950,6 +1779,16 @@
    ],
    "url": "https://medeiafilmes.com/filmes/relatorio-confidencial-1955"
   },
+  "nimas:fatherland-2026": {
+   "titulo": "Fatherland",
+   "realizador": "Pawel Pawlikowski",
+   "sinopse": "Verão de 1949. De regresso a casa no auge da Guerra Fria, após 16 anos de exílio nos Estados Unidos, o escritor Thomas Mann e a sua filha Erika, actriz, escritora e piloto de rali, iniciam uma viagem de carro pela Alemanha em ruínas, dividida entre o domínio americano (Frankfurt) e a ocupação soviética (Weimar).",
+   "cartaz": "https://medeiafilmes.com/uploads/library/fatherland---cartaz-70x100cm.jpg",
+   "info": [
+    "Drama | 1h22 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/fatherland-2026"
+  },
   "nimas:fallen-angels-anjos-caidos-1995": {
    "titulo": "Fallen Angels — Anjos Caídos",
    "realizador": "Wong Kar Wai",
@@ -1994,6 +1833,17 @@
     "Drama, Romance | 1h 36min | Cópia Restaurada 4K | M/16"
    ],
    "url": "https://medeiafilmes.com/filmes/happy-together-felizes-juntos-1997"
+  },
+  "nimas:guerra-e-paz-1956": {
+   "titulo": "Guerra e Paz",
+   "realizador": "King Vidor",
+   "sinopse": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnmjjothlytytyzflzc00nji1lwfhnzitymiznzk5ndzkzmrml2ltywdll2ltywdlxkeyxkfqcgdeqxvynjc1ntyymjg_v1_fmjpg_uy3306.jpg",
+   "info": [
+    "Ciclo \"Coups de Coeur\"",
+    "3h28 | M/6 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
   },
   "nimas:solaris-1972": {
    "titulo": "Solaris",
@@ -2114,69 +1964,104 @@
    ],
    "url": "https://medeiafilmes.com/filmes/a-mosca-1986"
   },
-  "saojorge:o-natal-dos-festivais": {
-   "titulo": "O Natal dos Festivais",
-   "realizador": "",
-   "sinopse": "No dia 20 de dezembro, o Cinema São Jorge recebe O Natal dos Festivais, uma iniciativa conjunta da TELA – Associação Portuguesa de Festivais de Cinema e do Cinema São Jorge, que reúne seis festivais com identidades e propostas de programação muito distintas. Doclisboa, IndieLisboa, MONSTRA, MOTELX, Olhares do Mediterrâneo, e PLAY juntam-se para construir uma programação dedicada às crianças e às famílias, cruzando…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Natal_tomi_World-1024x652.webp",
-   "info": [],
-   "url": "https://cinemasaojorge.pt/evento/o-natal-dos-festivais/"
-  },
-  "saojorge:muu-mee-e-piu-0-3-anos": {
-   "titulo": "Muu, Méé e Piu! +0-3 anos",
-   "realizador": "",
-   "sinopse": "Programado por: PLAY + IndieLisboa/IndieJúnior Uma sessão com direito a uma viagem pelo mundo dos animais, onde não faltam aventuras, brincadeiras e descobertas! Entre uma pequena coruja à procura da mãe, ursinhos traquinas, girafas acrobáticas e animais com talentos muito especiais, estas sete curtas-metragens falam-nos de amizade, família, diferença e descoberta. Uma sessão especialmente pensada para bebés, onde…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Imagem-PROGRAMA-0-3-anos-300x169.webp",
+  "nimas:ludwig-luis-da-baviera-1973": {
+   "titulo": "Ludwig – Luís da Baviera",
+   "realizador": "Luchino Visconti",
+   "sinopse": "É uma obra maior entre as obras maiores de Visconti e vamos ter a oportunidade de a ver pela primeira vez na versão integral, num sublime restauro digital. O filme segue a história de Ludwig II (Helmut Berger, com uma semelhança perturbadora com o rei) desde que, aos 18 anos, acedeu ao trono, até à sua morte. O enamoramento pela sua prima Sissi da Áustria (Romy Schneider, maravilhosa), a paixão pela arte e pela…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/ludwig_-_poster.jpg",
    "info": [
-    "30 min"
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Versão Integral | 3h59 | M/12 | Cópia Restaurada"
    ],
-   "url": "https://cinemasaojorge.pt/evento/muu-mee-e-piu-0-3-anos/"
+   "url": "https://medeiafilmes.com/filmes/ludwig-luis-da-baviera-1973"
   },
-  "saojorge:amizade-com-sabor-a-doce-3-anos": {
-   "titulo": "Amizade com Sabor a doce +3 anos",
-   "realizador": "",
-   "sinopse": "Programado por: IndieLisboa/IndieJúnior + Monstra/Monstrinha Há amizades que nascem entre bolos e croissants, outras que se descobrem numa caixa de areia, no fundo do mar ou até numa floresta gelada! Nesta sessão, embarcamos numa deliciosa viagem por cinco histórias onde a amizade, a partilha e a entreajuda são os ingredientes principais. Entre aventuras inesperadas, encontros improváveis e desafios que parecem…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Imagem-PROGRAMA-3-anos-1-300x169.webp",
+  "nimas:a-desaparecida-1956": {
+   "titulo": "A Desaparecida",
+   "realizador": "John Ford",
+   "sinopse": "Consta que quando o viu, um jovem crítico dos Cahiers, de nome Jean-Luc Godard chorou e disse: “Como posso odiar John Wayne por defender Goldwater [um político conservador] e amá-lo tão ternamente quando de súbito ergue Natalie Wood e a abraça na última bobine?”",
+   "cartaz": "https://medeiafilmes.com/uploads/library/91kj53yucl_ri.jpg",
    "info": [
-    "50 min"
+    "Ciclo \"Coups de Coeur\"",
+    "1h 59min | M/6"
    ],
-   "url": "https://cinemasaojorge.pt/evento/amizade-com-sabor-a-doce-3-anos/"
+   "url": "https://medeiafilmes.com/filmes/a-desaparecida-1956"
   },
-  "saojorge:o-nosso-maravilhoso-mundo-estranho-6-anos": {
-   "titulo": "O Nosso Maravilhoso Mundo Estranho +6 anos",
-   "realizador": "",
-   "sinopse": "Programado por: Monstra/Monstrinha + MOTELX O mundo é um lugar maravilhoso, cheio de coisas estranhas, personagens improváveis e surpresas que desafiam a nossa imaginação! Nesta sessão, embarcamos numa viagem por cinco histórias onde o insólito e o fantástico se cruzam com a ternura, a amizade e a descoberta. Entre criaturas misteriosas, aventuras inesperadas, avós extraordinários e mundos onde tudo parece…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Imagem-PROGRAMA-6-anos-300x169.webp",
+  "nimas:twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992": {
+   "titulo": "​Twin Peaks: Os Últimos Sete Dias de Laura Palmer",
+   "realizador": "David Lynch",
+   "sinopse": "Uma cidade pequena e tranquila situada num vale. População: 51.201. Uma morte misteriosa e um inquérito como uma charada. Um diário mantido em segredo, um pacto, um outro eu malévolo e um anel. Sonhos, alucinações, pressentimentos. Histórias de amor efémeras, uma cantora a destilar lembranças de um tempo passado. Um quarto vermelho, linhas brancas e uma adolescente que acaba de incendiar a sua vida? Este é o mundo…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/162981d4-twin-peaks-os-ultimos-sete-dias-de-laura-palmer-cartaz-web-717x1024.png",
    "info": [
-    "47 min"
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h14 | M/16 | Cópia Restaurada"
    ],
-   "url": "https://cinemasaojorge.pt/evento/o-nosso-maravilhoso-mundo-estranho-6-anos/"
+   "url": "https://medeiafilmes.com/filmes/twin-peaks-os-ultimos-sete-dias-de-laura-palmer-1992"
   },
-  "saojorge:o-mundo-a-nossa-espera-8-anos": {
-   "titulo": "O Mundo à nossa espera +8 anos",
-   "realizador": "",
-   "sinopse": "Programado por: DocLisboa/abcDoc + Olhares do Mediterrâneo Entre a descoberta do próprio corpo e o confronto com o desconhecido, crescer é aprender a ocupar o mundo e a encontrar o nosso lugar nele. Lili questiona as expectativas dos pais, enquanto Agata vive a experiência iniciática da migração, deixando a Polónia para começar uma nova vida na Bélgica. Depois das aulas, as crianças da Casa de São Bento imaginam o…",
-   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/11/Imagem-PROGRAMA-8-anos-300x127.webp",
+  "nimas:irmaos-inseparaveis-1988": {
+   "titulo": "Irmãos Inseparáveis",
+   "realizador": "David Cronenberg",
+   "sinopse": "Um thriller psicológico sobre a vida bizarra de dois gémeos, Beverly e Elliot Mantle, ambos ginecologista conceituados, que partilham tudo, incluindo os casos amorosos, e que enlouquecem depois de se terem apaixonado pela mesma mulher. Irmãos Inseparáveis é considerado por muitos como a obra-prima de David Cronenberg, e foi um verdadeiro caso de sucesso na sua filmografia, para o qual terão certamente contribuído a…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/ee08cc4c12076128addf929ba403cb5a.jpg",
    "info": [
-    "61 min"
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama, Horror | 1h 56min | M/16 | Cópia Restaurada"
    ],
-   "url": "https://cinemasaojorge.pt/evento/o-mundo-a-nossa-espera-8-anos/"
+   "url": "https://medeiafilmes.com/filmes/irmaos-inseparaveis-1988"
   },
-  "batalha:its-a-wonderful-life-1784133511349": {
-   "titulo": "It’s a Wonderful Life",
-   "realizador": "Frank Capra",
-   "sinopse": "Um dos clássicos de Natal mais adorados de sempre, It’s a Wonderful Life acompanha George Bailey (James Stewart), que dedicou a vida a ajudar a comunidade de Bedford Falls, sacrificando os seus próprios sonhos para manter o negócio familiar de empréstimos e travar o controlo do ganancioso Mr. Potter sobre a cidade. Na véspera de Natal, perante uma crise financeira e o desespero pessoal, George pondera o suicídio. É…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/wonderful-life-batalha.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/its-a-wonderful-life-1784133511349/"
+  "nimas:007-spectre-2015": {
+   "titulo": "007: Spectre",
+   "realizador": "Sam Mendes",
+   "sinopse": "Uma mensagem encriptada desencadeia uma investigação sobre uma misteriosa organização criminosa chamada Spectre. Enquanto M se compromete em manter o MI6 em pleno funcionamento, James Bond tenta encontrar forma de destruir a ameaça da Spectre.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/126391.jpg",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "2h28 | M/12 | 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/007-spectre-2015"
   },
-  "batalha:a-raiz-do-coracao-1784134301563": {
-   "titulo": "A Raiz do Coração",
-   "realizador": "Paulo Rocha",
-   "sinopse": "Em tom de fábula urbana, esta comédia musical imagina uma Lisboa no então futuro próximo de2010. Catão, político nacionalista, carismático e sem escrúpulos, desenvolve uma obsessão por Sílvia, uma jovem trans protegida por Ju, figura enigmática que sobrevive através de pequenas chantagens. Quando fotografias comprometedoras de Catão começam a circular entre os partidos da oposição, o seu interesse por Sílvia ameaça…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/a-raiz-do-coracao-paulo-rocha-batalha.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/a-raiz-do-coracao-1784134301563/"
+  "nimas:a-morte-de-um-apostador-chines-1976": {
+   "titulo": "A Morte de um Apostador Chinês",
+   "realizador": "John Cassavetes",
+   "sinopse": "Cosmo Vitelli acaba de receber a última hipoteca da sua boîte de strip e festeja o acontecimento ao jogo, perdendo uma grande quantia de dinheiro. Propõem-lhe então que, para pagar a dívida, se encarregue de assassinar um velho apostador chinês que se estava a tornar incómodo. Filme noir e nocturno onde as sombras se avoluma, com Ben Gazzara num dos seus melhores papéis.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/cassavetes_cartaz_a_morte_de_um_apostador_chines.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 1h 49min | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-morte-de-um-apostador-chines-1976"
+  },
+  "nimas:noites-brancas-1957": {
+   "titulo": "Noites Brancas",
+   "realizador": "Luchino Visconti",
+   "sinopse": "Baseado num conto de Dostoievski, o filme conta a história de Mario, um homem solitário que encontra a bela Natalia chorando numa ponte. Ao longo das noites, Natalia conta a Mario a história da sua paixão por um homem misterioso que se hospedou na pensão da sua avó, e de como ele a deixou, há um ano, prometendo voltar. Encantado com a inocência da rapariga, Mario apaixona-se e tenta fazer com que ela esqueça o…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/xlarge_white_nights_tbllyy_e416ef9326.jpeg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h37 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/noites-brancas-1957"
+  },
+  "nimas:o-homem-elefante-1980": {
+   "titulo": "O Homem Elefante",
+   "realizador": "David Lynch",
+   "sinopse": "Esta é a história de um brilhante jovem cirurgião, que encontra num circo vitoriano um homem tão horrivelmente deformado que é condenado a uma vida de degradação como uma aberração. Trata-se de John Merrick, conhecido pelo público dos circos de todo o país como “O Homem Elefante”. Embora Merrick não possa ser curado, Treves luta para o salvar da sua decadência e oferecer-lhe uma vida de dignidade e conforto…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/93834b1d-o-homem-elefante-cartaz-web-716x1024.png",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h04 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/o-homem-elefante-1980"
+  },
+  "nimas:uma-historia-de-violencia-2005": {
+   "titulo": "Uma História de Violência",
+   "realizador": "David Cronenberg",
+   "sinopse": "\"É uma história muito americana, muito peculiar, situada numa determinada cidade [inventada] mas que tem ressonâncias universais.\" – David Cronenberg",
+   "cartaz": "https://medeiafilmes.com/uploads/library/history_of_violence_xxlg.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "1h35 | M/16 | Cópia 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/uma-historia-de-violencia-2005"
   },
   "batalha:noite-escura-versao-do-realizador-1784045632970": {
    "titulo": "Noite Escura [Versão do Realizador]",
@@ -2245,63 +2130,14 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
-   "info": [
-    "82 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
-  },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
-   "info": [
-    "155 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
-  },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
-   "info": [
-    "122 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:o-dia-mais-curto-2026": {
-   "titulo": "O Dia Mais Curto 2026",
-   "realizador": "Matilde Camacho & Alexandre Siqueira & Marcy Page & João Niza Ribeiro",
-   "sinopse": "Nesta edição de O Dia Mais Curto 2026, o Cinema Trindade apresenta as seguintes curtas-metragens: Porto2000, Matilde Camacho 2026, Portugal, ANI, DOC, EXP, 8′ Uma cidade suspensa entre a memória e o sonho. Terminal, Alexandre Siqueira 2026, Portugal, França, Espanha, ANI, 17’ Jorge, um homem com mais de cinquenta anos, retorna a casa da sua mãe depois de mais de trinta anos viajando pelo mundo. Virgem Fandango,…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/dia_mais_curto_website-0ac82.png",
-   "info": [
-    "65 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/o-dia-mais-curto-2026"
-  },
-  "trindade:everytime": {
-   "titulo": "Everytime",
-   "realizador": "Sandra Wollner",
-   "sinopse": "Acompanhamos uma mãe, a sua filha e um rapaz adolescente — todos marcados por uma morte trágica — numa viagem a Tenerife, onde enfrentam o luto, a culpa e o perdão durante umas férias em família que, na realidade, nunca chegaram a acontecer.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/MV5BOTg4MjRmNWYtNTA3Mi00ZTdhLWEyMmUtOTgyYmU2YTIxOGJkXkEyXkFqcGc@._V1_-4ba20-scaled.jpg",
-   "info": [
-    "119 min"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/everytime"
-  },
   "trindade:cavalo-selvagem-nove": {
    "titulo": "Cavalo Selvagem Nove",
    "realizador": "Martin McDonagh",
    "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
    "info": [
-    "132 min"
+    "132 min",
+    "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
   },
@@ -2316,15 +2152,38 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/gradiva"
   },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
   "trindade:anjos-caidos": {
    "titulo": "Anjos Caídos",
    "realizador": "Wong Kar-Wai",
    "sinopse": "Num cenário urbano nocturno, Wong Chi Ming é um assassino a soldo que tenta deixar a sua ocupação. Entre uma relação ambígua com a sua parceira profissional e um encontro com uma prostituta, a sua vida cruza-se com histórias de outras personagens que deambulam as ruas de Hong Kong. Ao longo de episódios excêntricos e de referências à cultura pop, Anjos Caídos é um retrato vibrante da condição de alienação de…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/anjos-ca-dos-cd008.jpg",
    "info": [
-    "99 min"
+    "99 min",
+    "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/anjos-caidos"
+  },
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+   "info": [
+    "155 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
   "trindade:blow-up": {
    "titulo": "Blow Up",
@@ -2332,9 +2191,21 @@
    "sinopse": "Um fotógrafo de moda capta, sem se aperceber, a morte de alguém em película, depois de seguir dois amantes num parque.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/blow-up-4fa9b.webp",
    "info": [
-    "120 min"
+    "120 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/blow-up"
+  },
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+   "info": [
+    "82 min",
+    "M/12"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
   "trindade:a-desconhecida": {
    "titulo": "A Desconhecida",
@@ -2375,7 +2246,8 @@
    "sinopse": "Setembro de 1940: o regime de Pétain estabelece-se. Henri Marre, 49 anos, esperançoso de encontrar o lugar que merece no novo regime, chega a Vichy sem dinheiro, sem contactos, trazendo dentro da mala Notre Salut, o manuscrito de um tratado político da sua autoria, no qual defende convicções patrióticas e os seus métodos de engenheiro. Queria salvar a França do colapso. Ou será que queria salvar-se a si mesmo?2",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Notre-Salut-3-ec002-scaled.jpg",
    "info": [
-    "159 min"
+    "159 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/notre-salut-um-homem-do-nosso-tempo"
   },
@@ -2385,7 +2257,8 @@
    "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
    "info": [
-    "80 min"
+    "80 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/naza"
   },
@@ -2406,7 +2279,8 @@
    "sinopse": "Nove anos depois de Holy Motors, Leos Carax abre o festival de Cannes com Annette, um musical desconcertante, uma experiência de cinema total, e o seu primeiro filme em língua inglesa, protagonizado por Marion Cotillard e Adam Driver. Escrita pelos Sparks, que também assinam a banda sonora original, esta é uma história passada na Los Angeles dos dias de hoje. Henry, um comediante de stand up com um sentido de humor…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/210709_annette_stills_rec709.0032670_RET-HDA-1600x1011-1-f0c9b.jpg",
    "info": [
-    "141 min"
+    "141 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/annete"
   },
@@ -2416,7 +2290,8 @@
    "sinopse": "O casamento de Joe e Angela está por um fio. Numa noite que prometia ser apenas um jantar agradável, o casal convida os enigmáticos vizinhos do andar de cima. Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/INVITE_Still_1_crop-a42ac.jpg",
    "info": [
-    "107 min"
+    "107 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/o-convite"
   },
@@ -2426,7 +2301,8 @@
    "sinopse": "Beauce, anos 80. Christophe, de 11 anos, quer ser tão forte e robusto como o seu pai, um agricultor de poucas palavras, mas está sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro, descobre a música, o primeiro amor e a sua própria maneira de se manter de pé.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/crianca-de-ferro-e11a7.jpg",
    "info": [
-    "90 min"
+    "90 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/crianca-de-ferro"
   },
@@ -2436,7 +2312,8 @@
    "sinopse": "No intenso e profundamente sentido drama de James Gray, dois irmãos envolvem-senum esquema que se revela bom demais para ser verdade. À medida que tentamsobreviver no perigoso mundo da máfia russa, os laços familiares começam adesfazer-se, com consequências que lhes mudarão a vida para sempre.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/papertiger7-477a3-scaled.jpg",
    "info": [
-    "116 min"
+    "116 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/paper-tiger-negocios-de-familia"
   },
@@ -2446,7 +2323,8 @@
    "sinopse": "Apesar da resistência da sua equipa, uma recém-nomeada directora de um lar de idosos, em Paris, tenta implementar uma filosofia de cuidado inovadora, baseada na escuta. Isto enquanto a amizade com uma encenadora japonesa, a lidar com um cancro terminal, aprofunda as suas noções de conexão com o outro. Corpo, pensamento e sintonia humana continuam a ser os alicerces do cinema de Hamaguchi.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/derepente1-60363.jpg",
    "info": [
-    "196 min"
+    "196 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/de-repente"
   },
@@ -2456,7 +2334,8 @@
    "sinopse": "No início do século XVII, um soldado chega a uma remota aldeia protestante na Alemanha, alegando ser o herdeiro de uma casa de campo abandonada. Embora demonstre ser um homem de bem, as suspeitas dos moradores aumentam, até que o obrigam a um confronto decisivo.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/rose1-11d29.jpg",
    "info": [
-    "94 min"
+    "94 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/rose"
   },
@@ -2466,7 +2345,8 @@
    "sinopse": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/THE-MAN-I-LOVE-PHOTO-3-c-Jac-Martinez-TMIL-Inc.-2000-2000-1125-1125-crop-fill-c8658.jpg",
    "info": [
-    "95 min"
+    "95 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/the-man-i-love"
   },
@@ -2476,7 +2356,8 @@
    "sinopse": "Josephine é o segundo filme da realizadora Beth de Araújo (Suaves e Silenciosas), com Mason Reeves, Channing Tatum e Gemma Chan. Grande vencedor da última edição do Festival de Sundance, o filme conquistou o Grande Prémio do Júri e o Prémio do Público na competição de ficção norte-americana. Depois de presenciar acidentalmente um crime no Golden Gate Park, Josephine, de 8 anos, passa a ter comportamentos…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Josephine2-94f0e.jpg",
    "info": [
-    "121 min"
+    "121 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/josephine-fragmentos-de-um-crime"
   },
@@ -2508,7 +2389,8 @@
    "sinopse": "Um retrato delicado de uma história de amor pouco convencional. Enquadrado pela sublime paleta de cores e pelos íntimos slow-motions de Wong Kar Wai, o filme viaja através dos olhares enigmáticos de dois indivíduos que, depois de se mudarem para o mesmo prédio com os seus parceiros ausentes, começam a acreditar que os seus respectivos esposos estão a ter um caso. Na sua solidão e aborrecimento, Chow e Su tornam-se…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/dispon-vel-para-amar-7f22d.webp",
    "info": [
-    "98 min"
+    "98 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/disponivel-para-amar"
   },
@@ -2518,7 +2400,8 @@
    "sinopse": "Numa remota aldeia sul-coreana, o chefe da polícia Bum-seok e a agente Sung-ae são chamados a investigar uma criatura misteriosa que está a causar o caos na região. Nem tudo é o que parece e o que começa com ignorância lança a semente de uma tragédia que se agrava através do conflito humano até assumir proporções cósmicas.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1058424-461e6.jpg",
    "info": [
-    "157 min"
+    "157 min",
+    "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/hope"
   },
@@ -2528,7 +2411,8 @@
    "sinopse": "Primeira incursão americana de Wong Kar-Wai, esta é a história de Elizabeth (Norah Jones), uma mulher que após um desgosto amoroso embarca numa viagem de autocura pela América. À medida que as suas feridas vão sarando, as experiências durante a viagem e o encontro com uma série de estranhos levam-na a novos e inesperados capítulos da sua vida. Começa a trabalhar como empregada de café e vai travando amizade com os…",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/my-blueberry-nights-o-sabor-do-amor-a8f5e.jpg",
    "info": [
-    "95 min"
+    "95 min",
+    "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/my-blueberry-nights-o-sabor-do-amor"
   },
@@ -2538,7 +2422,8 @@
    "sinopse": "Um aclamado realizador espanhol reencontra a filha, de quem estava afastado — uma atriz sem sucesso —, para rodar um filme. Ambos têm de lidar com a sua relação tensa e com questões do passado que nenhum dos dois quer abordar diretamente.",
    "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/12097-large-c157e.jpg",
    "info": [
-    "135 min"
+    "135 min",
+    "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/el-ser-querido"
   },
