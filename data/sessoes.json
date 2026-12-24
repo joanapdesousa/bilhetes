@@ -1,20 +1,20 @@
 {
- "gerado": "2026-12-23T12:48+00:00",
+ "gerado": "2026-12-24T12:54+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-23T12:46+00:00",
-   "sessoes": 11
+   "atualizado": "2026-12-24T12:52+00:00",
+   "sessoes": 6
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-23T12:46+00:00",
-   "sessoes": 3
+   "atualizado": "2026-12-24T12:52+00:00",
+   "sessoes": 15
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-23T12:46+00:00",
-   "sessoes": 65
+   "atualizado": "2026-12-24T12:52+00:00",
+   "sessoes": 64
   },
   "sjo": {
    "ok": false,
@@ -24,28 +24,21 @@
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-23T12:46+00:00",
+   "atualizado": "2026-12-24T12:52+00:00",
    "sessoes": 8
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-23T12:47+00:00",
-   "sessoes": 58
+   "atualizado": "2026-12-24T12:52+00:00",
+   "sessoes": 50
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-23T12:48+00:00",
-   "sessoes": 26
+   "atualizado": "2026-12-24T12:54+00:00",
+   "sessoes": 21
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-23",
-   "hora": "19:15",
-   "filme": "batalha:noite-escura-versao-do-realizador-1784045632970",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-27",
@@ -96,38 +89,10 @@
    "extra": ""
   },
   {
-   "cinema": "cin",
-   "data": "2026-12-23",
-   "hora": "10:00",
-   "filme": "cinemateca:20565",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-23",
-   "hora": "15:30",
-   "filme": "cinemateca:20609",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-23",
-   "hora": "19:00",
-   "filme": "cinemateca:20621",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-23",
-   "hora": "19:30",
-   "filme": "cinemateca:20645",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-23",
-   "hora": "21:30",
-   "filme": "cinemateca:20647",
+   "cinema": "bat",
+   "data": "2027-01-07",
+   "hora": "19:15",
+   "filme": "batalha:minnie-and-moskowitz",
    "extra": ""
   },
   {
@@ -174,16 +139,79 @@
   },
   {
    "cinema": "ide",
-   "data": "2026-12-23",
-   "hora": "14:00",
+   "data": "2026-12-24",
+   "hora": "16:45",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-24",
+   "hora": "16:45",
+   "filme": "ideal:fatherland",
+   "extra": "Segunda só com legendas em inglês"
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-25",
+   "hora": "18:30",
    "filme": "ideal:gradiva",
    "extra": ""
   },
   {
    "cinema": "ide",
-   "data": "2026-12-23",
+   "data": "2026-12-25",
    "hora": "21:15",
-   "filme": "ideal:a-bola-negra",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-26",
+   "hora": "21:15",
+   "filme": "ideal:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-27",
+   "hora": "11:00",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-27",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-27",
+   "hora": "18:30",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-27",
+   "hora": "21:15",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-28",
+   "hora": "14:00",
+   "filme": "ideal:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2026-12-29",
+   "hora": "14:00",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
@@ -194,31 +222,24 @@
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-23",
-   "hora": "13:00",
-   "filme": "nimas:violencia-e-paixao-1974",
+   "cinema": "ide",
+   "data": "2026-12-30",
+   "hora": "14:45",
+   "filme": "ideal:esta-noite-ser%c3%a1",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-23",
-   "hora": "15:15",
-   "filme": "nimas:uma-mulher-sob-influencia-1974",
+   "cinema": "ide",
+   "data": "2026-12-30",
+   "hora": "18:30",
+   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-23",
-   "hora": "18:00",
-   "filme": "nimas:gradiva-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-23",
-   "hora": "21:00",
-   "filme": "nimas:a-bola-negra-2026",
+   "cinema": "ide",
+   "data": "2026-12-30",
+   "hora": "21:15",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
@@ -649,38 +670,24 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-23",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-07",
+   "hora": "14:00",
+   "filme": "nimas:a-historia-da-minha-mulher-2021",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-23",
+   "cinema": "nim",
+   "data": "2027-01-07",
    "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "filme": "nimas:club-kid-2026",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-23",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-23",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-24",
-   "hora": "12:20",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-07",
+   "hora": "19:30",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
@@ -832,69 +839,6 @@
   },
   {
    "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "14:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "16:00",
-   "filme": "trindade:naza",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "17:00",
-   "filme": "trindade:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "19:30",
-   "filme": "trindade:adolescencia-sexo-e-morte-no-campo-miasma",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-23",
-   "hora": "21:30",
-   "filme": "trindade:annete",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
    "data": "2026-12-25",
    "hora": "16:00",
    "filme": "trindade:fatherland",
@@ -1009,14 +953,14 @@
    "cinema": "tri",
    "data": "2026-12-27",
    "hora": "14:30",
-   "filme": "trindade:minotauro",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-27",
    "hora": "14:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -1197,6 +1141,13 @@
   {
    "cinema": "tri",
    "data": "2026-12-30",
+   "hora": "16:00",
+   "filme": "trindade:o-convite",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2026-12-30",
    "hora": "16:30",
    "filme": "trindade:gradiva",
    "extra": ""
@@ -1239,66 +1190,6 @@
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20565": {
-   "titulo": "Dumbo",
-   "realizador": "Ben Sharpsteen",
-   "sinopse": "Uma pequena maravilha saída dos estúdios de Walt Disney. DUMBO é a adaptação de uma série de histórias populares da autoria de Helen Aberson e Harold Pearl, que contam as aventuras de um elefante marcado pela diferença: Dumbo é de tamanho reduzido e tem orelhas enormes. Mas descobrirá que estas lhe permitem voar. Um filme que mostra que a “diferença” não é necessariamente uma coisa má.",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1941 - 64 min",
-    "Cinemateca Júnior | Especial Férias",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20565"
-  },
-  "cinemateca:20609": {
-   "titulo": "Shipmates Forever",
-   "realizador": "Frank Borzage",
-   "sinopse": "Puro trabalho de estúdio (a MGM), que no essencial é uma reprodução da fórmula (e praticamente com o mesmo elenco) de FLIRTATION WALK, cuja mistura de música, militarismo e patriotismo fora um grande sucesso nas bilheteiras. O argumento tem também o mesmo autor (Delmer Daves), e leva-nos para o mundo da Academia Naval e para os grandes navios de guerra americanos, seguindo a história da paixão de um almirante por…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1935 - 109 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20609"
-  },
-  "cinemateca:20621": {
-   "titulo": "Lucky Star",
-   "realizador": "Frank Borzage",
-   "sinopse": "Durante décadas foi um filme perdido, até que se descobriu uma cópia em Amesterdão, em 1990. E foi uma revelação, que saltou imediatamente para o topo da lista de qualquer “borzageano”. Feito logo a seguir a 7TH HEAVEN, STREET ANGEL e THE RIVER, com o mesmo par dos dois primeiros, (Gaynor e Farrell), inverte a espiral de aparato cenográfico desses filmes para se concentrar num décor muito mais simples e quase…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1929 - 106 min",
-    "Viagem Ao Fim Do Mudo / Frank Borzage – O Lugar Mais Sagrado",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20621"
-  },
-  "cinemateca:20645": {
-   "titulo": "Sen Noci Svatojanske",
-   "realizador": "Jiří Trnka",
-   "sinopse": "O clássico da dramaturgia shakespeariana visto por um dos maiores nomes da história da animação mundial, que, para muitos, assinou aqui o seu mais belo filme, combinando o ambiente onírico da narrativa com a sua mestria única na construção e manipulação de marionetas.",
-   "cartaz": "",
-   "info": [
-    "Checoslováquia, 1960 - 75 min",
-    "Com A Linha De Sombra",
-    "Sala Luís de Pina"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20645"
-  },
-  "cinemateca:20647": {
-   "titulo": "Bullets Over Broadway",
-   "realizador": "Woody Allen",
-   "sinopse": "BULLETS OVER BROADWAY é o filme que deu a Dianne Wiest o seu segundo Oscar da Academia, e o segundo por um filme de Woody Allen (depois de HANNAH AND HER SISTERS, de 1986). Comédia negra ambientada nos anos 20, é a história de um dramaturgo que, para ver a sua peça levada aos palcos, aceita integrar no elenco a namorada de um mafioso. É também o primeiro filme de Woody Allen em que o realizador não entra.",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1994 - 98 min",
-    "O Que Quero Ver",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20647"
-  },
   "cinemateca:20624": {
    "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
    "realizador": "",
@@ -1369,6 +1260,14 @@
    ],
    "url": "https://www.cinemateca.pt/Programacao.aspx?id=20566&ciclo=2152"
   },
+  "ideal:esta-noite-ser%c3%a1": {
+   "titulo": "Esta Noite Será",
+   "realizador": "Nanni Moretti",
+   "sinopse": "Durante um jogo de ténis, Matteo vê surgir uma desconhecida vestida de noiva. Trocam algumas bolas e ela desaparece tão subitamente como apareceu. Matteo não",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/estanoitesera-cartaz-.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/it-will-happen-tonight/"
+  },
   "ideal:gradiva": {
    "titulo": "Gradiva",
    "realizador": "Marine Atlan",
@@ -1376,6 +1275,14 @@
    "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/159e294c-620e-7128-aecd-9907ef75dfe3.jpg",
    "info": [],
    "url": "https://www.cinemas.nos.pt/filmes/gradiva-1794080"
+  },
+  "ideal:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrey Zvyagintsev",
+   "sinopse": "A vida meticulosamente controlada de Gleb, um executivo de topo, começa a desmoronar-se quando é confrontado com uma traição conjugal e problemas",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-30.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/minotauro/"
   },
   "ideal:club-kid": {
    "titulo": "Club Kid",
@@ -1385,55 +1292,21 @@
    "info": [],
    "url": "https://nitratofilmes.com/filmes/club-kid/"
   },
-  "ideal:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
+  "ideal:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
    "sinopse": "",
-   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/bola-negra-cartaz-web-1.png",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-29.jpg",
    "info": [],
-   "url": "https://nitratofilmes.com/filmes/a-bola-negra/"
+   "url": "https://nitratofilmes.com/filmes/fatherland/"
   },
-  "nimas:violencia-e-paixao-1974": {
-   "titulo": "Violência e Paixão",
-   "realizador": "Luchino Visconti",
-   "sinopse": "Um reformado professor de história de arte vive sozinho num luxuoso palacete em Roma, isolado do mundo, acompanhado apenas pelas suas obras de arte. A sua solene solidão é perturbada quando a vulgar marquesa Bianca Brumonti, esposa de um industrial de direita, o convence, por via da decepção e da força, a arrendar um dos apartamentos do palacete. Forçado a interagir com o turbulento grupo composto pela marquesa, o…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/707698_poster.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 2h02 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/violencia-e-paixao-1974"
-  },
-  "nimas:uma-mulher-sob-influencia-1974": {
-   "titulo": "Uma Mulher Sob Influência",
-   "realizador": "John Cassavetes",
-   "sinopse": "Devido à indiferença do seu marido e não aguentando a pressão do meio social em que vive, uma mulher cai a pouco e pouco numa espécie de suave loucura. É um dos grandes papéis de Gena Rowlands e um dos mais célebres filmes de Cassavetes.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/cassavetes_cartaz_uma_mulher_sob_influencia.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 2h 26min | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/uma-mulher-sob-influencia-1974"
-  },
-  "nimas:gradiva-2026": {
-   "titulo": "Gradiva",
-   "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
-   "info": [
-    "2h25 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
-  },
-  "nimas:a-bola-negra-2026": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo, Javier Ambrossi",
-   "sinopse": "A Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bogu5odg4mdmtnjlios00ywyzlwflogutoguwmjnmzguyowq0xkeyxkfqcgc_v1_fmjpg_ux1000.jpg",
-   "info": [
-    "Drama, Musical | 2h35 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/a-bola-negra-2026"
+  "ideal:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/wh9_68x98.jpg",
+   "info": [],
+   "url": "https://www.imdb.com/pt/title/tt15799564/"
   },
   "nimas:viagem-em-italia-1954": {
    "titulo": "Viagem em Itália",
@@ -1719,6 +1592,16 @@
     "3h28 | M/6 | Cópia Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
+  },
+  "nimas:gradiva-2026": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
+   "info": [
+    "2h25 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
   },
   "nimas:solaris-1972": {
    "titulo": "Solaris",
@@ -2015,13 +1898,26 @@
    ],
    "url": "https://medeiafilmes.com/filmes/experiencia-alucinante-1983"
   },
-  "batalha:noite-escura-versao-do-realizador-1784045632970": {
-   "titulo": "Noite Escura [Versão do Realizador]",
-   "realizador": "João Canijo",
-   "sinopse": "Numa casa de alterne gerida por uma família, algures no interior de Portugal, a tensão cresce. Uma máfia russa exige o sacrifício de uma das filhas do gerente como recompensa pela quebra de confiança. Baseado numa tragédia grega, Noite Escura é um dos mais virtuosos filmes de João Canijo, onde a câmara deambula entre as alternadeiras e os seus clientes, num movimento de entrelaçamento de narrativas, processo que…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/noite-escura-joao-canijo-batalha.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/noite-escura-versao-do-realizador-1784045632970/"
+  "nimas:a-historia-da-minha-mulher-2021": {
+   "titulo": "A História da Minha Mulher",
+   "realizador": "Ildikó Enyedi",
+   "sinopse": "Jacob Störr (Gijs Naber), um capitão da Marinha, faz uma aposta com um amigo: casará com a primeira mulher que entrar no café onde se encontram. É então que chega Lizzy (Léa Seydoux). A suspeita de infidelidades e a visível atracção de Lizzy por Dedin (Louis Garrel) ameaçam condenar o capitão à loucura. Adaptado do livro com o mesmo título do poeta húngaro Milán Füst, A História da minha mulher, o regresso da…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/a_historia_da_minha_mulher_poster_digital_lowres.jpg",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "Drama | 2h 49min | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-historia-da-minha-mulher-2021"
+  },
+  "nimas:aqui-2026": {
+   "titulo": "Aquí",
+   "realizador": "Tiago Guedes",
+   "sinopse": "Num lugar onde todos recomeçam sem passado, Simón assume a responsabilidade por David, uma criança que conhece na travessia até essa nova vida. Movido por uma convicção inexplicável, procura a mãe do rapaz e reconhece em Inés a mulher certa. Ela aceita, e entre os três forma-se um núcleo afetivo invulgar, onde a ideia de família se reinventa a cada gesto. Mas, enquanto a sociedade impõe regras e a diferença é vista…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/aqui_cartaz_vertical_pt5.jpg",
+   "info": [
+    "3h24 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/aqui-2026"
   },
   "batalha:o-meu-vizinho-totoro-1784282153184": {
    "titulo": "O Meu Vizinho Totoro",
@@ -2079,16 +1975,13 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/regressos-1787579903986/"
   },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
-   "info": [
-    "135 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+  "batalha:minnie-and-moskowitz": {
+   "titulo": "Minnie and Moskowitz",
+   "realizador": "John Cassavetes",
+   "sinopse": "Seymour Moskowitz (Seymour Cassel), um beatnik desajeitado, troca Nova Iorque por Los Angeles, onde conhece Minnie Moore (Gena Rowlands), uma funcionária de museu, desencantada pelo amor e presa à memória de um homem casado. Apesar das diferenças e de uma desastrada aproximação, Seymour apaixona-se perdidamente e Minnie aceita, a custo, dar uma oportunidade à relação. No meio da profunda solidão de ambos, nasce um…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/minnie-and-moskowitz-john-cassavetes.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/minnie-and-moskowitz/"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
@@ -2100,72 +1993,6 @@
     "M/12"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fatherland"
-  },
-  "trindade:naza": {
-   "titulo": "Naza",
-   "realizador": "Yuval Abraham & Rachel Szor",
-   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
-   "info": [
-    "80 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/naza"
-  },
-  "trindade:gradiva": {
-   "titulo": "Gradiva",
-   "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1794547903259-34c00753c348ea246bccdc8bfdb2e7d1935ae965-83fae.jpg",
-   "info": [
-    "145 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/gradiva"
-  },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
-   "info": [
-    "122 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:adolescencia-sexo-e-morte-no-campo-miasma": {
-   "titulo": "Adolescência, Sexo e Morte No Campo Miasma",
-   "realizador": "Jane Schoenbrun",
-   "sinopse": "Um slasher queer protagonizado por Hannah Einbinder e Gillian Anderson, que tem conquistado crítica e público desde a sua estreia no festival de Cannes onde venceu a Queer Palm. Após anos de sequelas e fãs de terror em declínio, Camp Miasma é entregue a uma jovem realizadora entusiasmada por uma ressurreição. No entanto, quando visita a protagonista original do filme, uma actriz envolta em mistério, as duas…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Teenage-Sex-2-1280x770_SQ-7a867.jpg",
-   "info": [
-    "112 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/adolescencia-sexo-e-morte-no-campo-miasma"
-  },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
-   "info": [
-    "155 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
-  },
-  "trindade:annete": {
-   "titulo": "Annete",
-   "realizador": "Leos Carax",
-   "sinopse": "Nove anos depois de Holy Motors, Leos Carax abre o festival de Cannes com Annette, um musical desconcertante, uma experiência de cinema total, e o seu primeiro filme em língua inglesa, protagonizado por Marion Cotillard e Adam Driver. Escrita pelos Sparks, que também assinam a banda sonora original, esta é uma história passada na Los Angeles dos dias de hoje. Henry, um comediante de stand up com um sentido de humor…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/210709_annette_stills_rec709.0032670_RET-HDA-1600x1011-1-f0c9b.jpg",
-   "info": [
-    "141 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/annete"
   },
   "trindade:o-convite": {
    "titulo": "O Convite",
@@ -2189,6 +2016,17 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/crianca-de-ferro"
   },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
   "trindade:cavalo-selvagem-nove": {
    "titulo": "Cavalo Selvagem Nove",
    "realizador": "Martin McDonagh",
@@ -2199,6 +2037,28 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+  },
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+   "info": [
+    "155 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+   "info": [
+    "135 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:paper-tiger-negocios-de-familia": {
    "titulo": "Paper Tiger – Negócios de Família",
@@ -2243,6 +2103,17 @@
     "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/the-man-i-love"
+  },
+  "trindade:naza": {
+   "titulo": "Naza",
+   "realizador": "Yuval Abraham & Rachel Szor",
+   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
+   "info": [
+    "80 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/naza"
   },
   "trindade:josephine-fragmentos-de-um-crime": {
    "titulo": "Josephine",
@@ -2298,6 +2169,17 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/hope"
+  },
+  "trindade:gradiva": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/1794547903259-34c00753c348ea246bccdc8bfdb2e7d1935ae965-83fae.jpg",
+   "info": [
+    "145 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/gradiva"
   },
   "trindade:my-blueberry-nights-o-sabor-do-amor": {
    "titulo": "My Blueberry Nights: O Sabor Do Amor",
