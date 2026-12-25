@@ -1,41 +1,40 @@
 {
- "gerado": "2026-12-24T12:54+00:00",
+ "gerado": "2026-12-25T12:44+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-24T12:52+00:00",
+   "atualizado": "2026-12-25T12:43+00:00",
    "sessoes": 6
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-24T12:52+00:00",
-   "sessoes": 15
+   "atualizado": "2026-12-25T12:43+00:00",
+   "sessoes": 14
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-24T12:52+00:00",
-   "sessoes": 64
+   "atualizado": "2026-12-25T12:43+00:00",
+   "sessoes": 65
   },
   "sjo": {
-   "ok": false,
-   "atualizado": "2026-12-20T11:17+00:00",
-   "sessoes": 8,
-   "erro": "nenhuma sessão encontrada"
+   "ok": true,
+   "atualizado": "2026-12-25T12:43+00:00",
+   "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-24T12:52+00:00",
-   "sessoes": 8
+   "atualizado": "2026-12-25T12:43+00:00",
+   "sessoes": 10
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-24T12:52+00:00",
+   "atualizado": "2026-12-25T12:44+00:00",
    "sessoes": 50
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-24T12:54+00:00",
-   "sessoes": 21
+   "atualizado": "2026-12-25T12:44+00:00",
+   "sessoes": 20
   }
  },
  "sessoes": [
@@ -96,6 +95,20 @@
    "extra": ""
   },
   {
+   "cinema": "bat",
+   "data": "2027-01-08",
+   "hora": "19:15",
+   "filme": "batalha:pasqualino-settebellezze-1772637281580",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2027-01-08",
+   "hora": "21:15",
+   "filme": "batalha:el-espinazo-del-diablo",
+   "extra": ""
+  },
+  {
    "cinema": "cin",
    "data": "2026-12-28",
    "hora": "15:30",
@@ -136,20 +149,6 @@
    "hora": "10:00",
    "filme": "cinemateca:20566",
    "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-24",
-   "hora": "16:45",
-   "filme": "ideal:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-24",
-   "hora": "16:45",
-   "filme": "ideal:fatherland",
-   "extra": "Segunda só com legendas em inglês"
   },
   {
    "cinema": "ide",
@@ -243,25 +242,11 @@
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-24",
-   "hora": "13:00",
-   "filme": "nimas:viagem-em-italia-1954",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-24",
-   "hora": "15:00",
-   "filme": "nimas:casablanca-1942",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-24",
-   "hora": "17:00",
-   "filme": "nimas:tempo-suspenso-2024",
-   "extra": ""
+   "cinema": "ide",
+   "data": "2026-12-31",
+   "hora": "16:45",
+   "filme": "ideal:fatherland",
+   "extra": "Segunda só com legendas em inglês"
   },
   {
    "cinema": "nim",
@@ -691,10 +676,31 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-24",
-   "hora": "15:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-08",
+   "hora": "13:30",
+   "filme": "nimas:sob-o-signo-de-capricornio-1949",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-08",
+   "hora": "16:00",
+   "filme": "nimas:fatherland-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-08",
+   "hora": "18:00",
+   "filme": "nimas:luz-de-inverno-1963",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-08",
+   "hora": "20:00",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
@@ -835,6 +841,13 @@
    "data": "2026-12-30",
    "hora": "23:50",
    "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "sjo",
+   "data": "2027-01-08",
+   "hora": "21:00",
+   "filme": "saojorge:ali-aqui-sessao-creditos-finais",
    "extra": ""
   },
   {
@@ -1308,38 +1321,6 @@
    "info": [],
    "url": "https://www.imdb.com/pt/title/tt15799564/"
   },
-  "nimas:viagem-em-italia-1954": {
-   "titulo": "Viagem em Itália",
-   "realizador": "Roberto Rossellini",
-   "sinopse": "Os Joyce são um casal inglês interpretado por Ingrid Bergman e George Sanders que viaja para Itália com o objectivo de ver uma propriedade perto de Nápoles, recentemente herdada. Rossellini transforma a história de um casal aborrecido a viajar por Itália numa história sobre crueldade e cinismo, à medida que o casamento destas duas personagens se desintegra.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/viagem-em-italia.jpeg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "Drama | 1h37 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/viagem-em-italia-1954"
-  },
-  "nimas:casablanca-1942": {
-   "titulo": "Casablanca",
-   "realizador": "Michael Curtiz",
-   "sinopse": "“Quem o vir impassível ou já perdeu a alma, ou já perdeu o coração, ou já perdeu ambos.” — João Bénard da Costa",
-   "cartaz": "https://medeiafilmes.com/uploads/library/1-3266251536.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "Drama | 1h40 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/casablanca-1942"
-  },
-  "nimas:tempo-suspenso-2024": {
-   "titulo": "Tempo Suspenso",
-   "realizador": "Olivier Assayas",
-   "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/tempo_suspenso_poster_digital.jpg",
-   "info": [
-    "Drama | 1h45 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
-  },
   "nimas:club-kid-2026": {
    "titulo": "Club Kid",
    "realizador": "Jordan Firstman",
@@ -1449,6 +1430,16 @@
     "Drama, Romance | 1h 38min | M/12 | Cópia Restaurada 4K"
    ],
    "url": "https://medeiafilmes.com/filmes/in-the-mood-for-love-disponivel-para-amar-2000"
+  },
+  "nimas:tempo-suspenso-2024": {
+   "titulo": "Tempo Suspenso",
+   "realizador": "Olivier Assayas",
+   "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/tempo_suspenso_poster_digital.jpg",
+   "info": [
+    "Drama | 1h45 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
   },
   "nimas:morte-em-veneza-1971": {
    "titulo": "Morte em Veneza",
@@ -1919,6 +1910,39 @@
    ],
    "url": "https://medeiafilmes.com/filmes/aqui-2026"
   },
+  "nimas:sob-o-signo-de-capricornio-1949": {
+   "titulo": "Sob o Signo de Capricórnio",
+   "realizador": "Alfred Hitchcock",
+   "sinopse": "Um jovem cavalheiro vai para a Austrália e reencontra-se com a sua paixão de infância, agora casada, apenas para descobrir que ela se tornou alcoólica e esconde segredos sombrios.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bzjyzn2jiyjktmduyoc00zde5lwfjn2itm2jimzk5njm0mjjhxkeyxkfqcgdeqxvyndqzmdg4nzk_v1_fmjpg_uy1947.jpg",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "Drama | 1h 57min | M/12 | Cópia Digital Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/sob-o-signo-de-capricornio-1949"
+  },
+  "nimas:luz-de-inverno-1963": {
+   "titulo": "Luz de Inverno",
+   "realizador": "Ingmar Bergman",
+   "sinopse": "O padre de uma pequena cidade cumpre as suas tarefas mecanicamente perante uma congregação diminuta. Quando é convidado a assistir um paroquiano perturbado, o padre percebe que não tem nada para oferecer para além da sua própria incerteza.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/luz-de-inverno.jpeg",
+   "info": [
+    "CICLO CINEMA & FILOSOFIA. Com o IFILNOVA da FCSH. Comentário por Paolo Stellino",
+    "Drama | 81 min | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/luz-de-inverno-1963"
+  },
+  "saojorge:ali-aqui-sessao-creditos-finais": {
+   "titulo": "Ali, Aqui",
+   "realizador": "",
+   "sinopse": "Rafa sai de casa para fazer um recado ao pai, ir comprar vinho para a cachupa do almoço. Contrariado, anda de loja em loja num vaguear que o distrai do regresso a casa. A partir da história principal, o filme vai revelando outras. Nelson tenta convencer Txidy a cortar-lhe o cabelo em troca de ajuda na construção de uma nova barbearia; Jamir procura Tofinha nas hortas, junto ao rio Tejo para lhe vender carne para o…",
+   "cartaz": "https://cinemasaojorge.pt/wp-content/uploads/2026/12/Ali_Aqui_3-1024x576.webp",
+   "info": [
+    "70 min",
+    "Sessão Créditos Finais"
+   ],
+   "url": "https://cinemasaojorge.pt/evento/ali-aqui-sessao-creditos-finais/"
+  },
   "batalha:o-meu-vizinho-totoro-1784282153184": {
    "titulo": "O Meu Vizinho Totoro",
    "realizador": "Hayao Miyazaki",
@@ -1982,6 +2006,22 @@
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/minnie-and-moskowitz-john-cassavetes.jpg?fit=fill&w=800",
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/minnie-and-moskowitz/"
+  },
+  "batalha:pasqualino-settebellezze-1772637281580": {
+   "titulo": "Pasqualino Settebellezze",
+   "realizador": "Lina Wertmüller",
+   "sinopse": "Esta pérola dos anos 70 retrata a decadência moral da Itália fascista através de Pasqualino (Giancarlo Giannini)—a personificação do machismo e da hipocrisia social. Pequeno criminoso napolitano, vive à custa das suas sete irmãs (“Settebellezze”), e, após matar um proxeneta em nome da “honra”, é preso e acaba num campo de concentração, onde tenta sobreviver seduzindo uma oficial nazi. Sombrio e provocador, o filme…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/pasqualino_settebellezze_batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/pasqualino-settebellezze-1772637281580/"
+  },
+  "batalha:el-espinazo-del-diablo": {
+   "titulo": "El espinazo del diablo",
+   "realizador": "Guillermo del Toro",
+   "sinopse": "Espanha, finais da década de 1930. Após perder o pai, Carlos é deixado no colégio de Santa Lucía, uma instituição que acolhe crianças órfãs num país marcado pelo conflito. Sob a autoridade da diretora Carmen e do afável professor Casares, o local esconde um passado sombrio. Imerso neste universo fechado, cujas regras desconhece, Carlos desvenda, pouco a pouco, os segredos escondidos entre aquelas paredes, incluindo…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/el-espinazo-del-diablo-guillermo-del-toro.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/el-espinazo-del-diablo/"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
