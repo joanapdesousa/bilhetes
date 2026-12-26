@@ -1,39 +1,39 @@
 {
- "gerado": "2026-12-25T12:44+00:00",
+ "gerado": "2026-12-26T12:00+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-25T12:43+00:00",
+   "atualizado": "2026-12-26T11:59+00:00",
    "sessoes": 6
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-25T12:43+00:00",
-   "sessoes": 14
+   "atualizado": "2026-12-26T11:59+00:00",
+   "sessoes": 12
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-25T12:43+00:00",
-   "sessoes": 65
+   "atualizado": "2026-12-26T12:00+00:00",
+   "sessoes": 67
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-25T12:43+00:00",
+   "atualizado": "2026-12-26T12:00+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-25T12:43+00:00",
-   "sessoes": 10
+   "atualizado": "2026-12-26T12:00+00:00",
+   "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-25T12:44+00:00",
-   "sessoes": 50
+   "atualizado": "2026-12-26T12:00+00:00",
+   "sessoes": 42
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-25T12:44+00:00",
+   "atualizado": "2026-12-26T12:00+00:00",
    "sessoes": 20
   }
  },
@@ -109,6 +109,27 @@
    "extra": ""
   },
   {
+   "cinema": "bat",
+   "data": "2027-01-09",
+   "hora": "15:15",
+   "filme": "batalha:the-neverending-story-1764258365047",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2027-01-09",
+   "hora": "17:15",
+   "filme": "batalha:the-misfits-1773144634239",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2027-01-09",
+   "hora": "21:15",
+   "filme": "batalha:yi-yi-1773152813931",
+   "extra": ""
+  },
+  {
    "cinema": "cin",
    "data": "2026-12-28",
    "hora": "15:30",
@@ -148,20 +169,6 @@
    "data": "2026-12-30",
    "hora": "10:00",
    "filme": "cinemateca:20566",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-25",
-   "hora": "18:30",
-   "filme": "ideal:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-25",
-   "hora": "21:15",
-   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
@@ -247,27 +254,6 @@
    "hora": "16:45",
    "filme": "ideal:fatherland",
    "extra": "Segunda só com legendas em inglês"
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-25",
-   "hora": "14:00",
-   "filme": "nimas:club-kid-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-25",
-   "hora": "16:30",
-   "filme": "nimas:lawrence-da-arabia-1962",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-25",
-   "hora": "21:00",
-   "filme": "nimas:mulholland-drive-2001",
-   "extra": ""
   },
   {
    "cinema": "nim",
@@ -704,6 +690,41 @@
    "extra": ""
   },
   {
+   "cinema": "nim",
+   "data": "2027-01-09",
+   "hora": "10:00",
+   "filme": "nimas:um-coracao-selvagem-1990",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-09",
+   "hora": "12:30",
+   "filme": "nimas:o-beco-do-paraiso-1978",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-09",
+   "hora": "15:00",
+   "filme": "nimas:007-spectre-2015",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-09",
+   "hora": "18:00",
+   "filme": "nimas:aqui-2026",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-09",
+   "hora": "22:00",
+   "filme": "nimas:werwulf-2026",
+   "extra": ""
+  },
+  {
    "cinema": "nos",
    "data": "2026-12-26",
    "hora": "13:40",
@@ -852,58 +873,9 @@
   },
   {
    "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "16:00",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "16:00",
-   "filme": "trindade:o-convite",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "17:30",
-   "filme": "trindade:crianca-de-ferro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "18:00",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "19:30",
-   "filme": "trindade:cavalo-selvagem-nove",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "21:15",
+   "data": "2026-12-26",
+   "hora": "14:30",
    "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-25",
-   "hora": "21:30",
-   "filme": "trindade:minotauro",
    "extra": ""
   },
   {
@@ -911,13 +883,6 @@
    "data": "2026-12-26",
    "hora": "14:30",
    "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
    "extra": ""
   },
   {
@@ -1321,38 +1286,6 @@
    "info": [],
    "url": "https://www.imdb.com/pt/title/tt15799564/"
   },
-  "nimas:club-kid-2026": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
-   "info": [
-    "Comédia, Drama | 2h02 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
-  },
-  "nimas:lawrence-da-arabia-1962": {
-   "titulo": "Lawrence da Arábia",
-   "realizador": "David Lean",
-   "sinopse": "Adaptado da autobiografia de T.E. Lawrence, intitulada The Seven Pillars of Wisdom, Lawrence da Arábia foi um dos maiores sucessos, tanto de público como de crítica (que o apelidou de “obra-prima”, filme “grandioso”, “impressionante”), do cineasta britânico David Lean. É um dos mais célebres épicos da história do cinema, e voltou a consagrar Lean com vários Óscares, sete ao todo, entre os quais os de Melhor Filme e…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/lawrence_of_arabia_ver3_xxlg.jpeg",
-   "info": [
-    "Ciclo \"Coups de Coeur\"",
-    "Drama | 3h 47min | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/lawrence-da-arabia-1962"
-  },
-  "nimas:mulholland-drive-2001": {
-   "titulo": "Mulholland Drive",
-   "realizador": "David Lynch",
-   "sinopse": "Uma história de amor na cidade dos sonhos… De cabelos loiros, Betty Elms acaba de chegar a Hollywood para se tornar uma estrela de cinema, quando conhece uma enigmática mulher morena com amnésia. Entretanto, enquanto as duas tentam desvendar a identidade da segunda mulher, o cineasta Adam Kesher depara-se com problemas sinistros durante o casting do seu último projeto. A visão sedutora e assustadora de David Lynch…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/7f124d28-mulholland-drive-cartaz-web-716x1024.png",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Thriller | M/12 | Cópia Digital Restaurada | 2h27"
-   ],
-   "url": "https://medeiafilmes.com/filmes/mulholland-drive-2001"
-  },
   "nimas:2001-odisseia-no-espaco-1968": {
    "titulo": "2001 – Odisseia no Espaço",
    "realizador": "Stanley Kubrick",
@@ -1396,6 +1329,16 @@
     "1h58 | M/12 | Cópia Restaurada 4K"
    ],
    "url": "https://medeiafilmes.com/filmes/a-casa-encantada-1945"
+  },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
   },
   "nimas:memorias-do-carcere-2026": {
    "titulo": "Memórias do Cárcere",
@@ -1932,6 +1875,38 @@
    ],
    "url": "https://medeiafilmes.com/filmes/luz-de-inverno-1963"
   },
+  "nimas:um-coracao-selvagem-1990": {
+   "titulo": "Um Coração Selvagem",
+   "realizador": "David Lynch",
+   "sinopse": "Sailor Ripley, um fora-da-lei romântico e a sua apaixonada namorada Lula andam em fuga pelo Estados Unidos, tentando escapar a Marietta, a desequilibrada mãe de Lula, que contrata uma série de criminosos para tentar separar o casal a qualquer custo. Ao longo da sua viagem, os dois amantes vão-se apercebendo de que o mundo pode ser um sítio muito perigoso…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/91us74wouml_ac_sl1500.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Crime, Drama, Comédia | 2h 05min | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/um-coracao-selvagem-1990"
+  },
+  "nimas:o-beco-do-paraiso-1978": {
+   "titulo": "O Beco do Paraíso",
+   "realizador": "Sylvester Stallone",
+   "sinopse": "Três irmãos italo-americanos, a viver nos bairros degradados de Nova Iorque nos anos 40, tentam impulsionar a carreira de um deles na luta livre, recorrendo aos dotes promocionais de um dos irmãos e aos esquemas fraudulentos de outro para contrariar um empresário sem escrúpulos.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/paradise-alley_635840b0.jpg",
+   "info": [
+    "Ciclo \"Coups de Coeur\"",
+    "Drama | 1h47 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/o-beco-do-paraiso-1978"
+  },
+  "nimas:werwulf-2026": {
+   "titulo": "Werwulf",
+   "realizador": "Robert Eggers",
+   "sinopse": "Na Inglaterra do século XIII, uma criatura misteriosa assombra os campos envoltos em névoa. Para os aldeões, o folclore local torna-se realidade quando um agricultor vê a sua vida e a sua família ameaçadas por uma força que desafia toda a compreensão humana.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/werwulf_teaserposter_70x100cm_72dpi.jpg",
+   "info": [
+    "2h | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/werwulf-2026"
+  },
   "saojorge:ali-aqui-sessao-creditos-finais": {
    "titulo": "Ali, Aqui",
    "realizador": "",
@@ -2023,60 +1998,29 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/el-espinazo-del-diablo/"
   },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
-   "info": [
-    "82 min",
-    "M/12"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
+  "batalha:the-neverending-story-1764258365047": {
+   "titulo": "História Interminável",
+   "realizador": "Wolfgang Petersen",
+   "sinopse": "Bastian, um rapaz solitário perseguido na escola por bullies, descobre um misterioso livro que o transporta para Fantasia — um reino ameaçado pelo Nada. Imerso na leitura, acompanha Atreyu, um jovem guerreiro que, com o dragão Falkor, luta para salvar o seu universo. Entre realidade e imaginação, Bastian descobre o poder transformador das histórias. Um clássico dos anos 80 que marcou uma geração, História…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the-neverending-story-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/the-neverending-story-1764258365047/"
   },
-  "trindade:o-convite": {
-   "titulo": "O Convite",
-   "realizador": "Olivia Wilde",
-   "sinopse": "O casamento de Joe e Angela está por um fio. Numa noite que prometia ser apenas um jantar agradável, o casal convida os enigmáticos vizinhos do andar de cima. Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/INVITE_Still_1_crop-a42ac.jpg",
-   "info": [
-    "107 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/o-convite"
+  "batalha:the-misfits-1773144634239": {
+   "titulo": "The Misfits",
+   "realizador": "John Huston",
+   "sinopse": "Último filme finalizado de Marilyn Monroe, The Misfits é um faroeste dramático escrito por Arthur Miller, o marido da atriz na época. Monroe interpreta uma mulher recém-divorciada que, no deserto do Nevada, se cruza com um grupo de homens: um cowboy (Clark Gable, também no seu último filme), o seu amigo aventureiro (Eli Wallach) e um jovem fragilizado e inquieto (Montgomery Clift). Num registo mais contido, Marilyn…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/the_misfits_batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/the-misfits-1773144634239/"
   },
-  "trindade:crianca-de-ferro": {
-   "titulo": "Criança de Ferro",
-   "realizador": "Louis Clichy",
-   "sinopse": "Beauce, anos 80. Christophe, de 11 anos, quer ser tão forte e robusto como o seu pai, um agricultor de poucas palavras, mas está sempre a inclinar-se e a cair. Preso a um colete ortopédico de ferro, descobre a música, o primeiro amor e a sua própria maneira de se manter de pé.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/crianca-de-ferro-e11a7.jpg",
-   "info": [
-    "90 min",
-    "M/12"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/crianca-de-ferro"
-  },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
-   "info": [
-    "122 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:cavalo-selvagem-nove": {
-   "titulo": "Cavalo Selvagem Nove",
-   "realizador": "Martin McDonagh",
-   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
-   "info": [
-    "132 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+  "batalha:yi-yi-1773152813931": {
+   "titulo": "Yi Yi",
+   "realizador": "Edward Yang",
+   "sinopse": "Estreado no Festival de Cannes, onde Edward Yang venceu o prémio de Melhor Realizador, e hoje amplamente aclamado como uma obra-prima, Yi Yi acompanha, ao longo de um ano, a vida de três gerações de uma família em Taipé. Iniciando o filme num casamento e terminando-o num funeral, Yang convida-nos a observar atentamente o quotidiano, transformando os mais pequenos gestos num retrato do ciclo da vida. Uma obra entre…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/yi_yi_batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/yi-yi-1773152813931/"
   },
   "trindade:a-bola-negra": {
    "titulo": "A Bola Negra",
@@ -2089,16 +2033,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
    "info": [
-    "135 min",
-    "M/14"
+    "82 min",
+    "M/12"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
   "trindade:paper-tiger-negocios-de-familia": {
    "titulo": "Paper Tiger – Negócios de Família",
@@ -2122,6 +2066,28 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/de-repente"
   },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+   "info": [
+    "135 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
+  },
   "trindade:rose": {
    "titulo": "Rose",
    "realizador": "Markus Schleinzer",
@@ -2143,6 +2109,17 @@
     "M/14"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/the-man-i-love"
+  },
+  "trindade:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
+   "info": [
+    "132 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
   },
   "trindade:naza": {
    "titulo": "Naza",
@@ -2209,6 +2186,17 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/hope"
+  },
+  "trindade:o-convite": {
+   "titulo": "O Convite",
+   "realizador": "Olivia Wilde",
+   "sinopse": "O casamento de Joe e Angela está por um fio. Numa noite que prometia ser apenas um jantar agradável, o casal convida os enigmáticos vizinhos do andar de cima. Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/INVITE_Still_1_crop-a42ac.jpg",
+   "info": [
+    "107 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/o-convite"
   },
   "trindade:gradiva": {
    "titulo": "Gradiva",
