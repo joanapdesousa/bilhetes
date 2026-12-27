@@ -1,40 +1,40 @@
 {
- "gerado": "2026-12-26T12:00+00:00",
+ "gerado": "2026-12-27T12:14+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-26T11:59+00:00",
+   "atualizado": "2026-12-27T12:13+00:00",
    "sessoes": 6
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-26T11:59+00:00",
+   "atualizado": "2026-12-27T12:13+00:00",
    "sessoes": 12
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-26T12:00+00:00",
-   "sessoes": 67
+   "atualizado": "2026-12-27T12:13+00:00",
+   "sessoes": 66
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-26T12:00+00:00",
+   "atualizado": "2026-12-27T12:13+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-26T12:00+00:00",
-   "sessoes": 13
+   "atualizado": "2026-12-27T12:13+00:00",
+   "sessoes": 15
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-26T12:00+00:00",
-   "sessoes": 42
+   "atualizado": "2026-12-27T12:13+00:00",
+   "sessoes": 34
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-26T12:00+00:00",
-   "sessoes": 20
+   "atualizado": "2026-12-27T12:14+00:00",
+   "sessoes": 16
   }
  },
  "sessoes": [
@@ -130,6 +130,20 @@
    "extra": ""
   },
   {
+   "cinema": "bat",
+   "data": "2027-01-10",
+   "hora": "17:15",
+   "filme": "batalha:hard-fast-and-beautiful-1773763811747",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2027-01-10",
+   "hora": "19:15",
+   "filme": "batalha:les-amants-du-pont-neuf-1774371578574",
+   "extra": ""
+  },
+  {
    "cinema": "cin",
    "data": "2026-12-28",
    "hora": "15:30",
@@ -169,13 +183,6 @@
    "data": "2026-12-30",
    "hora": "10:00",
    "filme": "cinemateca:20566",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-26",
-   "hora": "21:15",
-   "filme": "ideal:cavalo-selvagem-nove",
    "extra": ""
   },
   {
@@ -256,38 +263,10 @@
    "extra": "Segunda só com legendas em inglês"
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-26",
-   "hora": "11:00",
-   "filme": "nimas:2001-odisseia-no-espaco-1968",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-26",
-   "hora": "14:00",
-   "filme": "nimas:veludo-azul-1986",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-26",
-   "hora": "16:30",
-   "filme": "nimas:um-crime-no-expresso-do-oriente-1974",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-26",
-   "hora": "19:00",
-   "filme": "nimas:a-casa-encantada-1945",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-26",
-   "hora": "21:30",
-   "filme": "nimas:club-kid-2026",
+   "cinema": "ide",
+   "data": "2027-01-02",
+   "hora": "21:15",
+   "filme": "ideal:cavalo-selvagem-nove",
    "extra": ""
   },
   {
@@ -725,31 +704,31 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-26",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-10",
+   "hora": "10:00",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-26",
-   "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-10",
+   "hora": "14:00",
+   "filme": "nimas:o-leopardo-1963",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-26",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-10",
+   "hora": "17:30",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-26",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-10",
+   "hora": "21:30",
+   "filme": "nimas:sacanas-sem-lei-2009",
    "extra": ""
   },
   {
@@ -869,62 +848,6 @@
    "data": "2027-01-08",
    "hora": "21:00",
    "filme": "saojorge:ali-aqui-sessao-creditos-finais",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "14:30",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "16:00",
-   "filme": "trindade:paper-tiger-negocios-de-familia",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "18:00",
-   "filme": "trindade:de-repente",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-26",
-   "hora": "21:30",
-   "filme": "trindade:club-kid",
    "extra": ""
   },
   {
@@ -1286,60 +1209,6 @@
    "info": [],
    "url": "https://www.imdb.com/pt/title/tt15799564/"
   },
-  "nimas:2001-odisseia-no-espaco-1968": {
-   "titulo": "2001 – Odisseia no Espaço",
-   "realizador": "Stanley Kubrick",
-   "sinopse": "O filme segue uma viagem a Júpiter após a descoberta de um monólito alienígena que afecta a evolução humana. Baseado em contos do co-argumentista Arthur C. Clark, o filme faz uso da temática da viagem ao espaço para tratar questões existenciais acerca da evolução humana, do desenvolvimento tecnológico e da possibilidade de criar inteligência artificial. Tecnicamente inovador e cientificamente rigoroso, Odisseia no…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/bd37d22003b45820ca37089ec1192e01.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Sci-Fi | 2h29 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/2001-odisseia-no-espaco-1968"
-  },
-  "nimas:veludo-azul-1986": {
-   "titulo": "Veludo Azul",
-   "realizador": "David Lynch",
-   "sinopse": "O lado mais negro da vida numa pequena cidade norte-americana, por David Lynch. \"Veludo Azul\" é a obra mais aclamada deste cineasta. Trata-se da perda da inocência trazida pela mão do estudante Jeffrey Beaumont (Kyle MacLachlan) na suburbana cidade de Lumberton. Tudo começa quando Jeffrey encontra uma orelha humana num campo deserto. Pede ajuda a Sandy (Laura Dern), filha inocente de um polícia, para encontrar o…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/7hlgzjxlgyecs1mk3lsn3e72l5n.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 2h 01min | M/16 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/veludo-azul-1986"
-  },
-  "nimas:um-crime-no-expresso-do-oriente-1974": {
-   "titulo": "Um Crime no Expresso do Oriente",
-   "realizador": "Sidney Lumet",
-   "sinopse": "O sumptuoso Expresso do Oriente atravessa a Europa com um grupo de passageiros composto por aristocratas, burgueses e diplomatas. Entre os viajantes encontra-se o astuto detective belga Hercule Poirot, chamado a resolver o assassinato de um empresário americano a bordo do comboio.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnzzmzwmwowutm2nkzs00mwm0ltk1yzmtyzi4ogyymtnlntmwxkeyxkfqcgc_v1_fmjpg_ux656.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "2h08 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/um-crime-no-expresso-do-oriente-1974"
-  },
-  "nimas:a-casa-encantada-1945": {
-   "titulo": "A Casa Encantada",
-   "realizador": "Alfred Hitchcock",
-   "sinopse": "Uma psiquiatra protege a identidade de um paciente com amnésia acusado de homicídio enquanto tenta recuperar a sua memória.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/211.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "1h58 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/a-casa-encantada-1945"
-  },
-  "nimas:club-kid-2026": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
-   "info": [
-    "Comédia, Drama | 2h02 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
-  },
   "nimas:memorias-do-carcere-2026": {
    "titulo": "Memórias do Cárcere",
    "realizador": "Sérgio Graciano",
@@ -1492,6 +1361,16 @@
     "Drama, Comédia | 1h40 | M/12 | Cópia Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/the-grand-budapest-hotel-2014"
+  },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
   },
   "nimas:rocky-1976": {
    "titulo": "Rocky",
@@ -2022,16 +1901,21 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/yi-yi-1773152813931/"
   },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
-   "info": [
-    "155 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+  "batalha:hard-fast-and-beautiful-1773763811747": {
+   "titulo": "Hard, Fast and Beautiful!",
+   "realizador": "",
+   "sinopse": "Com assinatura de Ida Lupino — uma das vozes mais disruptivas do cinema estadunidense das décadas de 40 e 50 — e protagonizado por Claire Trevor, Hard, Fast and Beautiful! acompanha Florence Farley, uma jovem-prodígio do ténis californiano, dividida entre o talento que a leva à competição nacional e a pressão de uma mãe ambiciosa que vê na filha a oportunidade de ascensão social. Enquanto acumula vitórias em campo,…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/hard-fast-and-beautiful-ida-lupino-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/hard-fast-and-beautiful-1773763811747/"
+  },
+  "batalha:les-amants-du-pont-neuf-1774371578574": {
+   "titulo": "Les amants du Pont-Neuf",
+   "realizador": "Leos Carax",
+   "sinopse": "Alex (Denis Lavant) e Michèle (Juliette Binoche) são duas almas à deriva que se cruzam na ponte mais antiga de Paris. Ele vive na rua; ela perde gradualmente a visão. Num verão intenso, nasce um amor tão arrebatador quanto tóxico, vivido à margem da cidade e das suas regras. Filmado como um delírio romântico visual, este romance radical de Leos Carax transforma Paris num território de paixão absoluta, onde amar é…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/les-amants-du-pont-neuf-leos-carax-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/les-amants-du-pont-neuf-1774371578574/"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
@@ -2044,27 +1928,27 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
-  "trindade:paper-tiger-negocios-de-familia": {
-   "titulo": "Paper Tiger – Negócios de Família",
-   "realizador": "James Gray",
-   "sinopse": "No intenso e profundamente sentido drama de James Gray, dois irmãos envolvem-senum esquema que se revela bom demais para ser verdade. À medida que tentamsobreviver no perigoso mundo da máfia russa, os laços familiares começam adesfazer-se, com consequências que lhes mudarão a vida para sempre.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/papertiger7-477a3-scaled.jpg",
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
    "info": [
-    "116 min",
+    "135 min",
     "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/paper-tiger-negocios-de-familia"
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
-  "trindade:de-repente": {
-   "titulo": "De Repente",
-   "realizador": "Ryusuke Hamaguchi",
-   "sinopse": "Apesar da resistência da sua equipa, uma recém-nomeada directora de um lar de idosos, em Paris, tenta implementar uma filosofia de cuidado inovadora, baseada na escuta. Isto enquanto a amizade com uma encenadora japonesa, a lidar com um cancro terminal, aprofunda as suas noções de conexão com o outro. Corpo, pensamento e sintonia humana continuam a ser os alicerces do cinema de Hamaguchi.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/derepente1-60363.jpg",
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
    "info": [
-    "196 min",
-    "M/12"
+    "155 min",
+    "M/16"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/de-repente"
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
   "trindade:club-kid": {
    "titulo": "Club Kid",
@@ -2076,17 +1960,6 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
-   "info": [
-    "135 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:rose": {
    "titulo": "Rose",
