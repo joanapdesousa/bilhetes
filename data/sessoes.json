@@ -1,57 +1,43 @@
 {
- "gerado": "2026-12-27T12:14+00:00",
+ "gerado": "2026-12-28T14:57+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
-   "sessoes": 6
+   "atualizado": "2026-12-28T14:56+00:00",
+   "sessoes": 8
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
-   "sessoes": 12
+   "atualizado": "2026-12-28T14:56+00:00",
+   "sessoes": 7
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
-   "sessoes": 66
+   "atualizado": "2026-12-28T14:56+00:00",
+   "sessoes": 65
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
+   "atualizado": "2026-12-28T14:56+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
-   "sessoes": 15
+   "atualizado": "2026-12-28T14:56+00:00",
+   "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-27T12:13+00:00",
-   "sessoes": 34
+   "atualizado": "2026-12-28T14:56+00:00",
+   "sessoes": 24
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-27T12:14+00:00",
-   "sessoes": 16
+   "atualizado": "2026-12-28T14:57+00:00",
+   "sessoes": 11
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-27",
-   "hora": "15:15",
-   "filme": "batalha:o-meu-vizinho-totoro-1784282153184",
-   "extra": ""
-  },
-  {
-   "cinema": "bat",
-   "data": "2026-12-27",
-   "hora": "19:15",
-   "filme": "batalha:magnolia-1772024353014",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2026-12-30",
@@ -153,8 +139,22 @@
   {
    "cinema": "cin",
    "data": "2026-12-28",
+   "hora": "19:00",
+   "filme": "cinemateca:20589",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-28",
    "hora": "19:30",
    "filme": "cinemateca:20624",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-28",
+   "hora": "21:30",
+   "filme": "cinemateca:20622",
    "extra": ""
   },
   {
@@ -183,34 +183,6 @@
    "data": "2026-12-30",
    "hora": "10:00",
    "filme": "cinemateca:20566",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-27",
-   "hora": "11:00",
-   "filme": "ideal:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-27",
-   "hora": "14:00",
-   "filme": "ideal:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-27",
-   "hora": "18:30",
-   "filme": "ideal:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-27",
-   "hora": "21:15",
-   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
@@ -261,48 +233,6 @@
    "hora": "16:45",
    "filme": "ideal:fatherland",
    "extra": "Segunda só com legendas em inglês"
-  },
-  {
-   "cinema": "ide",
-   "data": "2027-01-02",
-   "hora": "21:15",
-   "filme": "ideal:cavalo-selvagem-nove",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-27",
-   "hora": "11:00",
-   "filme": "nimas:memorias-do-carcere-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-27",
-   "hora": "14:00",
-   "filme": "nimas:barry-lyndon-1975",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-27",
-   "hora": "17:15",
-   "filme": "nimas:in-the-mood-for-love-disponivel-para-amar-2000",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-27",
-   "hora": "19:15",
-   "filme": "nimas:tempo-suspenso-2024",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-27",
-   "hora": "21:15",
-   "filme": "nimas:morte-em-veneza-1971",
-   "extra": ""
   },
   {
    "cinema": "nim",
@@ -732,38 +662,31 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-27",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-11",
+   "hora": "13:00",
+   "filme": "nimas:nostalgia-1983-1983",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-27",
-   "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-11",
+   "hora": "15:30",
+   "filme": "nimas:club-kid-2026",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-27",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-11",
+   "hora": "18:00",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-27",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-28",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-11",
+   "hora": "22:00",
+   "filme": "nimas:cronicas-de-franca-do-liberty-kansas-evening-sun-2021",
    "extra": ""
   },
   {
@@ -848,76 +771,6 @@
    "data": "2027-01-08",
    "hora": "21:00",
    "filme": "saojorge:ali-aqui-sessao-creditos-finais",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "14:30",
-   "filme": "trindade:minotauro",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "16:00",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "17:15",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "19:30",
-   "filme": "trindade:rose",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "21:15",
-   "filme": "trindade:the-man-i-love",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-27",
-   "hora": "21:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "14:30",
-   "filme": "trindade:cavalo-selvagem-nove",
    "extra": ""
   },
   {
@@ -1091,17 +944,6 @@
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20624": {
-   "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
-   "realizador": "",
-   "sinopse": "",
-   "cartaz": "",
-   "info": [
-    "Sessão especial",
-    "Sala Luís de Pina"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20624&ciclo=2139"
-  },
   "cinemateca:20648": {
    "titulo": "Don't Give Up The Ship",
    "realizador": "Norman Taurog",
@@ -1112,7 +954,42 @@
     "O Que Quero Ver",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20648&ciclo=2150"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20648"
+  },
+  "cinemateca:20589": {
+   "titulo": "Mikaeri No To",
+   "realizador": "Hiroshi Shimizu",
+   "sinopse": "Adaptação de uma obra de Yoshio Toyoshima escrita a partir de notas de Ryuji Kumano (responsável por uma instituição de delinquência juvenil), a narrativa em vinhetas segue as tensões quotidianas de professores e alunos de uma escola-reformatório de montanha, próxima de uma linha de comboios sem estação. As personagens – entre as mais novas, ditas problemáticas, rapazes e raparigas de estratos sociais diferentes…",
+   "cartaz": "",
+   "info": [
+    "Japão, 1941 - 111 min",
+    "Hiroshi Shimizu, a Luz do Movimento",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20589"
+  },
+  "cinemateca:20624": {
+   "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
+   "realizador": "",
+   "sinopse": "",
+   "cartaz": "",
+   "info": [
+    "Sessão especial",
+    "Sala Luís de Pina"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20624"
+  },
+  "cinemateca:20622": {
+   "titulo": "Lazybones",
+   "realizador": "Frank Borzage",
+   "sinopse": "Primeiro filme de Borzage na Fox, LAZYBONES é para Hervé Dumont a mais conseguida obra do autor feita para este estúdio até 7TH HEAVEN. Numa “trajetória próxima de Tchekov, triste sem ser amarga” (Dumont, ainda), mas passando por muitos registos (mais cómicos, mais dramáticos) segue-se uma história dividida por várias épocas temporais (um pouco como acontece em SECRETS, e o argumento é, mais uma vez, de Frances…",
+   "cartaz": "",
+   "info": [
+    "Estados Unidos, 1925 - 78 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20622"
   },
   "cinemateca:20649": {
    "titulo": "Black Beauty",
@@ -1201,69 +1078,6 @@
    "info": [],
    "url": "https://nitratofilmes.com/filmes/fatherland/"
   },
-  "ideal:cavalo-selvagem-nove": {
-   "titulo": "Cavalo Selvagem Nove",
-   "realizador": "Martin McDonagh",
-   "sinopse": "",
-   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/wh9_68x98.jpg",
-   "info": [],
-   "url": "https://www.imdb.com/pt/title/tt15799564/"
-  },
-  "nimas:memorias-do-carcere-2026": {
-   "titulo": "Memórias do Cárcere",
-   "realizador": "Sérgio Graciano",
-   "sinopse": "Acusados de adultério, Ana Augusta Plácido e Camilo Castelo Branco foram encarcerados durante mais de um ano na Cadeia da Relação do Porto, ela em Junho de 1860, ele em Outubro do mesmo ano, após uma aventurosa fuga à justiça por terras do Norte.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/memorias-do-carcere.jpg",
-   "info": [
-    "sessão especial",
-    "Apresentação por Sérgio Graciano e Paulo Branco",
-    "Drama | 2h47 | M/12"
-   ],
-   "url": "https://medeiafilmes.com/filmes/memorias-do-carcere-2026"
-  },
-  "nimas:barry-lyndon-1975": {
-   "titulo": "Barry Lyndon",
-   "realizador": "Stanley Kubrick",
-   "sinopse": "“As personagens de filmes como Barry Lyndon beneficiam de súbito de uma opacidade que provoca uma comoção tão forte que faz delas, a meu ver, personagens de ‘cinema’.” S.D.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/barry-lyndon-1.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "3h04 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/barry-lyndon-1975"
-  },
-  "nimas:in-the-mood-for-love-disponivel-para-amar-2000": {
-   "titulo": "In the Mood For Love — Disponível Para Amar",
-   "realizador": "Wong Kar Wai",
-   "sinopse": "Um retrato delicado de uma história de amor pouco convencional. Enquadrado pela sublime paleta de cores e pelos íntimos slow-motions de Wong Kar Wai, o filme viaja através dos olhares enigmáticos de dois indivíduos que, depois de se mudarem para o mesmo prédio com os seus parceiros ausentes, começam a acreditar que os seus respectivos esposos estão a ter um caso. Na sua solidão e aborrecimento, Chow e Su tornam-se…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/in_the_mood_for_love_poster_70x100_version_2020.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Romance | 1h 38min | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/in-the-mood-for-love-disponivel-para-amar-2000"
-  },
-  "nimas:tempo-suspenso-2024": {
-   "titulo": "Tempo Suspenso",
-   "realizador": "Olivier Assayas",
-   "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/tempo_suspenso_poster_digital.jpg",
-   "info": [
-    "Drama | 1h45 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
-  },
-  "nimas:morte-em-veneza-1971": {
-   "titulo": "Morte em Veneza",
-   "realizador": "Luchino Visconti",
-   "sinopse": "A partir da escrita de Thomas Mann, esta é uma das mais belas obras filmadas nesta cidade que fascinou os grandes escritores, pintores e cineastas, e uma “obra-prima absoluta” segundo Freddy Buache.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/ylcpjepslyy2bv5dypicfaov0ic.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 2h 10min | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/morte-em-veneza-1971"
-  },
   "nimas:sonata-de-outono-1978": {
    "titulo": "Sonata de Outono",
    "realizador": "Ingmar Bergman",
@@ -1329,6 +1143,16 @@
     "1h33 | M/12 | Cópia Digital Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/relatorio-confidencial-1955"
+  },
+  "nimas:tempo-suspenso-2024": {
+   "titulo": "Tempo Suspenso",
+   "realizador": "Olivier Assayas",
+   "sinopse": "Abril de 2020. Etienne, realizador de cinema, e o seu irmão Paul, jornalista de música, passam o confinamento juntos na casa onde cresceram, na companhia das suas novas companheiras, Morgane e Carole. Cada divisão e objeto fá-los recordar a sua infância e desperta memórias dos que estão ausentes: os pais, os vizinhos… Quão distantes estão os dois irmãos um do outro e das raízes que partilham? À medida que o mundo à…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/tempo_suspenso_poster_digital.jpg",
+   "info": [
+    "Drama | 1h45 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/tempo-suspenso-2024"
   },
   "nimas:fatherland-2026": {
    "titulo": "Fatherland",
@@ -1786,6 +1610,28 @@
    ],
    "url": "https://medeiafilmes.com/filmes/werwulf-2026"
   },
+  "nimas:nostalgia-1983-1983": {
+   "titulo": "Nostalgia (1983)",
+   "realizador": "Andrei Tarkovsky",
+   "sinopse": "Um poeta russo, sentindo-se aprisionado pela fama e por um casamento infeliz, parte à procura do seu passado cultural em Itália. Viaja pela Toscana com Eugenia, a sua intérprete italiana. Um encontro com Domenico, um velho aparentemente lunático, acaba por permitir ao escritor compreender o segredo da sua própria nostalgia.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/nostalgia1.jpeg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 2h05 | M/16 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/nostalgia-1983-1983"
+  },
+  "nimas:cronicas-de-franca-do-liberty-kansas-evening-sun-2021": {
+   "titulo": "Crónicas de França do Liberty, Kansas, Evening Sun",
+   "realizador": "Wes Anderson",
+   "sinopse": "Depois da decisão de aguardar um ano pela estreia mundial em Cannes, The French Dispatch parte na sua expedição pela conquista de espectadores. Assim como Um Peixe Fora de Água era em parte um tributo às viagens exploratórias do popular oceanógrafo francês Jacques Cousteau, também o mais recente filme de Wes Anderson é uma homenagem paródica e nostálgica aos editores e jornalistas destemidos e aventurosos de…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/french_dispatch_poster_quote_68x98_1bleed_pt_brevemente.jpg",
+   "info": [
+    "Ciclo Léa Seydoux",
+    "Comédia, Drama | 1h 43min | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/cronicas-de-franca-do-liberty-kansas-evening-sun-2021"
+  },
   "saojorge:ali-aqui-sessao-creditos-finais": {
    "titulo": "Ali, Aqui",
    "realizador": "",
@@ -1796,22 +1642,6 @@
     "Sessão Créditos Finais"
    ],
    "url": "https://cinemasaojorge.pt/evento/ali-aqui-sessao-creditos-finais/"
-  },
-  "batalha:o-meu-vizinho-totoro-1784282153184": {
-   "titulo": "O Meu Vizinho Totoro",
-   "realizador": "Hayao Miyazaki",
-   "sinopse": "Duas irmãs, Satsuki e Mei, mudam-se com o pai para o interior do Japão para ficarem mais perto da mãe, internada num hospital. Numa floresta próxima, descobrem um universo encantado habitado por criaturas fantásticas. É aí que conhecem Totoro, a maior delas, e iniciam uma amizade que transforma o seu dia a dia. Embora anterior à filmografia de Satoshi Kon, O Meu Vizinho Totoro evoca o mesmo momento de efervescência…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/totoro-miyazaki-batalha-cinema.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/o-meu-vizinho-totoro-1784282153184/"
-  },
-  "batalha:magnolia-1772024353014": {
-   "titulo": "Magnolia",
-   "realizador": "Paul Thomas Anderson",
-   "sinopse": "Profunda reflexão sobre as coincidências da vida, Magnolia segue os caminhos de uma série de personagens em San Fernando Valley, na Califórnia. Ao longo de 24 horas, entrelaçam-se as histórias de um produtor televisivo que procura reconciliar-se com o filho, um apresentador confrontado com a erosão dos laços familiares e um polícia solitário. Protagonizado por Tom Cruise, Julianne Moore, Philip Seymour Hoffman e…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/magnolia-paul-thomas-anderson-batalha.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/magnolia-1772024353014/"
   },
   "batalha:cow-1783612285978": {
    "titulo": "Cow",
@@ -1917,38 +1747,16 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/les-amants-du-pont-neuf-1774371578574/"
   },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+  "trindade:naza": {
+   "titulo": "Naza",
+   "realizador": "Yuval Abraham & Rachel Szor",
+   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
    "info": [
-    "82 min",
-    "M/12"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
-  },
-  "trindade:minotauro": {
-   "titulo": "Minotauro",
-   "realizador": "Andrei Zvyagintsev",
-   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
-   "info": [
-    "135 min",
+    "80 min",
     "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
-  },
-  "trindade:a-bola-negra": {
-   "titulo": "A Bola Negra",
-   "realizador": "Javier Calvo & Javier Ambrossi",
-   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
-   "info": [
-    "155 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+   "url": "https://cinematrindade.pt/pt/filmes/naza"
   },
   "trindade:club-kid": {
    "titulo": "Club Kid",
@@ -1961,49 +1769,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/club-kid"
   },
-  "trindade:rose": {
-   "titulo": "Rose",
-   "realizador": "Markus Schleinzer",
-   "sinopse": "No início do século XVII, um soldado chega a uma remota aldeia protestante na Alemanha, alegando ser o herdeiro de uma casa de campo abandonada. Embora demonstre ser um homem de bem, as suspeitas dos moradores aumentam, até que o obrigam a um confronto decisivo.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/rose1-11d29.jpg",
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
    "info": [
-    "94 min",
-    "M/14"
+    "82 min",
+    "M/12"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/rose"
-  },
-  "trindade:the-man-i-love": {
-   "titulo": "The Man I Love",
-   "realizador": "Ira Sachs",
-   "sinopse": "Finais da década de 1980, Nova Iorque. Jimmy George, um carismático artista de *Downtown*, rebela-se contra a sua própria mortalidade ao lançar-se num novo papel, numa relação imprudente e no acolhimento da sua comunidade criativa.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/THE-MAN-I-LOVE-PHOTO-3-c-Jac-Martinez-TMIL-Inc.-2000-2000-1125-1125-crop-fill-c8658.jpg",
-   "info": [
-    "95 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/the-man-i-love"
-  },
-  "trindade:cavalo-selvagem-nove": {
-   "titulo": "Cavalo Selvagem Nove",
-   "realizador": "Martin McDonagh",
-   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
-   "info": [
-    "132 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
-  },
-  "trindade:naza": {
-   "titulo": "Naza",
-   "realizador": "Yuval Abraham & Rachel Szor",
-   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
-   "info": [
-    "80 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/naza"
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
   "trindade:josephine-fragmentos-de-um-crime": {
    "titulo": "Josephine",
@@ -2016,6 +1791,17 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/josephine-fragmentos-de-um-crime"
   },
+  "trindade:a-bola-negra": {
+   "titulo": "A Bola Negra",
+   "realizador": "Javier Calvo & Javier Ambrossi",
+   "sinopse": "La Bola Negra conta as histórias interligadas de três homens em três épocas diferentes. Três vidas intimamente ligadas pela sexualidade e pelo desejo, pela dor e pela herança, e por uma das últimas obras inacabadas de Federico García Lorca.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/bolanegra_website-0fbf0.jpg",
+   "info": [
+    "155 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
+  },
   "trindade:jules-e-jim": {
    "titulo": "Jules e Jim",
    "realizador": "François Truffaut",
@@ -2026,6 +1812,17 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/jules-e-jim"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
+   "info": [
+    "135 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
   "trindade:holy-motors": {
    "titulo": "Holy Motors",
@@ -2059,6 +1856,17 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/hope"
+  },
+  "trindade:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
+   "info": [
+    "132 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
   },
   "trindade:o-convite": {
    "titulo": "O Convite",
