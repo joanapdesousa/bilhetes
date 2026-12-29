@@ -1,40 +1,40 @@
 {
- "gerado": "2026-12-28T14:57+00:00",
+ "gerado": "2026-12-29T14:06+00:00",
  "estado": {
   "cin": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
-   "sessoes": 8
+   "atualizado": "2026-12-29T14:03+00:00",
+   "sessoes": 6
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
-   "sessoes": 7
+   "atualizado": "2026-12-29T14:04+00:00",
+   "sessoes": 6
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
-   "sessoes": 65
+   "atualizado": "2026-12-29T14:04+00:00",
+   "sessoes": 64
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
+   "atualizado": "2026-12-29T14:04+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
+   "atualizado": "2026-12-29T14:04+00:00",
    "sessoes": 13
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-28T14:56+00:00",
-   "sessoes": 24
+   "atualizado": "2026-12-29T14:04+00:00",
+   "sessoes": 17
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-28T14:57+00:00",
-   "sessoes": 11
+   "atualizado": "2026-12-29T14:06+00:00",
+   "sessoes": 30
   }
  },
  "sessoes": [
@@ -131,34 +131,6 @@
   },
   {
    "cinema": "cin",
-   "data": "2026-12-28",
-   "hora": "15:30",
-   "filme": "cinemateca:20648",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-28",
-   "hora": "19:00",
-   "filme": "cinemateca:20589",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-28",
-   "hora": "19:30",
-   "filme": "cinemateca:20624",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-28",
-   "hora": "21:30",
-   "filme": "cinemateca:20622",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
    "data": "2026-12-29",
    "hora": "10:00",
    "filme": "cinemateca:20568",
@@ -174,8 +146,22 @@
   {
    "cinema": "cin",
    "data": "2026-12-29",
+   "hora": "19:00",
+   "filme": "cinemateca:20590",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-29",
    "hora": "19:30",
    "filme": "cinemateca:20650",
+   "extra": ""
+  },
+  {
+   "cinema": "cin",
+   "data": "2026-12-29",
+   "hora": "21:30",
+   "filme": "cinemateca:20623",
    "extra": ""
   },
   {
@@ -183,13 +169,6 @@
    "data": "2026-12-30",
    "hora": "10:00",
    "filme": "cinemateca:20566",
-   "extra": ""
-  },
-  {
-   "cinema": "ide",
-   "data": "2026-12-28",
-   "hora": "14:00",
-   "filme": "ideal:club-kid",
    "extra": ""
   },
   {
@@ -232,41 +211,6 @@
    "data": "2026-12-31",
    "hora": "16:45",
    "filme": "ideal:fatherland",
-   "extra": "Segunda só com legendas em inglês"
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-28",
-   "hora": "13:00",
-   "filme": "nimas:sonata-de-outono-1978",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-28",
-   "hora": "15:00",
-   "filme": "nimas:shining-1980",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-28",
-   "hora": "17:45",
-   "filme": "nimas:a-dama-de-xangai-1947",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-28",
-   "hora": "19:45",
-   "filme": "nimas:dr-estranhoamor-1964",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-28",
-   "hora": "22:00",
-   "filme": "nimas:crash-1996",
    "extra": ""
   },
   {
@@ -690,24 +634,31 @@
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-28",
+   "cinema": "nim",
+   "data": "2027-01-12",
+   "hora": "13:30",
+   "filme": "nimas:a-sede-do-mal-1958",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-12",
+   "hora": "15:30",
+   "filme": "nimas:a-mosca-1986",
+   "extra": ""
+  },
+  {
+   "cinema": "nim",
+   "data": "2027-01-12",
    "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "filme": "nimas:meia-luz-1944",
    "extra": ""
   },
   {
-   "cinema": "nos",
-   "data": "2026-12-28",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-28",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "cinema": "nim",
+   "data": "2027-01-12",
+   "hora": "19:30",
+   "filme": "nimas:aqui-2026",
    "extra": ""
   },
   {
@@ -762,6 +713,160 @@
   {
    "cinema": "nos",
    "data": "2026-12-30",
+   "hora": "23:50",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2026-12-31",
+   "hora": "11:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2026-12-31",
+   "hora": "15:20",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-02",
+   "hora": "13:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-02",
+   "hora": "17:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-02",
+   "hora": "20:30",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-02",
+   "hora": "23:50",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-03",
+   "hora": "13:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-03",
+   "hora": "17:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-03",
+   "hora": "20:30",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-03",
+   "hora": "23:50",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-04",
+   "hora": "13:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-04",
+   "hora": "17:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-04",
+   "hora": "20:30",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-04",
+   "hora": "23:50",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-05",
+   "hora": "13:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-05",
+   "hora": "17:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-05",
+   "hora": "20:30",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-06",
+   "hora": "00:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-06",
+   "hora": "13:40",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-06",
+   "hora": "17:00",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-06",
+   "hora": "20:30",
+   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
+   "extra": ""
+  },
+  {
+   "cinema": "nos",
+   "data": "2027-01-06",
    "hora": "23:50",
    "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
    "extra": ""
@@ -771,55 +876,6 @@
    "data": "2027-01-08",
    "hora": "21:00",
    "filme": "saojorge:ali-aqui-sessao-creditos-finais",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "16:00",
-   "filme": "trindade:naza",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "17:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "17:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "19:15",
-   "filme": "trindade:josephine-fragmentos-de-um-crime",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-28",
-   "hora": "21:30",
-   "filme": "trindade:jules-e-jim",
    "extra": ""
   },
   {
@@ -840,14 +896,14 @@
    "cinema": "tri",
    "data": "2026-12-29",
    "hora": "17:30",
-   "filme": "trindade:fatherland",
+   "filme": "trindade:holy-motors",
    "extra": ""
   },
   {
    "cinema": "tri",
    "data": "2026-12-29",
    "hora": "17:30",
-   "filme": "trindade:holy-motors",
+   "filme": "trindade:fatherland",
    "extra": ""
   },
   {
@@ -944,52 +1000,16 @@
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20648": {
-   "titulo": "Don't Give Up The Ship",
-   "realizador": "Norman Taurog",
-   "sinopse": "Um dos melhores filmes com Jerry Lewis antes de se estrear na realização, já separado do seu parceiro cinematográfico, Dean Martin. Em DON’T GIVE UP THE SHIP Jerry é um oficial da marinha que perde o seu couraçado durante a guerra e não se recorda onde nem como. Um filme divertidíssimo.",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1959 - 89 min",
-    "O Que Quero Ver",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20648"
-  },
-  "cinemateca:20589": {
-   "titulo": "Mikaeri No To",
-   "realizador": "Hiroshi Shimizu",
-   "sinopse": "Adaptação de uma obra de Yoshio Toyoshima escrita a partir de notas de Ryuji Kumano (responsável por uma instituição de delinquência juvenil), a narrativa em vinhetas segue as tensões quotidianas de professores e alunos de uma escola-reformatório de montanha, próxima de uma linha de comboios sem estação. As personagens – entre as mais novas, ditas problemáticas, rapazes e raparigas de estratos sociais diferentes…",
-   "cartaz": "",
-   "info": [
-    "Japão, 1941 - 111 min",
-    "Hiroshi Shimizu, a Luz do Movimento",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20589"
-  },
-  "cinemateca:20624": {
-   "titulo": "O Ah! Das Coisas - «Nos Quartos das Freiras Não Há Espelhos» 7 de Abril (2020) |…",
+  "cinemateca:20568": {
+   "titulo": "Brinquedos Óticos",
    "realizador": "",
    "sinopse": "",
    "cartaz": "",
    "info": [
-    "Sessão especial",
-    "Sala Luís de Pina"
+    "Cinemateca Júnior | Especial Férias",
+    "Biblioteca da Cinemateca"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20624"
-  },
-  "cinemateca:20622": {
-   "titulo": "Lazybones",
-   "realizador": "Frank Borzage",
-   "sinopse": "Primeiro filme de Borzage na Fox, LAZYBONES é para Hervé Dumont a mais conseguida obra do autor feita para este estúdio até 7TH HEAVEN. Numa “trajetória próxima de Tchekov, triste sem ser amarga” (Dumont, ainda), mas passando por muitos registos (mais cómicos, mais dramáticos) segue-se uma história dividida por várias épocas temporais (um pouco como acontece em SECRETS, e o argumento é, mais uma vez, de Frances…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1925 - 78 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20622"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20568"
   },
   "cinemateca:20649": {
    "titulo": "Black Beauty",
@@ -1001,7 +1021,19 @@
     "O Que Quero Ver",
     "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20649&ciclo=2150"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20649"
+  },
+  "cinemateca:20590": {
+   "titulo": "Utaonna Oboegaki",
+   "realizador": "Hiroshi Shimizu",
+   "sinopse": "Narrativa histórica do autossacrifício de uma mulher, este filme de Shimizu de ambiente e motivo próximo de Mizoguchi, mantém intacta a ambiguidade, as ressonâncias contemporâneas e a mestria da mise-en-scène do seu autor. A história da artista itinerante ambientada na Era Meiji foi imaginada por Shimizu para Yaeko Mizutani, uma grande atriz de teatro: uma artista itinerante (atriz e dançarina) em dificuldades…",
+   "cartaz": "",
+   "info": [
+    "Japão, 1941 - 98 min",
+    "Hiroshi Shimizu, a Luz do Movimento",
+    "Sala M. Félix Ribeiro"
+   ],
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20590"
   },
   "cinemateca:20650": {
    "titulo": "Parabéns, Senhor Vicente!",
@@ -1009,22 +1041,23 @@
    "sinopse": "Coprodução luso-espanhola, PARABÉNS, SENHOR VICENTE! é um dos filmes menos conhecidos de Arthur Duarte. Como dizia a publicidade da época, uma história simples de gente simples. Previsível e pouco imaginativo, acrescentou pouco à carreira de Arthur Duarte. Salvam-se os atores, sobretudo Ana Paula e Virgílio Teixeira.",
    "cartaz": "",
    "info": [
-    "Portugal, 1954 - 88 min",
+    "Portugal, 1954 - 79 min",
     "O Que Quero Ver",
     "Sala Luís de Pina"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20650&ciclo=2150"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20650"
   },
-  "cinemateca:20568": {
-   "titulo": "Brinquedos Óticos",
-   "realizador": "",
-   "sinopse": "",
+  "cinemateca:20623": {
+   "titulo": "The River",
+   "realizador": "Frank Borzage",
+   "sinopse": "\"Entalado\" entre duas das obras-primas maiores de Borzage (e de todo o cinema mudo), STREET ANGEL e LUCKY STAR, ambas com Janet Gaynor e Charles Farrell, THE RIVER mantém a estrela masculina mas põe-na a contracenar com Mary Duncan. O destino do filme foi funesto como os tons com que é pintado o romance no filme: mal recebido pelo público e pela crítica (salvo, pelo menos, a francesa), acabou por se tornar um dos…",
    "cartaz": "",
    "info": [
-    "Cinemateca Júnior | Especial Férias",
-    "Biblioteca da Cinemateca"
+    "Estados Unidos, 1929 - 57 min",
+    "Frank Borzage – O Lugar Mais Sagrado",
+    "Sala M. Félix Ribeiro"
    ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20568&ciclo=2152"
+   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20623"
   },
   "cinemateca:20566": {
    "titulo": "Home Alone",
@@ -1077,61 +1110,6 @@
    "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-29.jpg",
    "info": [],
    "url": "https://nitratofilmes.com/filmes/fatherland/"
-  },
-  "nimas:sonata-de-outono-1978": {
-   "titulo": "Sonata de Outono",
-   "realizador": "Ingmar Bergman",
-   "sinopse": "Charlotte Andergast, uma bem sucedida pianista de concerto, acaba de perder Leonardo, o homem com quem vivia há muitos anos. A filha Eva, que está casada há alguns anos com um clérigo e vive numa pequena cidade da Noruega, pede à mãe para a visitar. Durante alguns dias, as duas mulheres confrontam-se, numa longa e dolorosa experiência.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/sonata_de_outono_capa_poster.jpg",
-   "info": [
-    "Ciclo Ingrid Bergman",
-    "Drama | 1h39 | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/sonata-de-outono-1978"
-  },
-  "nimas:shining-1980": {
-   "titulo": "Shining",
-   "realizador": "Stanley Kubrick",
-   "sinopse": "Jack Torrence, escritor e antigo professor, aceita trabalhar como guarda do Overlook Hotel, um lugar remoto cujo historial de violência explica o clima de tensão que aí se vive. À medida que o próprio Jack fica cada vez mais perturbado e agressivo, o seu filho, Danny, procura usar os seus poderes telepáticos – o “shining” – para estabelecer uma ligação com o exterior. Ainda que classificá-lo como terror psicológico…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/the-shining-poster.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Terror | 2h 26min | M/16 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/shining-1980"
-  },
-  "nimas:a-dama-de-xangai-1947": {
-   "titulo": "A Dama de Xangai",
-   "realizador": "Orson Welles",
-   "sinopse": "“O filme que mais me influenciou foi A Dama de Xangai.” – J-LG",
-   "cartaz": "https://medeiafilmes.com/uploads/library/the_lady_from_shanghai_1947_poster.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "1h 27min | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/a-dama-de-xangai-1947"
-  },
-  "nimas:dr-estranhoamor-1964": {
-   "titulo": "Dr. Estranhoamor",
-   "realizador": "Stanley Kubrick",
-   "sinopse": "Esta comédia negra sobre o nuclear em plena Guerra Fria é uma das obras-primas de Kubrick, com fabulosas actuações, destacando-se Peter Sellers, que interpreta de forma sublime várias personagens.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bzwi3ztmxnjctmjdlns00nmuwlwfim2ytzduyy2i3n2mxyte0xkeyxkfqcgdeqxvynzkwmjq5nzm_v1.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "1h35 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/dr-estranhoamor-1964"
-  },
-  "nimas:crash-1996": {
-   "titulo": "Crash",
-   "realizador": "David Cronenberg",
-   "sinopse": "Um dos maiores êxitos da carreira de David Cronenberg e, também, um dos seus filmes mais controversos e polémicos. Adaptado do romance de J.G. Ballard, “Crash” é um filme demencial sobre o fascínio do sexo e da morte sobre rodas. Trata-se de uma macabra visão sobre a combinação entre erotismo e mutilação, autodestruição calculada e desejo sexual, morte violenta e acidentes rodoviários. James Ballard (James Spader),…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/crash_poster_web.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 1h 40min | M/18 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/crash-1996"
   },
   "nimas:relatorio-confidencial-1955": {
    "titulo": "Relatório Confidencial",
@@ -1632,6 +1610,28 @@
    ],
    "url": "https://medeiafilmes.com/filmes/cronicas-de-franca-do-liberty-kansas-evening-sun-2021"
   },
+  "nimas:a-sede-do-mal-1958": {
+   "titulo": "A Sede do Mal",
+   "realizador": "Orson Welles",
+   "sinopse": "“Sentimo-nos plenos com tanta poesia e tanta arte. [São filmes assim] que trazem o cinema de volta à vida e que nos envergonham por nos termos deixado cair na indulgência das empresas construídas com um pouco de talento e muitos lugares comuns.” – François Truffaut",
+   "cartaz": "https://medeiafilmes.com/uploads/library/touch_of_evil_1958_poster.jpg",
+   "info": [
+    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
+    "Drama | 1h51 | M/12 | Cópia Restaurada 4K"
+   ],
+   "url": "https://medeiafilmes.com/filmes/a-sede-do-mal-1958"
+  },
+  "nimas:meia-luz-1944": {
+   "titulo": "Meia-Luz",
+   "realizador": "George Cukor",
+   "sinopse": "As luzes acendem e apagam-se sozinhas. Ouvem-se passos do velho sotão fechado. Acontecimentos misteriosos que apenas a jovem e vulnerável Paula vê e ouve; e acontecimentos que a levam a duvidar da sua própria sanidade - exactamente o que o seu traiçoeiro esposo Gregory pretende. Realizado por George Cukor, Meia-Luz é um exercício brilhante na arte do suspense. Ingrid Bergman conquistou o seu primeiro Óscar pelo…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/gaslight_1944_poster.jpg",
+   "info": [
+    "Ciclo Ingrid Bergman",
+    "1h54 | M/12 | Cópia Restaurada"
+   ],
+   "url": "https://medeiafilmes.com/filmes/meia-luz-1944"
+  },
   "saojorge:ali-aqui-sessao-creditos-finais": {
    "titulo": "Ali, Aqui",
    "realizador": "",
@@ -1747,50 +1747,6 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/les-amants-du-pont-neuf-1774371578574/"
   },
-  "trindade:naza": {
-   "titulo": "Naza",
-   "realizador": "Yuval Abraham & Rachel Szor",
-   "sinopse": "Filmado à noite dos telhados de Tel Aviv, este documentário investigativo examina as vítimas civis das operações militares de Israel em Gaza e os sistemas por trás dos assassinatos seletivos de palestinos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/naza2-64569.jpg",
-   "info": [
-    "80 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/naza"
-  },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
-   "info": [
-    "122 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
-   "info": [
-    "82 min",
-    "M/12"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
-  },
-  "trindade:josephine-fragmentos-de-um-crime": {
-   "titulo": "Josephine",
-   "realizador": "Beth de Araújo",
-   "sinopse": "Josephine é o segundo filme da realizadora Beth de Araújo (Suaves e Silenciosas), com Mason Reeves, Channing Tatum e Gemma Chan. Grande vencedor da última edição do Festival de Sundance, o filme conquistou o Grande Prémio do Júri e o Prémio do Público na competição de ficção norte-americana. Depois de presenciar acidentalmente um crime no Golden Gate Park, Josephine, de 8 anos, passa a ter comportamentos…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Josephine2-94f0e.jpg",
-   "info": [
-    "121 min",
-    "M/14"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/josephine-fragmentos-de-um-crime"
-  },
   "trindade:a-bola-negra": {
    "titulo": "A Bola Negra",
    "realizador": "Javier Calvo & Javier Ambrossi",
@@ -1801,17 +1757,6 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
-  },
-  "trindade:jules-e-jim": {
-   "titulo": "Jules e Jim",
-   "realizador": "François Truffaut",
-   "sinopse": "Com início em Paris, em 1912, e ao longo de mais de vinte e cinco anos, acompanha-se a relação entre dois artistas e amigos, Jules e Jim, e Catherine, a mulher determinada que se torna o centro da obsessão de ambos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Jules-e-Jim-de-Francois-Truffaut-6ced7.jpg",
-   "info": [
-    "105 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/jules-e-jim"
   },
   "trindade:minotauro": {
    "titulo": "Minotauro",
@@ -1834,6 +1779,28 @@
     "M/16"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/holy-motors"
+  },
+  "trindade:fatherland": {
+   "titulo": "Fatherland",
+   "realizador": "Paweł Pawlikowski",
+   "sinopse": "No auge da Guerra Fria, \"Pátria\" centra-se na relação entre o escritor Thomas Mann e a sua filha Erika — atriz, escritora e piloto de ralis — enquanto embarcam numa viagem de carro num Buick preto através de uma Alemanha em ruínas.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Fatherland-1-1536x864-1-af88a.jpg",
+   "info": [
+    "82 min",
+    "M/12"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/fatherland"
+  },
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
   },
   "trindade:disponivel-para-amar": {
    "titulo": "Disponível Para Amar",
