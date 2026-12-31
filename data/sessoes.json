@@ -1,50 +1,44 @@
 {
- "gerado": "2026-12-30T13:18+00:00",
+ "gerado": "2026-12-31T13:36+00:00",
  "estado": {
   "cin": {
-   "ok": true,
+   "ok": false,
    "atualizado": "2026-12-30T13:15+00:00",
-   "sessoes": 4
+   "sessoes": 4,
+   "erro": "nenhuma sessão encontrada"
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-30T13:15+00:00",
-   "sessoes": 4
+   "atualizado": "2026-12-31T13:33+00:00",
+   "sessoes": 19
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-30T13:15+00:00",
-   "sessoes": 63
+   "atualizado": "2026-12-31T13:33+00:00",
+   "sessoes": 59
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-30T13:15+00:00",
+   "atualizado": "2026-12-31T13:33+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-30T13:16+00:00",
+   "atualizado": "2026-12-31T13:33+00:00",
    "sessoes": 14
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-30T13:16+00:00",
-   "sessoes": 14
+   "atualizado": "2026-12-31T13:34+00:00",
+   "sessoes": 55
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-30T13:18+00:00",
-   "sessoes": 26
+   "atualizado": "2026-12-31T13:36+00:00",
+   "sessoes": 21
   }
  },
  "sessoes": [
-  {
-   "cinema": "bat",
-   "data": "2026-12-30",
-   "hora": "19:15",
-   "filme": "batalha:cow-1783612285978",
-   "extra": ""
-  },
   {
    "cinema": "bat",
    "data": "2027-01-03",
@@ -137,87 +131,143 @@
    "extra": ""
   },
   {
-   "cinema": "cin",
-   "data": "2026-12-30",
-   "hora": "10:00",
-   "filme": "cinemateca:20566",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-30",
-   "hora": "15:30",
-   "filme": "cinemateca:20612",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-30",
-   "hora": "18:00",
-   "filme": "cinemateca:20641",
-   "extra": ""
-  },
-  {
-   "cinema": "cin",
-   "data": "2026-12-30",
-   "hora": "19:30",
-   "filme": "cinemateca:20651",
+   "cinema": "bat",
+   "data": "2027-01-14",
+   "hora": "21:15",
+   "filme": "batalha:memoria-da-memoria-uaka-carta-para-ella",
    "extra": ""
   },
   {
    "cinema": "ide",
-   "data": "2026-12-30",
-   "hora": "14:45",
-   "filme": "ideal:esta-noite-ser%c3%a1",
+   "data": "2026-12-31",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
    "cinema": "ide",
-   "data": "2026-12-30",
+   "data": "2027-01-01",
+   "hora": "18:30",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-01",
+   "hora": "21:15",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-02",
+   "hora": "14:00",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-02",
    "hora": "18:30",
    "filme": "ideal:minotauro",
    "extra": ""
   },
   {
    "cinema": "ide",
-   "data": "2026-12-30",
+   "data": "2027-01-02",
    "hora": "21:15",
    "filme": "ideal:gradiva",
    "extra": ""
   },
   {
    "cinema": "ide",
-   "data": "2026-12-31",
-   "hora": "16:45",
-   "filme": "ideal:fatherland",
+   "data": "2027-01-03",
+   "hora": "11:00",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-30",
-   "hora": "13:30",
-   "filme": "nimas:club-kid-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-30",
-   "hora": "16:00",
-   "filme": "nimas:rocky-1976",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-30",
+   "cinema": "ide",
+   "data": "2027-01-03",
    "hora": "18:30",
-   "filme": "nimas:happy-together-felizes-juntos-1997",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-30",
-   "hora": "20:30",
-   "filme": "nimas:guerra-e-paz-1956",
+   "cinema": "ide",
+   "data": "2027-01-03",
+   "hora": "21:15",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-04",
+   "hora": "14:00",
+   "filme": "ideal:mem%c3%b3ria-de-rapariga",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-04",
+   "hora": "18:30",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-04",
+   "hora": "21:15",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-05",
+   "hora": "14:00",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-05",
+   "hora": "18:30",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-05",
+   "hora": "21:15",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-06",
+   "hora": "14:00",
+   "filme": "ideal:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-06",
+   "hora": "14:45",
+   "filme": "ideal:esta-noite-ser%c3%a1",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-06",
+   "hora": "18:30",
+   "filme": "ideal:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "ide",
+   "data": "2027-01-06",
+   "hora": "21:15",
+   "filme": "ideal:gradiva",
    "extra": ""
   },
   {
@@ -635,41 +685,6 @@
   },
   {
    "cinema": "nos",
-   "data": "2026-12-30",
-   "hora": "13:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-30",
-   "hora": "17:00",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-30",
-   "hora": "20:30",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-30",
-   "hora": "23:50",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-31",
-   "hora": "11:40",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
    "data": "2026-12-31",
    "hora": "15:20",
    "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
@@ -824,65 +839,16 @@
   },
   {
    "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "14:30",
-   "filme": "trindade:cavalo-selvagem-nove",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "14:30",
-   "filme": "trindade:fatherland",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
+   "data": "2027-01-01",
    "hora": "16:00",
-   "filme": "trindade:o-convite",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "16:30",
-   "filme": "trindade:gradiva",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "18:00",
    "filme": "trindade:fatherland",
    "extra": ""
   },
   {
    "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "19:00",
-   "filme": "trindade:club-kid",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "19:30",
-   "filme": "trindade:my-blueberry-nights-o-sabor-do-amor",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "21:15",
-   "filme": "trindade:a-bola-negra",
-   "extra": ""
-  },
-  {
-   "cinema": "tri",
-   "data": "2026-12-30",
-   "hora": "21:30",
-   "filme": "trindade:el-ser-querido",
+   "data": "2027-01-01",
+   "hora": "16:00",
+   "filme": "trindade:cavalo-selvagem-nove",
    "extra": ""
   },
   {
@@ -895,8 +861,330 @@
   {
    "cinema": "tri",
    "data": "2027-01-01",
+   "hora": "18:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-01",
+   "hora": "19:00",
+   "filme": "trindade:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-01",
    "hora": "19:30",
    "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-01",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-01",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "14:30",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "14:30",
+   "filme": "trindade:aniki-bobo",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "16:00",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "16:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "18:00",
+   "filme": "trindade:you-can-see-everything",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-02",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "14:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "16:00",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "17:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "19:30",
+   "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "21:00",
+   "filme": "trindade:you-can-see-everything",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-03",
+   "hora": "21:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "14:30",
+   "filme": "trindade:cavalo-selvagem-nove",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "16:00",
+   "filme": "trindade:o-convite",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "16:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "18:00",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "19:00",
+   "filme": "trindade:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "19:30",
+   "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-04",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "14:30",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "14:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "17:15",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "19:30",
+   "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "21:00",
+   "filme": "trindade:you-can-see-everything",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-05",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "14:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "14:30",
+   "filme": "trindade:minotauro",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "16:00",
+   "filme": "trindade:frances-ha",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "17:00",
+   "filme": "trindade:gradiva",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "17:30",
+   "filme": "trindade:fatherland",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "19:00",
+   "filme": "trindade:club-kid",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "19:30",
+   "filme": "trindade:o-convite",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "21:15",
+   "filme": "trindade:a-bola-negra",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-06",
+   "hora": "21:30",
+   "filme": "trindade:club-kid",
    "extra": ""
   },
   {
@@ -919,66 +1207,24 @@
    "hora": "17:30",
    "filme": "trindade:aqui",
    "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-14",
+   "hora": "19:15",
+   "filme": "trindade:cobarde",
+   "extra": ""
+  },
+  {
+   "cinema": "tri",
+   "data": "2027-01-14",
+   "hora": "21:30",
+   "filme": "trindade:esta-noite-sera",
+   "extra": ""
   }
  ],
  "cartaz": {},
  "filmes": {
-  "cinemateca:20566": {
-   "titulo": "Home Alone",
-   "realizador": "Chris Columbus",
-   "sinopse": "Kevin McAllister, de oito anos, é inadvertidamente esquecido em casa quando a família vai de férias para França na passa gem de ano. Ao perceber que ficou sozinho, Kevin aprende a desenrascar-se e a proteger a residência contra dois ladrões trapalhões que planeiam assaltar todas as casas do bairro. A mãe de Kevin entra em desespero ao perceber que ela e a família tinham deixado o filho para trás, sem querer. Tenta…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos,, 1990 - 102 min",
-    "Cinemateca Júnior | Especial Férias",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20566"
-  },
-  "cinemateca:20612": {
-   "titulo": "I've Always Loved You",
-   "realizador": "Frank Borzage",
-   "sinopse": "Um espantoso melodrama a cores, sobre a paixão não correspondida de uma jovem por um grande pianista (Philip Dorn é “dobrado” ao piano por Arthur Rubinstein). Mas, como indica o título, a chama deste amor permanece através do tempo. O surpreendente final, em que o par “comunica” à distância, quase por telepatia, sublima as regras do género. João Bénard da Costa escreveu que “quem ficar enfeitiçado por este filme…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1948 - 117 min",
-    "Frank Borzage – O Lugar Mais Sagrado",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20612"
-  },
-  "cinemateca:20641": {
-   "titulo": "Until The End of The World",
-   "realizador": "Wim Wenders",
-   "sinopse": "Um dos filmes mais polémicos de Wim Wenders, uma espécie de “depósito” das manifestações culturais contemporâneas do cinema, literatura, ciência, etc., fontes de saber acumuladas obsessivamente por um cientista e o seu filho a fim de o fornecerem à mulher e mãe cega, através de uma singular máquina que lhe permite “aperceber” as formas quadradas. Primeira exibição na Cinemateca da versão integral. A sessão decorre…",
-   "cartaz": "",
-   "info": [
-    "França, Alemanha, Austrália, 1991 - 287 min",
-    "Paulo Branco Ou A Vã Glória De Produzir",
-    "Sala M. Félix Ribeiro"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20641"
-  },
-  "cinemateca:20651": {
-   "titulo": "Being There",
-   "realizador": "Hal Ashby",
-   "sinopse": "Um jardineiro chamado Chance (Peter Sellers), simples de espírito, nunca saiu da mansão em que trabalha e toda a sua “educação” foi feita vendo televisão. Quando o patrão morre, fica na rua, mas a sua simplicidade, e as frases “enigmáticas” que diz, acabam por torná-lo confidente e “conselheiro” de um poderoso magnate. No papel do novo patrão de Chance, Melvyn Douglas conquistou o segundo Oscar. consulte a FOLHA da…",
-   "cartaz": "",
-   "info": [
-    "Estados Unidos, 1979 - 130 min",
-    "O Que Quero Ver",
-    "Sala Luís de Pina"
-   ],
-   "url": "https://www.cinemateca.pt/Programacao.aspx?id=20651"
-  },
-  "ideal:esta-noite-ser%c3%a1": {
-   "titulo": "Esta Noite Será",
-   "realizador": "Nanni Moretti",
-   "sinopse": "Durante um jogo de ténis, Matteo vê surgir uma desconhecida vestida de noiva. Trocam algumas bolas e ela desaparece tão subitamente como apareceu. Matteo não",
-   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/estanoitesera-cartaz-.jpg",
-   "info": [],
-   "url": "https://www.midas-filmes.pt/filmes/it-will-happen-tonight/"
-  },
   "ideal:gradiva": {
    "titulo": "Gradiva",
    "realizador": "Marine Atlan",
@@ -995,57 +1241,21 @@
    "info": [],
    "url": "https://www.midas-filmes.pt/filmes/minotauro/"
   },
-  "ideal:fatherland": {
-   "titulo": "Fatherland",
-   "realizador": "Paweł Pawlikowski",
-   "sinopse": "",
-   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-29.jpg",
+  "ideal:mem%c3%b3ria-de-rapariga": {
+   "titulo": "Memória de Rapariga",
+   "realizador": "Judith Godrèche",
+   "sinopse": "Annie Ernaux é convidada para a apresentação do seu último livro na cidade onde cresceu, Rouen. Esse convite leva-a a mergulhar no Verão de 1958, o ano em que",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/unnamed-5-3.jpg",
    "info": [],
-   "url": "https://nitratofilmes.com/filmes/fatherland/"
+   "url": "https://www.midas-filmes.pt/filmes/memoria-de-rapariga/"
   },
-  "nimas:club-kid-2026": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
-   "info": [
-    "Comédia, Drama | 2h02 | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
-  },
-  "nimas:rocky-1976": {
-   "titulo": "Rocky",
-   "realizador": "John G. Avildsen",
-   "sinopse": "“Sabia que aquela não era apenas a minha oportunidade, era a minha vida. Tudo tinha de ser perfeito.” – Sylvester Stallone",
-   "cartaz": "https://medeiafilmes.com/uploads/library/rocky_ver2_xlg.jpg",
-   "info": [
-    "sessão especial",
-    "50º Aniversário",
-    "1h59 | M/12 | Cópia Restaurada 4K"
-   ],
-   "url": "https://medeiafilmes.com/filmes/rocky-1976"
-  },
-  "nimas:happy-together-felizes-juntos-1997": {
-   "titulo": "Happy Together — Felizes Juntos",
-   "realizador": "Wong Kar Wai",
-   "sinopse": "Lai Yiu Fai e Ho Po Wing viajam para a Argentina em busca de aventuras. Pouco depois de chegar, o casal incompatibiliza-se e Ho abandona o seu parceiro. Na sua ausência, Lai arranja um emprego num bar de tango em Buenos Aires, até que Ho regressa à sua vida após ser vítima de um espancamento. Mas à medida que a vida de Lai toma uma nova direcção quando este conhece um rapaz Taiwanês, Ho continua o seu caminho de…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/happy-together-poster-digital-lq.jpg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama, Romance | 1h 36min | Cópia Restaurada 4K | M/16"
-   ],
-   "url": "https://medeiafilmes.com/filmes/happy-together-felizes-juntos-1997"
-  },
-  "nimas:guerra-e-paz-1956": {
-   "titulo": "Guerra e Paz",
-   "realizador": "King Vidor",
-   "sinopse": "Esta é a melhor adaptação de Tolstoi ao cinema clássico, deslumbrante e intimíssima versão, com uma palpitante Audrey Hepburn como Natasha, entre Pedro (Fonda, um pedaço de grande alma) e o príncipe André (Ferrer), que giram à sua volta. São prodigiosas as sequências do baile, o incêndio de Moscovo e a retirada do exército napoleónico. E a música de Nino Rota.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/mv5bnmjjothlytytyzflzc00nji1lwfhnzitymiznzk5ndzkzmrml2ltywdll2ltywdlxkeyxkfqcgdeqxvynjc1ntyymjg_v1_fmjpg_uy3306.jpg",
-   "info": [
-    "Ciclo \"Coups de Coeur\"",
-    "3h28 | M/6 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/guerra-e-paz-1956"
+  "ideal:esta-noite-ser%c3%a1": {
+   "titulo": "Esta Noite Será",
+   "realizador": "Nanni Moretti",
+   "sinopse": "Durante um jogo de ténis, Matteo vê surgir uma desconhecida vestida de noiva. Trocam algumas bolas e ela desaparece tão subitamente como apareceu. Matteo não",
+   "cartaz": "https://www.cinemaidealemcasa.pt/wp-content/uploads/estanoitesera-cartaz-.jpg",
+   "info": [],
+   "url": "https://www.midas-filmes.pt/filmes/it-will-happen-tonight/"
   },
   "nimas:gradiva-2026": {
    "titulo": "Gradiva",
@@ -1373,6 +1583,16 @@
    ],
    "url": "https://medeiafilmes.com/filmes/a-historia-da-minha-mulher-2021"
   },
+  "nimas:club-kid-2026": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de clubes de Nova Iorque, conhecido pelo seu estilo de vida agitado, vê a sua vida virada do avesso com a chegada do filho de 10 anos que nunca soube que tinha.",
+   "cartaz": "https://medeiafilmes.com/uploads/library/club-kid-cartaz-web-717x1024.png",
+   "info": [
+    "Comédia, Drama | 2h02 | M/16"
+   ],
+   "url": "https://medeiafilmes.com/filmes/club-kid-2026"
+  },
   "nimas:aqui-2026": {
    "titulo": "Aquí",
    "realizador": "Tiago Guedes",
@@ -1492,14 +1712,6 @@
    ],
    "url": "https://cinemasaojorge.pt/evento/ali-aqui-sessao-creditos-finais/"
   },
-  "batalha:cow-1783612285978": {
-   "titulo": "Cow",
-   "realizador": "Andrea Arnold",
-   "sinopse": "Numa quinta leiteira em Kent, na Inglaterra, acompanhamos o quotidiano da vaca Luma, desde o nascimento da sua cria até aos últimos momentos da sua vida. Através de raros diálogos e de uma abordagem sensorial e intimista, a primeira incursão de Arnold no género documental levanta questões sobre consumo, exploração e empatia. Segundo a realizadora, o filme, estreado no Festival de Cannes, “é um esforço para…",
-   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/cow-andrea-arnold-batalha-cinema.jpg?fit=fill&w=800",
-   "info": [],
-   "url": "https://www.batalhacentrodecinema.pt/program/cow-1783612285978/"
-  },
   "batalha:the-lady-vanishes-1763987015615": {
    "titulo": "The Lady Vanishes",
    "realizador": "Alfred Hitchcock",
@@ -1604,16 +1816,13 @@
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/black-peter-1784046353940/"
   },
-  "trindade:cavalo-selvagem-nove": {
-   "titulo": "Cavalo Selvagem Nove",
-   "realizador": "Martin McDonagh",
-   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
-   "info": [
-    "132 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+  "batalha:memoria-da-memoria-uaka-carta-para-ella": {
+   "titulo": "Memória da Memória + Uaka + Carta para ella",
+   "realizador": "Paula Gaitán",
+   "sinopse": "©2025 Batalha Centro de Cinema. Design de website por Macedo Cannatà e programação por Bondhabits by LOBA",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/uaka-paula-gaitan-batalha.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/memoria-da-memoria-uaka-carta-para-ella/"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
@@ -1626,16 +1835,26 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/fatherland"
   },
-  "trindade:o-convite": {
-   "titulo": "O Convite",
-   "realizador": "Olivia Wilde",
-   "sinopse": "O casamento de Joe e Angela está por um fio. Numa noite que prometia ser apenas um jantar agradável, o casal convida os enigmáticos vizinhos do andar de cima. Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/INVITE_Still_1_crop-a42ac.jpg",
+  "trindade:cavalo-selvagem-nove": {
+   "titulo": "Cavalo Selvagem Nove",
+   "realizador": "Martin McDonagh",
+   "sinopse": "Pouco antes do golpe chileno de 1973, os agentes da CIA, Chris (John Malkovich) e Lee (Sam Rockwell) são enviados de Santiago para a Ilha de Páscoa pelo seu chefe de serviço, MJ (Steve Buscemi). Entre as icónicas estátuas da ilha e enquanto os parceiros de longa data lidam com o seu passado obscuro e conspirações presentes, o recém-descoberto vínculo de Chris com um par de estudantes rebeldes (Mariana di Girolamo e…",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/2113561-db183.jpg",
    "info": [
-    "107 min",
-    "M/14"
+    "132 min",
+    "M/16"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/o-convite"
+   "url": "https://cinematrindade.pt/pt/filmes/cavalo-selvagem-nove"
+  },
+  "trindade:aniki-bobo": {
+   "titulo": "Aniki Bóbó",
+   "realizador": "Manoel de Oliveira",
+   "sinopse": "Carlitos, o sonhador tímido, e Eduardinho, o líder destemido, cortejam Teresinha, a única rapariga do grupo. Para demonstrar o seu afeto, Carlitos rouba uma boneca e, uma noite, corre pelos telhados para a entregar. A tensão aumenta entre os rapazes e o grupo começa a virar-se contra Carlitos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/STILL-3-2048x1489-1-df6f7.jpg",
+   "info": [
+    "71 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/aniki-bobo"
   },
   "trindade:gradiva": {
    "titulo": "Gradiva",
@@ -1648,27 +1867,16 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/gradiva"
   },
-  "trindade:club-kid": {
-   "titulo": "Club Kid",
-   "realizador": "Jordan Firstman",
-   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+  "trindade:frances-ha": {
+   "titulo": "Frances Ha",
+   "realizador": "Noah Baumbach",
+   "sinopse": "\"Frances Ha\" acompanha a vida de Frances Halladay, uma aspirante a bailarina de 27 anos que vive em Nova Iorque. Embora trabalhe como aprendiz numa companhia de dança, ela não tem um talento excecional e luta para concretizar os seus sonhos.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/francesha-11d58.jpg",
    "info": [
-    "122 min",
-    "M/16"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
-  },
-  "trindade:my-blueberry-nights-o-sabor-do-amor": {
-   "titulo": "My Blueberry Nights: O Sabor Do Amor",
-   "realizador": "Wong Kar-Wai",
-   "sinopse": "Primeira incursão americana de Wong Kar-Wai, esta é a história de Elizabeth (Norah Jones), uma mulher que após um desgosto amoroso embarca numa viagem de autocura pela América. À medida que as suas feridas vão sarando, as experiências durante a viagem e o encontro com uma série de estranhos levam-na a novos e inesperados capítulos da sua vida. Começa a trabalhar como empregada de café e vai travando amizade com os…",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/my-blueberry-nights-o-sabor-do-amor-a8f5e.jpg",
-   "info": [
-    "95 min",
+    "86 min",
     "M/12"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/my-blueberry-nights-o-sabor-do-amor"
+   "url": "https://cinematrindade.pt/pt/filmes/frances-ha"
   },
   "trindade:a-bola-negra": {
    "titulo": "A Bola Negra",
@@ -1681,37 +1889,49 @@
    ],
    "url": "https://cinematrindade.pt/pt/filmes/a-bola-negra"
   },
-  "trindade:el-ser-querido": {
-   "titulo": "El Ser Querido",
-   "realizador": "Rodrigo Sorogoyen",
-   "sinopse": "Um aclamado realizador espanhol reencontra a filha, de quem estava afastado — uma atriz sem sucesso —, para rodar um filme. Ambos têm de lidar com a sua relação tensa e com questões do passado que nenhum dos dois quer abordar diretamente.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/12097-large-c157e.jpg",
+  "trindade:club-kid": {
+   "titulo": "Club Kid",
+   "realizador": "Jordan Firstman",
+   "sinopse": "Um promotor de discotecas de Nova Iorque, conhecido pelas suas festas intensas, vê o seu estilo de vida agitado ser virado de pernas para o ar com a chegada de um filho de 10 anos que nem sabia que tinha.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/Club-Kid-Jordan-Firstman-eb286.webp",
+   "info": [
+    "122 min",
+    "M/16"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/club-kid"
+  },
+  "trindade:you-can-see-everything": {
+   "titulo": "You Can See Everything",
+   "realizador": "Nathan Fielder & Lance Oppenheim",
+   "sinopse": "Elizabeth Holmes, fundadora da Theranos condenada a mais de 11 anos de prisão por fraude, convidou uma equipa de filmagem a acompanhá-la nos 34 dias antes de se entregar às autoridades. O que começou como um retrato íntimo transformou-se numa odisseia de três anos sobre verdade, identidade, representação e controlo.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/YCSE_Trailer_YTThubmnail_16x9TXTLS-4a9ad.jpg",
+   "info": [
+    "174 min",
+    "M/14"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/you-can-see-everything"
+  },
+  "trindade:minotauro": {
+   "titulo": "Minotauro",
+   "realizador": "Andrei Zvyagintsev",
+   "sinopse": "A vida controlada de um executivo de sucesso começa a desmoronar-se quando enfrenta problemas no trabalho, uma crise mundial e uma traição no casamento, levando-o ao limite.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/minotauro-cff26.webp",
    "info": [
     "135 min",
     "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/el-ser-querido"
+   "url": "https://cinematrindade.pt/pt/filmes/minotauro"
   },
-  "trindade:aniki-bobo": {
-   "titulo": "Aniki Bóbó",
-   "realizador": "Manoel de Oliveira",
-   "sinopse": "Carlitos, o sonhador tímido, e Eduardinho, o líder destemido, cortejam Teresinha, a única rapariga do grupo. Para demonstrar o seu afeto, Carlitos rouba uma boneca e, uma noite, corre pelos telhados para a entregar. A tensão aumenta entre os rapazes e o grupo começa a virar-se contra Carlitos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/STILL-3-2048x1489-1-df6f7.jpg",
+  "trindade:o-convite": {
+   "titulo": "O Convite",
+   "realizador": "Olivia Wilde",
+   "sinopse": "O casamento de Joe e Angela está por um fio. Numa noite que prometia ser apenas um jantar agradável, o casal convida os enigmáticos vizinhos do andar de cima. Aquilo que devia ser uma noite tranquila descarrila quando os vizinhos, de sinibidos e seguros de si, fazem uma proposta que ninguém estava à espera, deixando as duas relações expostas, postas à prova e em rota de colisão.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/INVITE_Still_1_crop-a42ac.jpg",
    "info": [
-    "71 min"
+    "107 min",
+    "M/14"
    ],
-   "url": "https://cinematrindade.pt/pt/filmes/aniki-bobo"
-  },
-  "trindade:frances-ha": {
-   "titulo": "Frances Ha",
-   "realizador": "Noah Baumbach",
-   "sinopse": "\"Frances Ha\" acompanha a vida de Frances Halladay, uma aspirante a bailarina de 27 anos que vive em Nova Iorque. Embora trabalhe como aprendiz numa companhia de dança, ela não tem um talento excecional e luta para concretizar os seus sonhos.",
-   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/francesha-11d58.jpg",
-   "info": [
-    "86 min",
-    "M/12"
-   ],
-   "url": "https://cinematrindade.pt/pt/filmes/frances-ha"
+   "url": "https://cinematrindade.pt/pt/filmes/o-convite"
   },
   "trindade:rose": {
    "titulo": "Rose",
@@ -1743,6 +1963,26 @@
     "203 min"
    ],
    "url": "https://cinematrindade.pt/pt/filmes/aqui"
+  },
+  "trindade:cobarde": {
+   "titulo": "Cobarde",
+   "realizador": "Lukas Dhont",
+   "sinopse": "Em 1916, Pierre, um jovem soldado belga, está ansioso por provar o seu valor em combate. Na retaguarda, conhece Francis, cuja missão é levantar o moral das tropas. O amor entre os dois desafia a ideia que Pierre tem de coragem.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/cobarde-lukas-dhont-e4eca.jpg",
+   "info": [
+    "126 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/cobarde"
+  },
+  "trindade:esta-noite-sera": {
+   "titulo": "Esta Noite Será",
+   "realizador": "Nanni Moretti",
+   "sinopse": "Uma mulher e um homem cruzam-se várias vezes, sempre no momento errado, mas continuam a alimentar a esperança de uma segunda oportunidade para o seu amor.",
+   "cartaz": "https://cms.cinematrindade.pt/wp-content/uploads/esta-noite-sera-f11e8.jpg",
+   "info": [
+    "103 min"
+   ],
+   "url": "https://cinematrindade.pt/pt/filmes/esta-noite-sera"
   },
   "nos:0f091424-58c7-4949-b17a-9d3b06c64069": {
    "titulo": "Dune - Duna: Parte Três",
