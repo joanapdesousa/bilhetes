@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-31T13:36+00:00",
+ "gerado": "2027-01-01T14:02+00:00",
  "estado": {
   "cin": {
    "ok": false,
@@ -9,33 +9,33 @@
   },
   "ide": {
    "ok": true,
-   "atualizado": "2026-12-31T13:33+00:00",
+   "atualizado": "2027-01-01T14:00+00:00",
    "sessoes": 19
   },
   "nim": {
    "ok": true,
-   "atualizado": "2026-12-31T13:33+00:00",
-   "sessoes": 59
+   "atualizado": "2027-01-01T14:00+00:00",
+   "sessoes": 56
   },
   "sjo": {
    "ok": true,
-   "atualizado": "2026-12-31T13:33+00:00",
+   "atualizado": "2027-01-01T14:00+00:00",
    "sessoes": 1
   },
   "bat": {
    "ok": true,
-   "atualizado": "2026-12-31T13:33+00:00",
-   "sessoes": 14
+   "atualizado": "2027-01-01T14:00+00:00",
+   "sessoes": 16
   },
   "tri": {
    "ok": true,
-   "atualizado": "2026-12-31T13:34+00:00",
+   "atualizado": "2027-01-01T14:01+00:00",
    "sessoes": 55
   },
   "nos": {
    "ok": true,
-   "atualizado": "2026-12-31T13:36+00:00",
-   "sessoes": 21
+   "atualizado": "2027-01-01T14:02+00:00",
+   "sessoes": 20
   }
  },
  "sessoes": [
@@ -138,10 +138,17 @@
    "extra": ""
   },
   {
-   "cinema": "ide",
-   "data": "2026-12-31",
-   "hora": "14:00",
-   "filme": "ideal:minotauro",
+   "cinema": "bat",
+   "data": "2027-01-15",
+   "hora": "19:15",
+   "filme": "batalha:filma-isto",
+   "extra": ""
+  },
+  {
+   "cinema": "bat",
+   "data": "2027-01-15",
+   "hora": "21:15",
+   "filme": "batalha:bird-1783614316606",
    "extra": ""
   },
   {
@@ -271,24 +278,10 @@
    "extra": ""
   },
   {
-   "cinema": "nim",
-   "data": "2026-12-31",
+   "cinema": "ide",
+   "data": "2027-01-07",
    "hora": "14:00",
-   "filme": "nimas:gradiva-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-31",
-   "hora": "17:00",
-   "filme": "nimas:solaris-1972",
-   "extra": ""
-  },
-  {
-   "cinema": "nim",
-   "data": "2026-12-31",
-   "hora": "20:00",
-   "filme": "nimas:espectadores-2024",
+   "filme": "ideal:minotauro",
    "extra": ""
   },
   {
@@ -681,13 +674,6 @@
    "data": "2027-01-13",
    "hora": "22:00",
    "filme": "nimas:werwulf-2026",
-   "extra": ""
-  },
-  {
-   "cinema": "nos",
-   "data": "2026-12-31",
-   "hora": "15:20",
-   "filme": "nos:0f091424-58c7-4949-b17a-9d3b06c64069",
    "extra": ""
   },
   {
@@ -1257,37 +1243,6 @@
    "info": [],
    "url": "https://www.midas-filmes.pt/filmes/it-will-happen-tonight/"
   },
-  "nimas:gradiva-2026": {
-   "titulo": "Gradiva",
-   "realizador": "Marine Atlan",
-   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
-   "info": [
-    "2h25 | M/14"
-   ],
-   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
-  },
-  "nimas:solaris-1972": {
-   "titulo": "Solaris",
-   "realizador": "Andrei Tarkovsky",
-   "sinopse": "Os três últimos residentes da estação espacial Solaris têm enviado misteriosas comunicações ao controlo terrestre. Quando o astronauta e psicólogo Kris Kelvin é enviado para investigar o fenómeno, começa a sentir os mesmos sintomas estranhos que afligem os tripulantes da estação, atirando-o para uma viagem até aos mais sombrios recantos do seu consciente.",
-   "cartaz": "https://medeiafilmes.com/uploads/library/solaris.jpeg",
-   "info": [
-    "Ciclo \"Os favoritos dos espectadores do Nimas\"",
-    "Drama | 167 min | M/12 | Cópia Restaurada"
-   ],
-   "url": "https://medeiafilmes.com/filmes/solaris-1972"
-  },
-  "nimas:espectadores-2024": {
-   "titulo": "Espectadores!",
-   "realizador": "Arnaud Desplechin",
-   "sinopse": "Spectateurs! dá-nos a conhecer a infância de Paul Dédalus, o alter-ego do realizador Arnaud Desplechin, e como se apaixonou pelo cinema: primeiro enquanto espectador, depois enquanto cinéfilo, e finalmente enquanto realizador. “O que significa ir ao cinema? O que temos feito ao longo de mais de 100 anos? Quis celebrar as salas de cinema, a sua magia. Então, segui a jornada do jovem Paul Dédalus, como uma história…",
-   "cartaz": "https://medeiafilmes.com/uploads/library/espectadores_cartaz_digital.jpg",
-   "info": [
-    "Docu-ficção | 1h28 | M/12"
-   ],
-   "url": "https://medeiafilmes.com/filmes/espectadores-2024"
-  },
   "nimas:eraserhead-no-ceu-tudo-e-perfeito-1977": {
    "titulo": "Eraserhead — No Céu tudo é Perfeito",
    "realizador": "David Lynch",
@@ -1352,6 +1307,16 @@
     "2h33 | M/16 | Cópia Restaurada"
    ],
    "url": "https://medeiafilmes.com/filmes/sacanas-sem-lei-2009"
+  },
+  "nimas:espectadores-2024": {
+   "titulo": "Espectadores!",
+   "realizador": "Arnaud Desplechin",
+   "sinopse": "Spectateurs! dá-nos a conhecer a infância de Paul Dédalus, o alter-ego do realizador Arnaud Desplechin, e como se apaixonou pelo cinema: primeiro enquanto espectador, depois enquanto cinéfilo, e finalmente enquanto realizador. “O que significa ir ao cinema? O que temos feito ao longo de mais de 100 anos? Quis celebrar as salas de cinema, a sua magia. Então, segui a jornada do jovem Paul Dédalus, como uma história…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/espectadores_cartaz_digital.jpg",
+   "info": [
+    "Docu-ficção | 1h28 | M/12"
+   ],
+   "url": "https://medeiafilmes.com/filmes/espectadores-2024"
   },
   "nimas:o-leopardo-1963": {
    "titulo": "O Leopardo",
@@ -1701,6 +1666,16 @@
    ],
    "url": "https://medeiafilmes.com/filmes/meia-luz-1944"
   },
+  "nimas:gradiva-2026": {
+   "titulo": "Gradiva",
+   "realizador": "Marine Atlan",
+   "sinopse": "Uma turma de estudantes do ensino secundário viaja até Pompeia para descobrir as ruínas e os corpos petrificados pelo Vesúvio. A viagem transforma-se num momento raro, onde a força da juventude se cruza com um mundo congelado no tempo. Os seus desejos começam a emergir com uma intensidade inesperada, conduzindo-os rumo a uma fratura irreversível. A aclamada diretora de fotografia Marine Atlan estreia-se nas…",
+   "cartaz": "https://medeiafilmes.com/uploads/library/poster_cinema_gradiva.jpg",
+   "info": [
+    "2h25 | M/14"
+   ],
+   "url": "https://medeiafilmes.com/filmes/gradiva-2026"
+  },
   "saojorge:ali-aqui-sessao-creditos-finais": {
    "titulo": "Ali, Aqui",
    "realizador": "",
@@ -1823,6 +1798,22 @@
    "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/uaka-paula-gaitan-batalha.jpg?fit=fill&w=800",
    "info": [],
    "url": "https://www.batalhacentrodecinema.pt/program/memoria-da-memoria-uaka-carta-para-ella/"
+  },
+  "batalha:filma-isto": {
+   "titulo": "Filma Isto!",
+   "realizador": "Ricardo Teixeira",
+   "sinopse": "Sessão apresentada por Ricardo Teixeira. Entrada gratuita, mediante levantamento de bilhete no próprio dia. Limitado a dois bilhetes por pessoa.",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/filma-isto-ricardo-teixeira-batalha-filmaporto.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/filma-isto/"
+  },
+  "batalha:bird-1783614316606": {
+   "titulo": "Bird",
+   "realizador": "Andrea Arnold",
+   "sinopse": "Fundindo fantasia e realismo social, este drama acompanha Bailey, uma menina de 12 anos que vive com o irmão e o pai numa ocupação nos subúrbios de Kent, na Inglaterra. Em busca de atenção e aventura fora de casa, conhece Bird, uma figura enigmática que se torna uma inesperada referência emocional. Estreado em competição pela Palma de Ouro no Festival de Cannes, o mais recente filme de Arnold explora identidade e…",
+   "cartaz": "https://img.bndlyr.com/sibrwridqpbpm4e3/_assets/bird-andrea-arnold-batalha-cinema.jpg?fit=fill&w=800",
+   "info": [],
+   "url": "https://www.batalhacentrodecinema.pt/program/bird-1783614316606/"
   },
   "trindade:fatherland": {
    "titulo": "Fatherland",
